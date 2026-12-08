@@ -274,6 +274,14 @@ export class SettingsMenu {
     return { ...this.settings };
   }
 
+  setSettings(next) {
+    this.settings = { ...DEFAULT_SETTINGS, ...(next || {}) };
+    if (this._panel) {
+      this.close();
+      this.open();
+    }
+  }
+
   _emit() {
     this.onChange && this.onChange(this.getSettings());
   }

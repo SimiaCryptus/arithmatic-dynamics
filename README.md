@@ -1,111 +1,87 @@
 # Arithmetic Dynamics
 
-A touch-first puzzle game that teaches kids the _mechanics_ of arithmetic —
-not by drilling facts, but by letting them bend, break, and recombine
-numbers until a problem collapses into its simplest shape.
+**A touch-first puzzle game where you bend, break, and recombine numbers until an expression collapses into its simplest shape.**
 
----
+## What is this?
 
-## What This Is
+Most early math practice leans heavily on memorization and rapid recall:
+flashcards, timed quizzes, and the anxious hunt for a single right answer.
+Arithmetic Dynamics inverts that priority. Here, a problem is not a fact to be
+retrieved; it is a shape to be reshaped. You never have to stare at a blank box
+wondering what the answer is — instead, you apply small, playful
+transformations to chunky tiles until the expression simplifies on its own.
 
-Most early math education leans heavily on memorization and rapid recall:
-flashcards, timed quizzes, the anxious hunt for the "right answer."
-Arithmetic Dynamics inverts that priority. Here, a problem is not a fact to
-be retrieved; it is a shape to be _reshaped_. The child never types an
-answer — instead, they repeatedly apply small, playful transformations
-until the expression simplifies on its own.
+Consider `4 + 19`. Rather than reaching for a memorized sum, you might:
 
-Consider `4 + 19`. Rather than reaching for a memorized sum, a player might:
-
-1. Round the awkward numbers into friendlier ones — `(5 - 1) + (20 - 1)`;
-2. Flatten the grouping — `20 + 5 - 1 - 1`;
-3. Combine the easy pair — `25 - 2`;
+1. Split the awkward numbers into friendlier ones — `(5 - 1) + (20 - 1)`;
+2. Reorder and flatten the grouping — `20 + 5 - 1 - 1`;
+3. Combine the easy pairs — `25 - 2`;
 4. Finish — `23`.
 
-The lesson is not "4 + 19 = 23." The lesson is _how_ you can nudge numbers
-into rounder, easier forms and recombine them at will. Fluency — the "facts"
-everyone worries about — emerges quietly as a side effect of meaningful,
-repeated play.
+A level is solved as soon as the entire expression collapses down to a single
+number. A history panel alongside the stage records every step you took,
+turning your reasoning into a visible trail you can click at any time to rewind
+and try another route.
 
----
+## The idea in brief
 
-## How It Feels to Play
+Every available move is guaranteed by the engine to preserve the expression's
+value. Because you cannot accidentally "break" the math, the only open question
+is whether a move nudges the puzzle into a friendlier shape:
 
-Every level presents an expression rendered as chunky, tappable **tiles** —
-one tile per number, operator, and parenthesis. The child manipulates them
-directly:
-
-- **Split** a number into a friendlier pair (`19 → 20 - 1`).
-- **Swap** two terms across an operation (`5 + 3 → 3 + 5`).
+- **Split** a number into an equivalent sum or difference (`19 → 20 - 1`).
+- **Factorize** a composite number into its prime factors (`12 → 2 × 2 × 3`).
+- **Swap** terms across an addition or multiplication (`4 + 20 → 20 + 4`).
 - **Group / Ungroup** terms to add or remove parentheses.
-- **Combine** two neighbors into one (`25 - 2 → 23`).
+- **Combine** two sibling numbers into one (`20 + 5 → 25`).
 - **Cancel** an inverse pair that nets to nothing (`+3 - 3 → 0`).
+- **Distribute** a factor across a grouped sum, or **Extract** a shared factor.
 
-The interaction is deliberately forgiving. Tap a number to open a friendly
-"how do you want to break this apart?" chooser; drag one tile onto its
-neighbor to combine them; drag past a neighbor to swap. A history ribbon
-along the edge stacks each completed step, turning the child's reasoning
-into a visible trail — a small trophy of _how they got here_.
+Operations are treated as inverse pairs (`+` with `-`, and `×` with `÷`), so
+every build-up move has a matching tear-down move. Round numbers like `5`,
+`10`, and `20` glow subtly as inviting landing spots, and optional star goals
+reward clean or creative paths without ever adding a timer or a fail state.
 
-Crucially, **every available move is guaranteed to preserve the value.** The
-engine silently enforces correctness of the transformation itself, so the
-only open question is ever whether a move gets you _closer_ to the goal. A
-child can experiment freely, without fear of "breaking" the math.
+## Why it's interesting
 
-The visual language reinforces the ideas without lecturing: round numbers
-(5, 10, 20…) glow subtly to hint that they make good landing spots;
-inverse operation pairs (`+`/`-` and, later, `×`/`÷`) share color coding;
-combining tiles merge with a satisfying animation, and canceled pairs pop
-and vanish. There are no red X's and no timers by default — the tone is
-calm and playful. Undo is first-class and unlimited; mistakes are cheap and
-exploration is the point.
+- **Deep algebra ideas without the jargon.** By moving tiles directly, players
+  internalize decomposition, commutativity, associativity, factoring,
+  distribution, and inverse cancellation long before they ever meet those words
+  in a textbook.
+- **No wrong turns, only detours.** Because every legal transformation
+  preserves equality, experimentation is completely safe. Unlimited undo, redo,
+  reset, and clickable step history make wandering cheap and rewarding.
+- **Multiple solutions are the point.** There is rarely one "right" sequence of
+  steps. Players can hunt for round numbers, factor out common pieces, or
+  cancel opposing terms in whatever order feels clearest.
+- **Scales from first sums to custom expressions.** Start with curated Plus &
+  Minus and Times & Divide levels, generate fresh random puzzles on demand, or
+  type in any custom expression (like `4 + 19 * 2`) to explore it hands-on.
 
----
+## Who might enjoy this
 
-## Why It's Interesting
-
-What makes this approach compelling, I think, is that it makes several deep
-ideas _tangible_ rather than abstract. By treating operations as inverse
-**pairs** — `+` with `-`, `×` with `÷` — the rule-set stays small while the
-mental model stays consistent: every "build up" move has a matching "tear
-down" move. Playing with those pairs, a child internalizes a surprising
-amount without ever hearing the jargon:
-
-- Numbers can be **decomposed and recomposed** freely.
-- Order (**commutativity**) and grouping (**associativity**) don't change
-  the value.
-- Complex problems **factor into simple sub-steps**.
-- Every operation has an **inverse**, and the two cooperate.
-
-It turns out that framing arithmetic as a puzzle of _transformation_ rather
-than _recall_ changes the reward loop entirely. Progress becomes the path,
-not just the destination; multiple solutions are celebrated ("here's another
-way!"); and there is no fail state to shrink away from. Optional star goals —
-solve in the fewest moves, or reach the answer using only certain verbs —
-add replay value for the curious without ever punishing a wanderer.
-
----
-
-## Who Might Find It Useful
-
-- **Kids** comfortable with the number line 0–20 and the rough idea of what
-  each operation _does_ — that familiarity is the only prerequisite. From
-  there, the game is discovered by touching things rather than reading
-  instructions.
+- **Kids** comfortable with basic numbers and what each operation does,
+  discovering arithmetic strategies by touching tiles rather than reading
+  rules.
 - **Parents and educators** looking for a calm, exploratory complement to
-  traditional practice — something that builds number sense and flexible
-  strategy rather than speed. It's touch-first and tablet-friendly, but works
-  with a mouse too.
-- **Anyone curious about math pedagogy** who wants to see what it looks like
-  to teach the _dynamics_ of arithmetic — commutativity, associativity,
-  decomposition, inverse operations — through play instead of drills.
+  traditional drills that builds genuine number sense on a tablet or desktop.
+- **Puzzle fans and math-curious players** who enjoy seeing how arithmetic
+  mechanics fit together and challenging themselves to solve expressions in
+  fewer moves.
 
-A few honest caveats worth stating up front: this is **not** a timed drill or
-flashcard app, **not** a curriculum-aligned worksheet replacement, and **not**
-reliant on heavy reading. It won't hand a child their multiplication tables on
-a schedule. What it offers instead is intuition — the sense that numbers are
-pliable, that there is rarely one "right" sequence, and that math can be a
-place to explore rather than a quiz to survive.
+## Playing a game
 
-Enjoy — and I'm looking forward to seeing what kinds of puzzles kids invent
-for themselves along the way.
+Tap a tile to select it and open the radial action menu, or long-press a tile
+for quick options. Select two sibling tiles to **combine**, **swap**,
+**group**, **cancel**, **distribute**, or **extract**; you can also drag one
+tile onto a neighbor to combine (or cancel) and drag past a neighbor to swap.
+Tapping **Split** opens a friendly chooser to break a number into rounder
+pieces.
+
+Use the top bar to switch between curated levels, roll a **Random** puzzle,
+type your own expression and click **Load**, or open **Settings** to toggle
+`× ÷`, adjust the **Difficulty** (Easy, Medium, Hard, or Custom
+threshold/factors), set the random number range and operation count, or pick a
+color theme. All puzzle and difficulty settings stay synced in the page URL, so
+you can bookmark or share any setup directly — zero installs, completely
+browser-native.

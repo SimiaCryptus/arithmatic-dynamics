@@ -17,10 +17,109 @@ import { celebrate } from './animate.js';
 import { SettingsMenu, DEFAULT_SETTINGS } from './settings.js';
 import { themes, applyTheme } from '../../themes.js';
 import { createThemeSync } from '../color/themeSync.js';
+import { createUrlSettings, parsers } from '../urlSettings.js';
 
 export function boot(mount) {
   console.log('[app] booting Arithmetic Dynamics');
-  const state = { level: null, session: null, settings: { ...DEFAULT_SETTINGS } };
+  const defaultLevelId = allLevels[0]?.id || '';
+  const levelIds = allLevels.map((l) => l.id);
+  const urlSettings = createUrlSettings({
+    schema: {
+      level: {
+        default: defaultLevelId,
+        parse: parsers.enumOf(levelIds, defaultLevelId),
+      },
+      expr: {
+        default: '',
+        parse: (raw) => String(raw || '').trim(),
+      },
+      allowMultiply: {
+        key: 'mul',
+        default: DEFAULT_SETTINGS.allowMultiply,
+        parse: (raw) => raw !== '0' && raw !== 'false',
+        serialize: (val) => (val ? '1' : '0'),
+      },
+      difficulty: {
+        key: 'diff',
+        default: DEFAULT_SETTINGS.difficulty,
+        parse: parsers.enumOf(['easy', 'medium', 'hard', 'custom'], DEFAULT_SETTINGS.difficulty),
+      },
+      minTerm: {
+        key: 'min',
+        default: DEFAULT_SETTINGS.minTerm,
+        parse: parsers.int(1, 999, DEFAULT_SETTINGS.minTerm),
+      },
+      maxTerm: {
+        key: 'max',
+        default: DEFAULT_SETTINGS.maxTerm,
+        parse: parsers.int(1, 999, DEFAULT_SETTINGS.maxTerm),
+      },
+      ops: {
+        default: DEFAULT_SETTINGS.ops,
+        parse: parsers.int(1, 8, DEFAULT_SETTINGS.ops),
+      },
+      customThreshold: {
+        key: 'threshold',
+        default: DEFAULT_SETTINGS.customThreshold,
+        parse: parsers.int(1, 999, DEFAULT_SETTINGS.customThreshold),
+      },
+      customFactors: {
+        key: 'factors',
+        default: DEFAULT_SETTINGS.customFactors,
+        parse: (raw) => {
+          const parsed = String(raw)
+            .split(/[\s,]+/)
+            .map((s) => Math.floor(Number(s)))
+            .filter((n) => Number.isFinite(n) && n > 1);
+          return parsed.length ? parsed : DEFAULT_SETTINGS.customFactors;
+        },
+        serialize: (val) => (Array.isArray(val) ? val.join(',') : ''),
+        equals: (a, b) =>
+          Array.isArray(a) &&
+          Array.isArray(b) &&
+          a.length === b.length &&
+          a.every((v, i) => v === b[i]),
+      },
+    },
+  });
+
+  function extractSettings(urlVals) {
+    const minTerm = urlVals.minTerm;
+    const maxTerm = Math.max(minTerm, urlVals.maxTerm);
+    return {
+      ...DEFAULT_SETTINGS,
+      allowMultiply: urlVals.allowMultiply,
+      difficulty: urlVals.difficulty,
+      minTerm,
+      maxTerm,
+      ops: urlVals.ops,
+      customThreshold: urlVals.customThreshold,
+      customFactors: [...urlVals.customFactors],
+    };
+  }
+
+  const initialUrl = urlSettings.read();
+  const state = {
+    level: null,
+    session: null,
+    settings: extractSettings(initialUrl),
+    activeLevelId: initialUrl.level,
+    activeExpr: initialUrl.expr,
+  };
+
+  function syncUrl() {
+    urlSettings.write({
+      level: state.activeExpr ? defaultLevelId : state.activeLevelId,
+      expr: state.activeExpr || '',
+      allowMultiply: state.settings.allowMultiply,
+      difficulty: state.settings.difficulty,
+      minTerm: state.settings.minTerm,
+      maxTerm: state.settings.maxTerm,
+      ops: state.settings.ops,
+      customThreshold: state.settings.customThreshold,
+      customFactors: state.settings.customFactors,
+    });
+  }
 
   // Layout scaffold.
   const stageEl = el('div', { class: 'stage', id: 'stage' });
@@ -65,6 +164,7 @@ export function boot(mount) {
     onThemeSelect: (id) => themeSync.select(id),
     onChange: (s) => {
       state.settings = s;
+      syncUrl();
     },
   });
 
@@ -87,13 +187,28 @@ export function boot(mount) {
 
   buildLevelBar();
   buildToolbar();
-  loadLevel(allLevels[0].id);
+  applyUrlPuzzle(initialUrl);
+
+  urlSettings.onNavigate((next) => {
+    state.settings = extractSettings(next);
+    settings.setSettings(state.settings);
+    applyUrlPuzzle(next);
+  });
+
+  function applyUrlPuzzle(urlVals) {
+    if (urlVals.expr) {
+      if (state._customInput) state._customInput.value = urlVals.expr;
+      if (loadFromText(urlVals.expr, { syncUrl: false })) return;
+    }
+    if (state._customInput) state._customInput.value = '';
+    loadLevel(urlVals.level || defaultLevelId, { syncUrl: false });
+  }
 
   function buildLevelBar() {
     clear(levelBarEl);
-    levelBarEl.appendChild(el('span', { class: 'brand' }, 'Arithmetic Dynamics'));
     const sel = el('select', {
       class: 'level-select',
+      'aria-label': 'Select level',
       onChange: (e) => loadLevel(e.target.value),
     });
     for (const lvl of allLevels) {
@@ -113,7 +228,9 @@ export function boot(mount) {
       type: 'text',
       class: 'level-custom-input',
       placeholder: 'e.g. 4 + 19 * 2',
+      'aria-label': 'Custom expression',
     });
+    state._customInput = customInput;
     const loadCustom = () => {
       const text = customInput.value.trim();
       if (!text) return;
@@ -184,14 +301,18 @@ export function boot(mount) {
     state.session.on('solved', () => onSolved());
   }
 
-  function loadLevel(id) {
+  function loadLevel(id, { syncUrl: shouldSync = true } = {}) {
     const level = findLevel(id);
     if (!level) {
       console.warn(`[app] loadLevel: no level found for id "${id}"`);
       return;
     }
     console.log(`[app] loadLevel`, { id });
+    state.activeLevelId = id;
+    state.activeExpr = '';
+    if (state._customInput) state._customInput.value = '';
     startLevel(level, id);
+    if (shouldSync) syncUrl();
   }
 
   function loadGenerated() {
@@ -202,15 +323,19 @@ export function boot(mount) {
       maxTerm: s.maxTerm,
       ops: s.ops,
     });
+    state.activeLevelId = defaultLevelId;
+    state.activeExpr = level.start;
+    if (state._customInput) state._customInput.value = level.start;
     startLevel(level, null);
+    syncUrl();
   }
   // Build a level from a free-text expression the player typed in.
-  function loadFromText(text) {
+  function loadFromText(text, { syncUrl: shouldSync = true } = {}) {
     try {
       parse(text); // validate before committing
     } catch (err) {
       flashError(`Could not parse "${text}": ${err.message}`);
-      return;
+      return false;
     }
     const level = {
       id: null,
@@ -230,7 +355,11 @@ export function boot(mount) {
       stars: [{ id: 'solve', label: 'Solve it', test: (s) => s.isSolved() }],
       hint: null,
     };
+    state.activeLevelId = defaultLevelId;
+    state.activeExpr = text;
     startLevel(level, null);
+    if (shouldSync) syncUrl();
+    return true;
   }
 
   function startLevel(level, id) {
