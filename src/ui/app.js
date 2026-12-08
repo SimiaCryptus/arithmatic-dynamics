@@ -15,6 +15,8 @@ import { SplitChooser } from './split-chooser.js';
 import { GestureRecognizer } from './gestures.js';
 import { celebrate } from './animate.js';
 import { SettingsMenu, DEFAULT_SETTINGS } from './settings.js';
+import { themes, applyTheme } from '../../themes.js';
+import { createThemeSync } from '../color/themeSync.js';
 
 export function boot(mount) {
   console.log('[app] booting Arithmetic Dynamics');
@@ -41,12 +43,26 @@ export function boot(mount) {
     ]),
   );
 
+  let settings = null;
+  const themeSync = createThemeSync({
+    gameId: 'arithmatic-dynamics',
+    themes,
+    onApply: (themeId) => {
+      applyTheme(themeId);
+      document.documentElement.style.colorScheme = '';
+      settings?.syncTheme(themeId);
+    },
+  });
+
   const stage = new Stage(stageEl, { onSelect: handleSelect });
   const history = new History(historyEl, { onRewind: handleRewind });
   const radial = new RadialMenu(menuEl, { onVerb: applyVerb });
   const chooser = new SplitChooser(chooserEl, { onChoose: onSplitChoose });
-  const settings = new SettingsMenu(settingsEl, {
+  settings = new SettingsMenu(settingsEl, {
     settings: state.settings,
+    themes,
+    getTheme: () => themeSync.getTheme(),
+    onThemeSelect: (id) => themeSync.select(id),
     onChange: (s) => {
       state.settings = s;
     },

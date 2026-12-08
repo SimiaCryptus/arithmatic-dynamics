@@ -5,6 +5,7 @@
   "private": true,
   "description": "Touch-first puzzle game teaching the mechanics of arithmetic.",
   "scripts": {
+    "solve:theme": "node .themecad/themecad.mjs solve theme.themecad.js --strict --json",
     "test": "node --test tests/",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",

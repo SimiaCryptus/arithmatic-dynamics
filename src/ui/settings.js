@@ -20,10 +20,13 @@ export const DEFAULT_SETTINGS = {
 };
 
 export class SettingsMenu {
-  constructor(root, { onChange, settings } = {}) {
+  constructor(root, { onChange, settings, themes = [], getTheme = null, onThemeSelect = null } = {}) {
     this.root = root;
     this.onChange = onChange;
     this.settings = { ...DEFAULT_SETTINGS, ...(settings || {}) };
+    this.themes = themes;
+    this.getTheme = getTheme;
+    this.onThemeSelect = onThemeSelect;
     this._offDoc = null;
     this._renderButton();
   }
@@ -197,6 +200,49 @@ export class SettingsMenu {
       rangeRow,
       opsRow,
     );
+
+    if (this.themes.length && this.onThemeSelect) {
+      const activeId = this.getTheme ? this.getTheme() : null;
+      const grid = el('div', { class: 'theme-picker-grid', role: 'group', 'aria-label': 'Theme' });
+      for (const theme of this.themes) {
+        const swatches = el('span', { class: 'theme-swatches', 'aria-hidden': 'true' }, [
+          el('span', {
+            class: 'theme-swatch-dot',
+            style: `background:${theme.swatches.canvas}`,
+          }),
+          el('span', {
+            class: 'theme-swatch-dot',
+            style: `background:${theme.swatches.brand}`,
+          }),
+          el('span', {
+            class: 'theme-swatch-dot',
+            style: `background:${theme.swatches.accent}`,
+          }),
+        ]);
+        const chip = el(
+          'button',
+          {
+            type: 'button',
+            class: 'theme-chip',
+            'data-theme-id': theme.id,
+            'aria-pressed': String(theme.id === activeId),
+            onClick: () => {
+              this.onThemeSelect(theme.id);
+              this.syncTheme(theme.id);
+            },
+          },
+          [swatches, el('span', { class: 'theme-chip-label' }, theme.label)],
+        );
+        grid.appendChild(chip);
+      }
+      panel.appendChild(
+        el('div', { class: 'settings-theme-section' }, [
+          el('span', { class: 'settings-label' }, 'Theme:'),
+          grid,
+        ]),
+      );
+    }
+
     this.root.appendChild(panel);
     this._panel = panel;
 
@@ -214,6 +260,13 @@ export class SettingsMenu {
     if (this._offDoc) {
       this._offDoc();
       this._offDoc = null;
+    }
+  }
+
+  syncTheme(themeId) {
+    if (!this._panel) return;
+    for (const chip of this._panel.querySelectorAll('.theme-chip')) {
+      chip.setAttribute('aria-pressed', String(chip.dataset.themeId === themeId));
     }
   }
 

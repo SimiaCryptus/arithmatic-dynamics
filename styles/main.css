@@ -1,16 +1,9 @@
 :root {
-  --bg: #1a0b3d;
-  --bg2: #2d1b69;
-  --panel: rgba(45, 27, 105, 0.72);
-  --panel-solid: #241355;
-  --ink: #f5f0ff;
-  --muted: #b9a7e8;
-  --accent: #ff3caf;
-  --accent2: #00e5ff;
-  --accent3: #ffd23f;
-  --accent4: #7dff6b;
-  --shadow: 0 4px 22px rgba(0, 0, 0, 0.4);
-  --glow: 0 0 16px rgba(255, 60, 175, 0.6);
+  color-scheme: dark;
+  --panel: color-mix(in oklab, var(--color-surface-1) 82%, transparent);
+  --panel-solid: var(--color-surface-1);
+  --shadow: 0 4px 22px rgba(0, 0, 0, 0.38);
+  --glow: 0 0 16px color-mix(in oklab, var(--color-brand) 55%, transparent);
   font-family:
     'Trebuchet MS',
     system-ui,
@@ -20,6 +13,23 @@
     sans-serif;
 }
 
+:root[data-theme-scheme='light'],
+:root[data-theme='newGame'],
+:root[data-theme='questLog'],
+:root[data-theme='powerUp'] {
+  color-scheme: light;
+  --shadow: 0 4px 18px rgba(0, 0, 0, 0.14);
+}
+
+:root[data-theme-scheme='dark'],
+:root[data-theme='mainMenu'],
+:root[data-theme='hardcoreMode'],
+:root[data-theme='synthwave'],
+:root[data-theme='hydroZone'],
+:root[data-theme='jungleBiome'] {
+  color-scheme: dark;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -27,12 +37,24 @@
 body {
   margin: 0;
   background:
-    radial-gradient(circle at 20% 10%, rgba(255, 60, 175, 0.25), transparent 45%),
-    radial-gradient(circle at 85% 20%, rgba(0, 229, 255, 0.22), transparent 40%),
-    radial-gradient(circle at 50% 90%, rgba(125, 255, 107, 0.18), transparent 45%),
-    linear-gradient(160deg, var(--bg), var(--bg2));
+    radial-gradient(
+      circle at 20% 10%,
+      color-mix(in oklab, var(--color-brand) 22%, transparent),
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 85% 20%,
+      color-mix(in oklab, var(--color-accent) 20%, transparent),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 50% 90%,
+      color-mix(in oklab, var(--color-success) 16%, transparent),
+      transparent 45%
+    ),
+    linear-gradient(160deg, var(--color-canvas), var(--color-surface-1));
   background-attachment: fixed;
-  color: var(--ink);
+  color: var(--color-text);
   -webkit-user-select: none;
   user-select: none;
   touch-action: manipulation;
@@ -44,6 +66,7 @@ body {
   display: flex;
   flex-direction: column;
 }
+
 .home-link {
   position: fixed;
   top: 0.75rem;
@@ -52,26 +75,32 @@ body {
   padding: 0.4rem 0.75rem;
   border-radius: 10px;
   background: var(--panel-solid);
-  border: 2px solid var(--accent2);
-  color: var(--ink);
+  border: 2px solid var(--color-accent);
+  color: var(--color-text);
   text-decoration: none;
   font-weight: 800;
   font-size: 0.9rem;
   box-shadow: var(--shadow);
 }
+
 .home-link:hover {
-  filter: brightness(1.15);
+  filter: brightness(1.12);
 }
 
 .level-bar {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 1rem;
   padding: 0.85rem 1.35rem;
-  background: linear-gradient(90deg, rgba(255, 60, 175, 0.2), rgba(0, 229, 255, 0.2));
+  background: linear-gradient(
+    90deg,
+    color-mix(in oklab, var(--color-brand) 16%, var(--color-surface-1)),
+    color-mix(in oklab, var(--color-accent) 16%, var(--color-surface-1))
+  );
   backdrop-filter: blur(8px);
   box-shadow: var(--shadow);
-  border-bottom: 2px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 2px solid color-mix(in oklab, var(--color-border) 45%, transparent);
   position: relative;
   z-index: 100;
 }
@@ -80,12 +109,16 @@ body {
   font-weight: 900;
   font-size: 1.35rem;
   letter-spacing: 0.5px;
-  background: linear-gradient(90deg, var(--accent3), var(--accent), var(--accent2));
+  background: linear-gradient(
+    90deg,
+    var(--color-warning),
+    var(--color-brand),
+    var(--color-accent)
+  );
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  text-shadow: 0 0 20px rgba(255, 60, 175, 0.3);
-  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.4));
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.25));
 }
 
 .level-select {
@@ -93,18 +126,19 @@ body {
   font-size: 1rem;
   padding: 0.4rem 0.6rem;
   border-radius: 10px;
-  border: 2px solid var(--accent2);
+  border: 2px solid var(--color-accent);
   background: var(--panel-solid);
-  color: var(--ink);
+  color: var(--color-text);
   cursor: pointer;
 }
+
 .level-custom-input {
   font-size: 1rem;
   padding: 0.4rem 0.6rem;
   border-radius: 10px;
-  border: 2px solid var(--accent3);
+  border: 2px solid var(--color-warning);
   background: var(--panel-solid);
-  color: var(--ink);
+  color: var(--color-text);
   min-width: 12rem;
 }
 
@@ -125,10 +159,10 @@ body {
 
 .status {
   min-height: 1.4rem;
-  color: var(--accent3);
+  color: var(--color-warning);
   font-size: 1rem;
   font-weight: 700;
-  text-shadow: 0 0 8px rgba(255, 210, 63, 0.4);
+  text-shadow: 0 0 8px color-mix(in oklab, var(--color-warning) 35%, transparent);
 }
 
 .stage-wrap {
@@ -136,13 +170,18 @@ body {
   flex: 1;
   min-height: 240px;
   background:
-    radial-gradient(circle at 50% 40%, rgba(0, 229, 255, 0.12), transparent 70%), var(--panel);
+    radial-gradient(
+      circle at 50% 40%,
+      color-mix(in oklab, var(--color-accent) 12%, transparent),
+      transparent 70%
+    ),
+    var(--panel);
   backdrop-filter: blur(6px);
   border-radius: 22px;
   box-shadow:
     var(--shadow),
-    inset 0 0 40px rgba(255, 60, 175, 0.08);
-  border: 2px solid rgba(255, 255, 255, 0.14);
+    inset 0 0 40px color-mix(in oklab, var(--color-brand) 8%, transparent);
+  border: 2px solid color-mix(in oklab, var(--color-border) 45%, transparent);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -155,8 +194,12 @@ body {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    linear-gradient(color-mix(in oklab, var(--color-text) 6%, transparent) 1px, transparent 1px),
+    linear-gradient(
+      90deg,
+      color-mix(in oklab, var(--color-text) 6%, transparent) 1px,
+      transparent 1px
+    );
   background-size: 32px 32px;
   pointer-events: none;
 }
@@ -171,14 +214,13 @@ body {
   font-weight: 800;
   padding: 0.65rem 1.15rem;
   border-radius: 12px;
-  border: 2px solid rgba(255, 255, 255, 0.2);
-  background: linear-gradient(160deg, var(--accent), #c81f86);
+  border: 2px solid color-mix(in oklab, var(--color-on-brand) 20%, transparent);
+  background: linear-gradient(160deg, var(--color-brand), var(--color-brand-hover));
   box-shadow:
     var(--shadow),
-    0 0 12px rgba(255, 60, 175, 0.4);
+    0 0 12px color-mix(in oklab, var(--color-brand) 35%, transparent);
   cursor: pointer;
-  color: #fff;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  color: var(--color-on-brand);
   transition:
     transform 100ms ease,
     box-shadow 150ms ease,
@@ -186,10 +228,10 @@ body {
 }
 
 .tool-btn:hover {
-  filter: brightness(1.15);
+  filter: brightness(1.08);
   box-shadow:
     var(--shadow),
-    0 0 20px rgba(255, 60, 175, 0.7);
+    0 0 20px color-mix(in oklab, var(--color-brand) 60%, transparent);
 }
 
 .tool-btn:active {
@@ -202,7 +244,7 @@ body {
   backdrop-filter: blur(6px);
   border-radius: 22px;
   box-shadow: var(--shadow);
-  border: 2px solid rgba(255, 255, 255, 0.12);
+  border: 2px solid color-mix(in oklab, var(--color-border) 45%, transparent);
   padding: 1rem;
   overflow-y: auto;
   max-height: 70vh;
@@ -211,8 +253,8 @@ body {
 .history-title {
   font-weight: 900;
   margin-bottom: 0.5rem;
-  color: var(--accent2);
-  text-shadow: 0 0 10px rgba(0, 229, 255, 0.4);
+  color: var(--color-accent);
+  text-shadow: 0 0 10px color-mix(in oklab, var(--color-accent) 35%, transparent);
   letter-spacing: 0.5px;
 }
 
@@ -224,33 +266,37 @@ body {
   cursor: pointer;
   font-size: 0.95rem;
   margin-bottom: 0.3rem;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: color-mix(in oklab, var(--color-surface-2) 65%, transparent);
+  border: 1px solid color-mix(in oklab, var(--color-border) 35%, transparent);
   transition: background 150ms ease;
 }
 
 .history-row:hover {
-  background: rgba(0, 229, 255, 0.18);
+  background: color-mix(in oklab, var(--color-accent) 18%, var(--color-surface-2));
 }
 
 .history-expr {
   font-weight: 700;
-  color: var(--ink);
+  color: var(--color-text);
 }
 
 .history-verb {
-  color: var(--accent3);
+  color: var(--color-warning);
   font-style: italic;
 }
 
 .solved-banner {
   margin-top: 0.75rem;
   padding: 0.9rem 1.1rem;
-  background: linear-gradient(135deg, rgba(125, 255, 107, 0.25), rgba(0, 229, 255, 0.25));
-  border: 2px solid var(--accent4);
+  background: linear-gradient(
+    135deg,
+    color-mix(in oklab, var(--color-success) 22%, var(--color-surface-1)),
+    color-mix(in oklab, var(--color-accent) 22%, var(--color-surface-1))
+  );
+  border: 2px solid var(--color-success);
   border-radius: 16px;
-  color: var(--accent4);
-  box-shadow: 0 0 24px rgba(125, 255, 107, 0.4);
+  color: var(--color-success);
+  box-shadow: 0 0 24px color-mix(in oklab, var(--color-success) 35%, transparent);
   animation: banner-pop 400ms ease;
 }
 
@@ -268,17 +314,17 @@ body {
 .solved-title {
   font-weight: 900;
   font-size: 1.2rem;
-  text-shadow: 0 0 12px rgba(125, 255, 107, 0.5);
+  text-shadow: 0 0 12px color-mix(in oklab, var(--color-success) 45%, transparent);
 }
 
 .solved-stars .star {
   font-size: 1.9rem;
-  color: rgba(255, 255, 255, 0.25);
+  color: color-mix(in oklab, var(--color-text-muted) 45%, transparent);
 }
 
 .solved-stars .star.earned {
-  color: var(--accent3);
-  text-shadow: 0 0 14px rgba(255, 210, 63, 0.8);
+  color: var(--color-warning);
+  text-shadow: 0 0 14px color-mix(in oklab, var(--color-warning) 75%, transparent);
   animation: star-spin 600ms ease;
 }
 
@@ -293,33 +339,36 @@ body {
 
 .error-note {
   margin-top: 0.4rem;
-  color: #ff8080;
+  color: var(--color-danger);
   font-size: 0.9rem;
   font-weight: 700;
-  text-shadow: 0 0 8px rgba(255, 60, 60, 0.4);
+  text-shadow: 0 0 8px color-mix(in oklab, var(--color-danger) 35%, transparent);
 }
+
 /* Settings menu */
 .settings {
   position: relative;
 }
+
 .settings-panel {
   position: absolute;
   top: calc(100% + 0.5rem);
   right: 0;
   z-index: 200;
-  min-width: 260px;
+  min-width: 280px;
   background: var(--panel-solid);
-  border: 2px solid var(--accent2);
+  border: 2px solid var(--color-accent);
   border-radius: 16px;
   box-shadow:
-    0 8px 28px rgba(0, 0, 0, 0.5),
-    0 0 20px rgba(0, 229, 255, 0.3);
+    var(--shadow),
+    0 0 20px color-mix(in oklab, var(--color-accent) 28%, transparent);
   padding: 1rem 1.1rem;
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
   animation: settings-pop 140ms ease;
 }
+
 @keyframes settings-pop {
   from {
     opacity: 0;
@@ -330,14 +379,16 @@ body {
     transform: translateY(0) scale(1);
   }
 }
+
 .settings-title {
   font-weight: 900;
-  color: var(--accent2);
+  color: var(--color-accent);
   font-size: 1.1rem;
-  border-bottom: 2px solid rgba(0, 229, 255, 0.3);
+  border-bottom: 2px solid color-mix(in oklab, var(--color-accent) 30%, transparent);
   padding-bottom: 0.5rem;
-  text-shadow: 0 0 10px rgba(0, 229, 255, 0.4);
+  text-shadow: 0 0 10px color-mix(in oklab, var(--color-accent) 35%, transparent);
 }
+
 .settings-row {
   display: flex;
   align-items: center;
@@ -345,30 +396,98 @@ body {
   font-size: 0.95rem;
   cursor: pointer;
 }
+
 .settings-label {
   min-width: 5rem;
-  color: var(--muted);
+  color: var(--color-text-muted);
 }
+
 .settings-difficulty {
   flex: 1;
   font-size: 0.95rem;
   padding: 0.4rem 0.5rem;
   border-radius: 8px;
-  border: 2px solid var(--accent);
-  background: var(--panel);
-  color: var(--ink);
+  border: 2px solid var(--color-brand);
+  background: var(--color-surface-2);
+  color: var(--color-text);
 }
+
 .settings-input {
-  background: var(--panel);
-  color: var(--ink);
-  border: 2px solid rgba(255, 255, 255, 0.2);
+  background: var(--color-surface-2);
+  color: var(--color-text);
+  border: 2px solid color-mix(in oklab, var(--color-border) 55%, transparent);
   border-radius: 8px;
+  padding: 0.25rem 0.4rem;
 }
+
 .settings-row input[type='checkbox'] {
   width: 1.1rem;
   height: 1.1rem;
-  accent-color: var(--accent);
+  accent-color: var(--color-brand);
 }
+
+/* In-game ThemeCAD theme picker */
+.settings-theme-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-top: 1px solid color-mix(in oklab, var(--color-border) 40%, transparent);
+  padding-top: 0.7rem;
+}
+
+.theme-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.theme-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.55rem;
+  border-radius: 10px;
+  border: 2px solid color-mix(in oklab, var(--color-border) 45%, transparent);
+  background: var(--color-surface-2);
+  color: var(--color-text);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+  transition:
+    border-color 140ms ease,
+    transform 100ms ease;
+}
+
+.theme-chip:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-1px);
+}
+
+.theme-chip[aria-pressed='true'] {
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 1px var(--color-brand);
+}
+
+.theme-swatches {
+  display: inline-flex;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.theme-swatch-dot {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  border: 1px solid color-mix(in oklab, var(--color-border) 60%, transparent);
+}
+
+.theme-chip-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .settings-panel,
   .solved-banner,

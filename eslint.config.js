@@ -5,7 +5,7 @@ import prettier from 'eslint-config-prettier';
 export default [
   // Ignore build artifacts and dependencies
   {
-    ignores: ['node_modules/**', 'dist/**', 'build/**', 'coverage/**'],
+    ignores: ['node_modules/**', 'dist/**', 'build/**', 'coverage/**', '.themecad/**', 'themes.js'],
   },
 
   // Base recommended rules
