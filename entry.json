@@ -1,13 +1,22 @@
 {
-  "id": "arithmatic-dynamics",
-  "title": "Arithmetic Dynamics",
-  "category": "game",
-  "section": "games",
-  "order": 4,
-  "href": "index.html",
-  "readme": "README.md",
-  "thumbnail": "logo.svg",
-  "icon": "AD",
-  "launchLabel": "Open Arithmetic Dynamics",
-  "pitch": "Split, swap, group, and combine chunky number tiles until a whole math problem shrinks down to a single answer. Every move keeps the total the same, so you can never break a puzzle—just experiment and find the cleanest path."
+    "id": "arithmatic-dynamics",
+    "title": "Arithmetic Dynamics",
+    "category": "game",
+    "href": "index.html",
+    "readme": "README.md",
+    "thumbnail": "logo.svg",
+    "screenshots": [
+        "demo/series/02-split-and-history/screenshots/03-round-twenty.png",
+        "demo/series/02-split-and-history/screenshots/02-split-chooser.png",
+        "demo/series/03-multiply-and-custom/screenshots/02-distributed.png",
+        "demo/series/03-multiply-and-custom/screenshots/04-factorized.png",
+        "demo/series/02-split-and-history/screenshots/04-solved-with-history.png",
+        "demo/series/03-multiply-and-custom/screenshots/05-random-puzzle.png"
+    ],
+    "display": "catalog-display.js",
+    "order": 4,
+    "section": "games",
+    "icon": "AD",
+    "launchLabel": "Open Arithmetic Dynamics",
+    "pitch": "Split, swap, group, and combine chunky number tiles until a whole math problem shrinks down to a single answer. Every move keeps the total the same, so you can never break a puzzle—just experiment and find the cleanest path."
 }
