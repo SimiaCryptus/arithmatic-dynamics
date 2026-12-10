@@ -3,20 +3,29 @@
   "slug": "01-core-moves",
   "title": "Episode 1 — Core Moves: Combine, Swap & Cancel",
   "projectName": "Arithmetic Dynamics",
-  "generatedAt": "2026-12-10T20:57:41.444Z",
+  "generatedAt": "2026-12-10T21:00:04.683Z",
   "theme": "mainMenu",
   "stats": {
     "sectionsTotal": 1,
-    "sectionsPassed": 0,
-    "sectionsFailed": 1,
-    "screenshots": 2
+    "sectionsPassed": 1,
+    "sectionsFailed": 0,
+    "screenshots": 4
   },
-  "video": null,
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "ttsProvider": "elevenlabs",
+    "ttsVoice": "eVbXsk380msCd98VvvmQ",
+    "ttsModel": "eleven_v4",
+    "durationSec": 62.32,
+    "cueCount": 5
+  },
   "timelineRelPath": "timeline.json",
   "sections": [
     {
       "title": "Episode 1: Core moves — combine, swap, ungroup, and cancel",
-      "status": "failed",
+      "status": "passed",
       "entries": [
         {
           "kind": "screenshot",
@@ -29,9 +38,21 @@
           "text": "Warmup solved in one combine move, displaying the Solved! = 23 banner and earned star.",
           "imageRelPath": "screenshots/02-warmup-solved.png",
           "alt": "Warmup solved in one combine move, displaying the Solved! = 23 banner and earned star."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Level add-02-swap solved by swapping 3 + 20 into 20 + 3 and combining for two golden stars.",
+          "imageRelPath": "screenshots/03-swap-solved.png",
+          "alt": "Level add-02-swap solved by swapping 3 + 20 into 20 + 3 and combining for two golden stars."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Ungrouped (7 + 3) − 3 and cancelled the inverse +3 / −3 pair straight to 7.",
+          "imageRelPath": "screenshots/04-cancel-solved.png",
+          "alt": "Ungrouped (7 + 3) − 3 and cancelled the inverse +3 / −3 pair straight to 7."
         }
       ],
-      "durationMs": 75001
+      "durationMs": 61956
     }
   ]
 }

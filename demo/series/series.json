@@ -1,14 +1,18 @@
 {
   "schemaVersion": 1,
   "projectName": "Arithmetic Dynamics",
-  "generatedAt": "2026-12-10T17:48:03.093Z",
+  "generatedAt": "2026-12-10T21:00:23.036Z",
   "episodes": [
     {
       "slug": "01-core-moves",
       "title": "Episode 1 — Core Moves: Combine, Swap & Cancel",
-      "hasVideo": false,
-      "hasSrt": false,
-      "hasVtt": false,
+      "duration": "62.3s",
+      "durationSec": 62.32,
+      "provider": "elevenlabs",
+      "cueCount": 5,
+      "hasVideo": true,
+      "hasSrt": true,
+      "hasVtt": true,
       "hasReport": true,
       "hasManifest": true,
       "hasTimeline": true
@@ -16,9 +20,9 @@
     {
       "slug": "02-split-and-history",
       "title": "Episode 2 — Splitting, Grouping & Path History",
-      "hasVideo": false,
-      "hasSrt": false,
-      "hasVtt": false,
+      "hasVideo": true,
+      "hasSrt": true,
+      "hasVtt": true,
       "hasReport": true,
       "hasManifest": true,
       "hasTimeline": true
@@ -26,9 +30,9 @@
     {
       "slug": "03-multiply-and-custom",
       "title": "Episode 3 — Multiplication, Factoring & Custom Expressions",
-      "hasVideo": false,
-      "hasSrt": false,
-      "hasVtt": false,
+      "hasVideo": true,
+      "hasSrt": true,
+      "hasVtt": true,
       "hasReport": true,
       "hasManifest": true,
       "hasTimeline": true
@@ -36,9 +40,9 @@
     {
       "slug": "04-difficulty-and-themes",
       "title": "Episode 4 — Difficulty Gates, Settings & ThemeCAD Themes",
-      "hasVideo": false,
-      "hasSrt": false,
-      "hasVtt": false,
+      "hasVideo": true,
+      "hasSrt": true,
+      "hasVtt": true,
       "hasReport": true,
       "hasManifest": true,
       "hasTimeline": true

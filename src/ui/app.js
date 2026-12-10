@@ -941,14 +941,16 @@ export function boot(mount) {
 
   function commit(verb, ...args) {
     const before = serialize(state.session.expr);
+    const prevSelection = selection;
+    selection = [];
     try {
       state.session.apply(verb, ...args);
       history.push(before, verb);
-      selection = [];
       stage.setSelection(null);
       radial.hide();
       autoUngroupPass();
     } catch (err) {
+      selection = prevSelection;
       console.warn(`[app] commit "${verb}" failed`, err);
       flashError(err.message);
     }
@@ -973,14 +975,16 @@ export function boot(mount) {
       return;
     }
     const before = serialize(state.session.expr);
+    const prevSelection = selection;
+    selection = [];
     try {
       state.session.apply('distribute', factorId, groupId);
       history.push(before, 'distribute');
-      selection = [];
       stage.setSelection(null);
       radial.hide();
       autoUngroupPass();
     } catch (err) {
+      selection = prevSelection;
       console.warn('[app] distribute failed', err);
       flashError(err.message);
     }

@@ -1,0 +1,20 @@
+1
+00:00:03,668 --> 00:00:12,548
+Welcome to Arithmetic Dynamics, a tactile math puzzle where you reshape chunky number tiles until an expression collapses to a single answer.
+
+2
+00:00:13,788 --> 00:00:23,228
+Every legal move preserves the exact value. Select twenty-five and two, then choose Combine from the radial menu to fold them into twenty-three.
+
+3
+00:00:24,332 --> 00:00:34,892
+In three plus twenty, addition is commutative. Select both tiles and tap Swap to put the glowing round twenty first, then combine them for two stars.
+
+4
+00:00:38,905 --> 00:00:49,065
+Next, let's unwrap a grouped expression. Tap the parenthesis to Ungroup seven plus three minus three, then select the opposing threes to Cancel them out.
+
+5
+00:00:50,358 --> 00:00:57,558
+No timers, no wrong answers — just safe, value-preserving moves that turn arithmetic into intuition.
+

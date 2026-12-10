@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "historyId": "800624d4-b841-408b-84d8-0e7569d3e3e8",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "build-composition.mjs": {
+      "hash": "d37fbe5ebcba784e6d0f7c443e560e5d0c147093f103867adbbde28db5963cd4",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/d3/d37fbe5ebcba784e6d0f7c443e560e5d0c147093f103867adbbde28db5963cd4"
+    },
+    "compositions/chapter-banner.html": {
+      "hash": "946eccf84e511a4f4de753aced26b9b70deea2ca68706202efff4b5c9adb7901",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/94/946eccf84e511a4f4de753aced26b9b70deea2ca68706202efff4b5c9adb7901"
+    },
+    "compositions/fx-overlay.html": {
+      "hash": "61f1e2b363dbaa0b8eb6886cface0bce9ac3b5ac27b6e30f6f2f2eb9a425daa6",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/61/61f1e2b363dbaa0b8eb6886cface0bce9ac3b5ac27b6e30f6f2f2eb9a425daa6"
+    },
+    "compositions/generated/banner-1.html": {
+      "hash": "52a0613d6ccb8e20ef36e8b886b05e6b30fb8ca1fb0b8fc92869665a5fea90b2",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/52/52a0613d6ccb8e20ef36e8b886b05e6b30fb8ca1fb0b8fc92869665a5fea90b2"
+    },
+    "compositions/generated/banner-2.html": {
+      "hash": "c820c23b478f1fa806d2ed33c2d6112f5404174a91060334e8920893e909265e",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/c8/c820c23b478f1fa806d2ed33c2d6112f5404174a91060334e8920893e909265e"
+    },
+    "compositions/generated/banner-3.html": {
+      "hash": "af09751f76e4f2e1225c7da78b892314ec0dd10ad765cfe3090c1d6174cb3717",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/af/af09751f76e4f2e1225c7da78b892314ec0dd10ad765cfe3090c1d6174cb3717"
+    },
+    "compositions/generated/banner-4.html": {
+      "hash": "cf1cf87d5d6897dddb3d64f20799574b6e2ddb7647a4da01f44a8395b1051c37",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/cf/cf1cf87d5d6897dddb3d64f20799574b6e2ddb7647a4da01f44a8395b1051c37"
+    },
+    "compositions/generated/fx-2-1.html": {
+      "hash": "e1b52f99b3a06987b295b30623cdbfcd157b5100f905483d68d0b34617cf4fa7",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/e1/e1b52f99b3a06987b295b30623cdbfcd157b5100f905483d68d0b34617cf4fa7"
+    },
+    "compositions/generated/fx-2-2.html": {
+      "hash": "625e679ce60241cfd73f92f4eca56ee86c0e71a59d2852f6a69abc7b7a15847c",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/62/625e679ce60241cfd73f92f4eca56ee86c0e71a59d2852f6a69abc7b7a15847c"
+    },
+    "compositions/generated/fx-3-1.html": {
+      "hash": "8403dce22e0c01bbd52f8bca282d0dbb28b1cae6dd83beb9a75e48431d373ea4",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/84/8403dce22e0c01bbd52f8bca282d0dbb28b1cae6dd83beb9a75e48431d373ea4"
+    },
+    "compositions/generated/fx-3-2.html": {
+      "hash": "21ae3b862d24130cd592f7466030c46b0efbb5185aac21e6677a80146a9a09e2",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/21/21ae3b862d24130cd592f7466030c46b0efbb5185aac21e6677a80146a9a09e2"
+    },
+    "compositions/generated/fx-4-1.html": {
+      "hash": "292bff98891222a77d5e268d3e9b6488254a222ff3d752f56f0ebea784d5960c",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/29/292bff98891222a77d5e268d3e9b6488254a222ff3d752f56f0ebea784d5960c"
+    },
+    "compositions/generated/fx-4-2.html": {
+      "hash": "fd2fb1a25df9a6638db65b1d7a96af564be34919408d77c5418d0ca61657267a",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/fd/fd2fb1a25df9a6638db65b1d7a96af564be34919408d77c5418d0ca61657267a"
+    },
+    "compositions/intro.html": {
+      "hash": "4f1b480ef23f00b4a2ab2f84fac7e8f53c9003d9d3e195866f91b26775154eed",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/4f/4f1b480ef23f00b4a2ab2f84fac7e8f53c9003d9d3e195866f91b26775154eed"
+    },
+    "compositions/outro.html": {
+      "hash": "08a5773a73a2571f4f9a3ae58b08d7ec52d2d9ec4fc3d899cb99010f28d89cbf",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/08/08a5773a73a2571f4f9a3ae58b08d7ec52d2d9ec4fc3d899cb99010f28d89cbf"
+    },
+    "index.html": {
+      "hash": "b8eed64036333567e21621d32ee644eaf2f7fbf59d4be15a73e66d275cc5a450",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/b8/b8eed64036333567e21621d32ee644eaf2f7fbf59d4be15a73e66d275cc5a450"
+    },
+    "render.sh": {
+      "hash": "b0129dd8d52831623cb2ff722425c81f5be58c29adf7fe78ed23b074d900ade4",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/b0/b0129dd8d52831623cb2ff722425c81f5be58c29adf7fe78ed23b074d900ade4"
+    },
+    "trailer.config.json": {
+      "hash": "54f2c2ff815cd16043463dba5fd4b2a8f69b07d0ee86352e1240c7ec12d7b6ee",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/54/54f2c2ff815cd16043463dba5fd4b2a8f69b07d0ee86352e1240c7ec12d7b6ee"
+    },
+    "assets/clips/01-core-moves.mp4": {
+      "hash": "f43e11d1cfcc355c36d8f7c571bd41e147ec9869d71f5eb1dedc0dbac338ba7e",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/f4/f43e11d1cfcc355c36d8f7c571bd41e147ec9869d71f5eb1dedc0dbac338ba7e"
+    },
+    "assets/clips/02-split-and-history.mp4": {
+      "hash": "bce0944abc7cbf21346bcb676aecc6778ea06c3063dcfba04a46dc26e225c3af",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/bc/bce0944abc7cbf21346bcb676aecc6778ea06c3063dcfba04a46dc26e225c3af"
+    },
+    "assets/clips/03-multiply-and-custom.mp4": {
+      "hash": "0d2630fc38725753ec2210f4c0b02cbf1047b54e20df8a3706cf16d7771a7e44",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/0d/0d2630fc38725753ec2210f4c0b02cbf1047b54e20df8a3706cf16d7771a7e44"
+    },
+    "assets/clips/04-difficulty-and-themes.mp4": {
+      "hash": "ced17299cae36e5a15a0c8d336fba22318beff3d86b49d8f215d8aa6c93eca1c",
+      "content": "/home/andrew/.cache/hyperframes/history/800624d4-b841-408b-84d8-0e7569d3e3e8/blobs/ce/ced17299cae36e5a15a0c8d336fba22318beff3d86b49d8f215d8aa6c93eca1c"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "d3cd0559-4fb3-48f4-80c3-05191963a327"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "d3cd0559-4fb3-48f4-80c3-05191963a327",
+        "scope": "project",
+        "report": "/home/andrew/code/cognotik-sites/Games/games/arithmatic-dynamics/demo/main-video/.hyperframes/artifacts/checks/d3cd0559-4fb3-48f4-80c3-05191963a327.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796937196267,
+        "contentHash": "dedb71a1c4e012aace374582af581cbd8ea9b971d8cb77213efd5d6e73c0b7e4",
+        "revision": null,
+        "inputFingerprint": "e29f41b7fd66c91766890422de87f339806d4c87f07acb8e538e15afb6171d0f",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "e1dddd6e-224f-4d1c-b21d-61c3d07477d5",
+      "completedAt": 1796937227558,
+      "output": "/home/andrew/code/cognotik-sites/Games/games/arithmatic-dynamics/demo/demo.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
