@@ -1,0 +1,24 @@
+1
+00:00:02,767 --> 00:00:11,407
+Open the Settings menu to tailor Arithmetic Dynamics to any learner — from difficulty gates and random generator bounds to perceptual color themes.
+
+2
+00:00:12,483 --> 00:00:21,923
+In Hard difficulty, tiles never auto-combine. Instead, combining twenty-five minus two opens an answer prompt so you calculate the result yourself.
+
+3
+00:00:22,964 --> 00:00:27,524
+Enter twenty-three and click Check to confirm the move and earn the star.
+
+4
+00:00:28,838 --> 00:00:37,158
+Custom difficulty lets you set your own auto-combine threshold and allowed factors, while keeping every setting synced directly in the page address.
+
+5
+00:00:37,613 --> 00:00:48,973
+Every theme is built with perceptual OKLab color tokens. Switch from Main Menu to neon Synthwave, warm parchment Quest Log, or deep ocean Hydro Zone with a single click.
+
+6
+00:00:56,855 --> 00:01:04,215
+Shareable links, zero installs, and adaptive palettes — Arithmetic Dynamics is ready to play in any browser.
+

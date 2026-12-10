@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "slug": "03-multiply-and-custom",
+  "title": "Episode 3 — Multiplication, Factoring & Custom Expressions",
+  "projectName": "Arithmetic Dynamics",
+  "generatedAt": "2026-12-10T20:45:36.267Z",
+  "theme": "mainMenu",
+  "stats": {
+    "sectionsTotal": 1,
+    "sectionsPassed": 1,
+    "sectionsFailed": 0,
+    "screenshots": 5
+  },
+  "video": null,
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Episode 3: Multiplicative cancel, distribute, factorize, and random puzzles",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Level mul-02-cancel solved by ungrouping (6 × 5) ÷ 5 and cancelling the ×5 / ÷5 pair to 6.",
+          "imageRelPath": "screenshots/01-mul-cancel-solved.png",
+          "alt": "Level mul-02-cancel solved by ungrouping (6 × 5) ÷ 5 and cancelling the ×5 / ÷5 pair to 6."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Custom expression 3 × (10 + 4) distributed into 3 × 10 + 3 × 4.",
+          "imageRelPath": "screenshots/02-distributed.png",
+          "alt": "Custom expression 3 × (10 + 4) distributed into 3 × 10 + 3 × 4."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Distributed products combined into 30 + 12 and solved to 42.",
+          "imageRelPath": "screenshots/03-distribute-solved.png",
+          "alt": "Distributed products combined into 30 + 12 and solved to 42."
+        },
+        {
+          "kind": "screenshot",
+          "text": "12 × 5 prime-factorized into 2 × 2 × 3 × 5 so 2 and 5 can pair into a round 10.",
+          "imageRelPath": "screenshots/04-factorized.png",
+          "alt": "12 × 5 prime-factorized into 2 × 2 × 3 × 5 so 2 and 5 can pair into a round 10."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Fresh procedurally generated puzzle rolled via Random and synced to the expression bar and URL.",
+          "imageRelPath": "screenshots/05-random-puzzle.png",
+          "alt": "Fresh procedurally generated puzzle rolled via Random and synced to the expression bar and URL."
+        }
+      ],
+      "durationMs": 13077
+    }
+  ]
+}

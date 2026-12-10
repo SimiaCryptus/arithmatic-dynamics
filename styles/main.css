@@ -78,9 +78,10 @@ body {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.75rem 1rem;
-  padding: 0.85rem calc(1.35rem + env(safe-area-inset-right, 0px)) 0.85rem
-    max(1.35rem, var(--cognotik-safe-left, 0px));
+  gap: 0.65rem 0.85rem;
+  padding: max(0.85rem, env(safe-area-inset-top, 0px))
+    calc(1.35rem + env(safe-area-inset-right, 0px)) 0.85rem
+    max(1.35rem, var(--cognotik-safe-left, 0px), env(safe-area-inset-left, 0px));
   background: linear-gradient(
     90deg,
     color-mix(in oklab, var(--color-brand) 16%, var(--color-surface-1)),
@@ -95,7 +96,8 @@ body {
 
 .level-select {
   font-size: 1rem;
-  padding: 0.4rem 0.6rem;
+  min-height: 44px;
+  padding: 0.45rem 0.65rem;
   border-radius: 10px;
   border: 2px solid var(--color-accent);
   background: var(--panel-solid);
@@ -105,7 +107,8 @@ body {
 
 .level-custom-input {
   font-size: 1rem;
-  padding: 0.4rem 0.6rem;
+  min-height: 44px;
+  padding: 0.45rem 0.65rem;
   border-radius: 10px;
   border: 2px solid var(--color-warning);
   background: var(--panel-solid);
@@ -113,11 +116,32 @@ body {
   min-width: 12rem;
 }
 
+.classic-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-on-warning);
+  background: var(--color-warning);
+  border: 1px solid color-mix(in oklab, var(--color-on-warning) 22%, transparent);
+  box-shadow: 0 0 12px color-mix(in oklab, var(--color-warning) 40%, transparent);
+}
+
+.classic-badge[hidden] {
+  display: none;
+}
+
 .main {
   flex: 1;
   display: flex;
   gap: 1rem;
-  padding: 1rem;
+  padding: 1rem calc(1rem + env(safe-area-inset-right, 0px))
+    calc(1rem + env(safe-area-inset-bottom, 0px))
+    calc(1rem + env(safe-area-inset-left, 0px));
   align-items: stretch;
 }
 
@@ -158,6 +182,11 @@ body {
   justify-content: center;
   padding: 1.5rem;
   overflow: hidden;
+  touch-action: none;
+}
+
+.stage {
+  touch-action: none;
 }
 
 .stage-wrap::before {
@@ -177,13 +206,15 @@ body {
 
 .toolbar {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.75rem;
 }
 
 .tool-btn {
   font-size: 1rem;
   font-weight: 800;
-  padding: 0.65rem 1.15rem;
+  min-height: 44px;
+  padding: 0.6rem 1.1rem;
   border-radius: 12px;
   border: 2px solid color-mix(in oklab, var(--color-on-brand) 20%, transparent);
   background: linear-gradient(160deg, var(--color-brand), var(--color-brand-hover));
@@ -196,6 +227,18 @@ body {
     transform 100ms ease,
     box-shadow 150ms ease,
     filter 150ms ease;
+}
+
+.tool-btn-icon {
+  min-width: 44px;
+  padding: 0.6rem 0.8rem;
+}
+
+.tool-btn-secondary {
+  background: var(--color-surface-2);
+  color: var(--color-text);
+  border-color: color-mix(in oklab, var(--color-border) 60%, transparent);
+  box-shadow: var(--shadow);
 }
 
 .tool-btn:hover {
@@ -218,6 +261,7 @@ body {
   border: 2px solid color-mix(in oklab, var(--color-border) 45%, transparent);
   padding: 1rem;
   overflow-y: auto;
+  touch-action: pan-y;
   max-height: 70vh;
   max-height: 70dvh;
 }
@@ -309,6 +353,13 @@ body {
   }
 }
 
+.solved-best {
+  margin-top: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
 .error-note {
   margin-top: 0.4rem;
   color: var(--color-danger);
@@ -339,6 +390,10 @@ body {
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
+  max-height: calc(100vh - 6rem);
+  max-height: calc(100dvh - 6rem);
+  overflow-y: auto;
+  touch-action: pan-y;
   animation: settings-pop 140ms ease;
 }
 
@@ -461,8 +516,216 @@ body {
   white-space: nowrap;
 }
 
+/* Welcome overlay & Help modal */
+.overlay,
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(1rem, env(safe-area-inset-top, 0px)) max(1rem, env(safe-area-inset-right, 0px))
+    max(1rem, env(safe-area-inset-bottom, 0px)) max(1rem, env(safe-area-inset-left, 0px));
+  background: color-mix(in oklab, var(--color-canvas) 76%, transparent);
+  backdrop-filter: blur(8px);
+}
+
+.overlay[hidden],
+.modal[hidden] {
+  display: none;
+}
+
+.overlay-card {
+  width: min(520px, 100%);
+  max-height: calc(100vh - 2rem);
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  touch-action: pan-y;
+  background: var(--panel-solid);
+  border: 2px solid var(--color-accent);
+  border-radius: 22px;
+  box-shadow:
+    var(--shadow),
+    0 0 32px color-mix(in oklab, var(--color-accent) 30%, transparent);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  animation: settings-pop 160ms ease;
+}
+
+.welcome-title {
+  margin: 0;
+  font-size: clamp(1.6rem, 4.5vw, 2.1rem);
+  font-weight: 900;
+  color: var(--color-accent);
+  text-shadow: 0 0 14px color-mix(in oklab, var(--color-accent) 38%, transparent);
+  text-align: center;
+}
+
+.welcome-pitch {
+  margin: 0;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.mode-selector {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.mode-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-height: 64px;
+  padding: 0.75rem 0.85rem;
+  border-radius: 14px;
+  border: 2px solid color-mix(in oklab, var(--color-border) 50%, transparent);
+  background: var(--color-surface-2);
+  color: var(--color-text);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color 140ms ease,
+    box-shadow 140ms ease,
+    transform 100ms ease;
+}
+
+.mode-btn:hover {
+  border-color: var(--color-accent);
+}
+
+.mode-btn[aria-pressed='true'] {
+  border-color: var(--color-brand);
+  background: color-mix(in oklab, var(--color-brand) 16%, var(--color-surface-2));
+  box-shadow: 0 0 0 1px var(--color-brand);
+}
+
+.mode-btn-title {
+  font-size: 1rem;
+  font-weight: 900;
+  color: var(--color-text);
+}
+
+.mode-btn-desc {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  line-height: 1.3;
+}
+
+.welcome-actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.welcome-play-btn {
+  min-width: 140px;
+  font-size: 1.1rem;
+}
+
+.help-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-bottom: 2px solid color-mix(in oklab, var(--color-accent) 30%, transparent);
+  padding-bottom: 0.6rem;
+}
+
+.help-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: var(--color-accent);
+}
+
+.help-close-btn {
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 10px;
+  border: 2px solid color-mix(in oklab, var(--color-border) 55%, transparent);
+  background: var(--color-surface-2);
+  color: var(--color-text);
+  font-size: 1.1rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.help-close-btn:hover {
+  border-color: var(--color-accent);
+}
+
+.help-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+.help-section h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+  color: var(--color-warning);
+}
+
+.help-section ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.shortcut-list {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem 0.75rem;
+}
+
+.shortcut-list > div {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.shortcut-list dt {
+  margin: 0;
+}
+
+.shortcut-list dd {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--color-text-muted);
+}
+
+kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.8rem;
+  padding: 0.15rem 0.45rem;
+  border-radius: 6px;
+  border: 1px solid color-mix(in oklab, var(--color-border) 65%, transparent);
+  background: var(--color-surface-2);
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .settings-panel,
+  .overlay-card,
   .solved-banner,
   .solved-stars .star.earned {
     animation: none;
@@ -476,5 +739,44 @@ body {
 
   .history {
     width: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .level-bar {
+    gap: 0.5rem;
+    padding: max(0.65rem, env(safe-area-inset-top, 0px))
+      calc(0.75rem + env(safe-area-inset-right, 0px)) 0.65rem
+      max(0.75rem, var(--cognotik-safe-left, 0px), env(safe-area-inset-left, 0px));
+  }
+
+  .level-custom-input {
+    flex: 1 1 10rem;
+    min-width: 8rem;
+  }
+
+  .settings {
+    margin-left: 0;
+  }
+
+  .settings-panel {
+    position: fixed;
+    top: max(4rem, env(safe-area-inset-top, 0px));
+    right: max(0.75rem, env(safe-area-inset-right, 0px));
+    left: max(0.75rem, env(safe-area-inset-left, 0px));
+    min-width: 0;
+    max-height: calc(100vh - 5rem);
+    max-height: calc(100dvh - 5rem);
+    overflow-y: auto;
+    touch-action: pan-y;
+  }
+
+  .mode-selector,
+  .shortcut-list {
+    grid-template-columns: 1fr;
+  }
+
+  .toolbar .tool-btn {
+    flex: 1 1 auto;
   }
 }

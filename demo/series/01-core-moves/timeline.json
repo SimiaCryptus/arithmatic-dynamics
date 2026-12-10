@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "slug": "01-core-moves",
+  "title": "Episode 1 — Core Moves: Combine, Swap & Cancel",
+  "projectName": "Arithmetic Dynamics",
+  "generatedAt": "2026-12-10T20:57:41.441Z",
+  "clockOriginEpochMs": 1796936184571,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "durationMs": 76870
+  },
+  "segments": {
+    "introSplash": {
+      "startMs": 18,
+      "endMs": 2610,
+      "durationMs": 2592,
+      "label": "Core Moves"
+    },
+    "gameplay": {
+      "startMs": 2610,
+      "endMs": 76870,
+      "durationMs": 74260,
+      "label": "gameplay"
+    },
+    "outroSplash": null,
+    "sections": [
+      {
+        "title": "Episode 1: Core moves — combine, swap, ungroup, and cancel",
+        "status": "failed",
+        "startMs": 0,
+        "endMs": 74936,
+        "durationMs": 75001
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "splash_intro",
+      "label": "Core Moves",
+      "startMs": 18,
+      "endMs": 2610,
+      "box": {
+        "x": 164.3,
+        "y": 323.9,
+        "width": 1111.5,
+        "height": 370.4,
+        "normX": 0.1141,
+        "normY": 0.3239,
+        "normWidth": 0.7718,
+        "normHeight": 0.3704
+      },
+      "data": {
+        "badge": "Episode 1",
+        "title": "Core Moves",
+        "subtitle": "Combine, swap, ungroup, and cancel tiles with zero-risk moves.",
+        "commands": [
+          "Combine",
+          "Swap",
+          "Ungroup",
+          "Cancel"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2592
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 3973,
+      "endMs": 12853,
+      "durationMs": 8880,
+      "data": {
+        "cueIndex": 1,
+        "text": "Welcome to Arithmetic Dynamics, a tactile math puzzle where you reshape chunky number tiles until an expression collapses to a single answer.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 2
+    },
+    {
+      "kind": "screenshot",
+      "label": "opening-warmup",
+      "startMs": 13412,
+      "endMs": 14088,
+      "data": {
+        "slug": "opening-warmup",
+        "narrative": "Opening warmup level (25 − 2) with round-number glow on 25 and hint bar above the stage.",
+        "imageRelPath": "screenshots/01-opening-warmup.png",
+        "index": 1
+      },
+      "id": 3,
+      "durationMs": 676
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 14088,
+      "endMs": 23528,
+      "durationMs": 9440,
+      "data": {
+        "cueIndex": 2,
+        "text": "Every legal move preserves the exact value. Select twenty-five and two, then choose Combine from the radial menu to fold them into twenty-three.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 4
+    },
+    {
+      "kind": "click",
+      "label": "25",
+      "startMs": 15625,
+      "endMs": 16081,
+      "point": {
+        "x": 522,
+        "y": 524.2,
+        "normX": 0.3625,
+        "normY": 0.5242
+      },
+      "box": {
+        "x": 492,
+        "y": 495.4,
+        "width": 60,
+        "height": 57.6,
+        "normX": 0.3417,
+        "normY": 0.4954,
+        "normWidth": 0.0417,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num tile-round",
+        "role": "button",
+        "text": "25"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 14101
+      },
+      "id": 5,
+      "durationMs": 456
+    },
+    {
+      "kind": "click",
+      "label": "2",
+      "startMs": 17545,
+      "endMs": 18026,
+      "point": {
+        "x": 646.4,
+        "y": 524.2,
+        "normX": 0.4489,
+        "normY": 0.5242
+      },
+      "box": {
+        "x": 620.8,
+        "y": 495.4,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.4311,
+        "normY": 0.4954,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "2"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 16088
+      },
+      "id": 6,
+      "durationMs": 481
+    },
+    {
+      "kind": "click",
+      "label": "⊕ Combine",
+      "startMs": 19520,
+      "endMs": 20029,
+      "point": {
+        "x": 648.4,
+        "y": 440,
+        "normX": 0.4503,
+        "normY": 0.44
+      },
+      "box": {
+        "x": 612.1,
+        "y": 405.6,
+        "width": 72.6,
+        "height": 69,
+        "normX": 0.425,
+        "normY": 0.4056,
+        "normWidth": 0.0504,
+        "normHeight": 0.069
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "⊕ Combine"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 18036
+      },
+      "id": 7,
+      "durationMs": 509
+    },
+    {
+      "kind": "screenshot",
+      "label": "warmup-solved",
+      "startMs": 24003,
+      "endMs": 24533,
+      "data": {
+        "slug": "warmup-solved",
+        "narrative": "Warmup solved in one combine move, displaying the Solved! = 23 banner and earned star.",
+        "imageRelPath": "screenshots/02-warmup-solved.png",
+        "index": 2
+      },
+      "id": 8,
+      "durationMs": 530
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 24533,
+      "endMs": 35093,
+      "durationMs": 10560,
+      "data": {
+        "cueIndex": 3,
+        "text": "In three plus twenty, addition is commutative. Select both tiles and tap Swap to put the glowing round twenty first, then combine them for two stars.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 9
+    },
+    {
+      "kind": "select",
+      "label": "Select level",
+      "startMs": 24533,
+      "endMs": 25949,
+      "point": {
+        "x": 100.5,
+        "y": 35.6,
+        "normX": 0.0698,
+        "normY": 0.0356
+      },
+      "box": {
+        "x": 21.6,
+        "y": 13.6,
+        "width": 157.8,
+        "height": 44,
+        "normX": 0.015,
+        "normY": 0.0136,
+        "normWidth": 0.1096,
+        "normHeight": 0.044
+      },
+      "target": {
+        "tag": "select",
+        "className": "level-select",
+        "ariaLabel": "Select level",
+        "text": "add-01-warmup add-02-swap add-03-plus-19 add-04-cancel mul-01-warmup mul-02-canc"
+      },
+      "data": {
+        "value": "add-02-swap"
+      },
+      "id": 10,
+      "durationMs": 1416
+    },
+    {
+      "kind": "click",
+      "label": "3",
+      "startMs": 27511,
+      "endMs": 27986,
+      "point": {
+        "x": 517.6,
+        "y": 524.2,
+        "normX": 0.3595,
+        "normY": 0.5242
+      },
+      "box": {
+        "x": 492,
+        "y": 495.4,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.3417,
+        "normY": 0.4954,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "3"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 26063
+      },
+      "id": 11,
+      "durationMs": 475
+    },
+    {
+      "kind": "click",
+      "label": "20",
+      "startMs": 29471,
+      "endMs": 29929,
+      "point": {
+        "x": 642,
+        "y": 524.2,
+        "normX": 0.4458,
+        "normY": 0.5242
+      },
+      "box": {
+        "x": 612,
+        "y": 495.4,
+        "width": 60,
+        "height": 57.6,
+        "normX": 0.425,
+        "normY": 0.4954,
+        "normWidth": 0.0417,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num tile-round",
+        "role": "button",
+        "text": "20"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 27995
+      },
+      "id": 12,
+      "durationMs": 458
+    },
+    {
+      "kind": "click",
+      "label": "⇄ Swap",
+      "startMs": 31420,
+      "endMs": 31890,
+      "point": {
+        "x": 604.1,
+        "y": 440,
+        "normX": 0.4195,
+        "normY": 0.44
+      },
+      "box": {
+        "x": 577.1,
+        "y": 405.6,
+        "width": 54,
+        "height": 69,
+        "normX": 0.4007,
+        "normY": 0.4056,
+        "normWidth": 0.0375,
+        "normHeight": 0.069
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "⇄ Swap"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 29936
+      },
+      "id": 13,
+      "durationMs": 470
+    }
+  ]
+}

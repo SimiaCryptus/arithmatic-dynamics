@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Enter twenty-three and click Check to confirm the move and earn the star.",
+  "durationMs": 4560,
+  "createdAt": "2026-12-10T19:17:52.459Z"
+}

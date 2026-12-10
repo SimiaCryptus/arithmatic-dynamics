@@ -1,0 +1,59 @@
+{
+  "projectName": "Arithmetic Dynamics",
+  "tagline": "Split, swap, group, and combine chunky number tiles with value-preserving moves until an expression simplifies to a single answer.",
+  "repoUrl": "games.cognotik.com/games/arithmatic-dynamics/",
+  "outputPath": "../demo.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "theme": {
+    "canvas": "#090d16",
+    "surface": "#161923",
+    "brand": "#5ea8f9",
+    "accent": "#c391ee",
+    "text": "#e4ecf9",
+    "textMuted": "#a4abb8"
+  },
+  "intro": {
+    "durationSec": 3.2,
+    "eyebrow": "Cognotik Games",
+    "title": "Arithmetic Dynamics",
+    "subtitle": "Value-preserving math puzzles: split, swap, factor, and simplify.",
+    "badges": ["Value-Preserving Moves", "Split, Swap & Factor", "8 ThemeCAD Palettes"]
+  },
+  "outro": {
+    "durationSec": 3.8,
+    "heading": "Play Arithmetic Dynamics",
+    "subtitle": "Play free in your browser — zero installs, open source on GitHub.",
+    "url": "games.cognotik.com/games/arithmatic-dynamics/",
+    "cta": "Play Now"
+  },
+  "defaults": {
+    "trimMode": "gameplay",
+    "maxDurationSec": 13,
+    "playbackRate": 1.0,
+    "hasAudio": true,
+    "showChapterBanner": true,
+    "chapterBannerDurationSec": 3.0,
+    "showCallouts": true,
+    "maxCalloutsPerClip": 2
+  },
+  "clips": [
+    {
+      "slug": "01-core-moves",
+      "label": "Core Moves: Combine, Swap & Cancel"
+    },
+    {
+      "slug": "02-split-and-history",
+      "label": "Splitting, Grouping & Path History"
+    },
+    {
+      "slug": "03-multiply-and-custom",
+      "label": "Multiplication, Factoring & Custom Expressions"
+    },
+    {
+      "slug": "04-difficulty-and-themes",
+      "label": "Difficulty Gates, Settings & ThemeCAD Themes"
+    }
+  ]
+}

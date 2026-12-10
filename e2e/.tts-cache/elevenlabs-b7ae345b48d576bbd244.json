@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Whenever you want a fresh challenge, click Random to generate a new puzzle on demand, complete with a shareable link in the address bar.",
+  "durationMs": 7600,
+  "createdAt": "2026-12-10T19:15:59.443Z"
+}

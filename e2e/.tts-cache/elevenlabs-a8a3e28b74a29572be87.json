@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Custom difficulty lets you set your own auto-combine threshold and allowed factors, while keeping every setting synced directly in the page address.",
+  "durationMs": 8320,
+  "createdAt": "2026-12-10T19:17:55.112Z"
+}

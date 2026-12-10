@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "slug": "02-split-and-history",
+  "title": "Episode 2 — Splitting, Grouping & Path History",
+  "projectName": "Arithmetic Dynamics",
+  "generatedAt": "2026-12-10T20:45:23.134Z",
+  "theme": "mainMenu",
+  "stats": {
+    "sectionsTotal": 1,
+    "sectionsPassed": 1,
+    "sectionsFailed": 0,
+    "screenshots": 5
+  },
+  "video": null,
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Episode 2: Splitting numbers, grouping, and rewinding history",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Level add-03-plus-19 (4 + 19) ready for multi-step decomposition.",
+          "imageRelPath": "screenshots/01-plus-19-start.png",
+          "alt": "Level add-03-plus-19 (4 + 19) ready for multi-step decomposition."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Split slider chooser set to 16 + 3 before committing the decomposition of 19.",
+          "imageRelPath": "screenshots/02-split-chooser.png",
+          "alt": "Split slider chooser set to 16 + 3 before committing the decomposition of 19."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Terms 4 and 16 combined into a glowing round 20, leaving 20 + 3.",
+          "imageRelPath": "screenshots/03-round-twenty.png",
+          "alt": "Terms 4 and 16 combined into a glowing round 20, leaving 20 + 3."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Expression collapsed to 23 with all three stars earned and the full reasoning trail in Your Path.",
+          "imageRelPath": "screenshots/04-solved-with-history.png",
+          "alt": "Expression collapsed to 23 with all three stars earned and the full reasoning trail in Your Path."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Rewound back to 4 + 16 + 3 via the clickable Your Path history ribbon and Undo/Redo toolbar.",
+          "imageRelPath": "screenshots/05-history-rewind.png",
+          "alt": "Rewound back to 4 + 16 + 3 via the clickable Your Path history ribbon and Undo/Redo toolbar."
+        }
+      ],
+      "durationMs": 9135
+    }
+  ]
+}

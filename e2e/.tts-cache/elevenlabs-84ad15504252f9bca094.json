@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Every step is logged in the Your Path ribbon on the right. Click any earlier step to rewind immediately, or use Undo and Redo to explore alternate routes.",
+  "durationMs": 10160,
+  "createdAt": "2026-12-10T19:14:25.280Z"
+}

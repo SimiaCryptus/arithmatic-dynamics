@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Four plus nineteen is a classic mental-math puzzle. Instead of memorizing the sum, we can break nineteen apart into friendlier pieces.",
+  "durationMs": 8560,
+  "createdAt": "2026-12-10T19:14:16.757Z"
+}

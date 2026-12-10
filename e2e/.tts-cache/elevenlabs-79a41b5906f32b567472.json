@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Arithmetic Dynamics also handles multiplication and division as inverse pairs. Let's jump into Times and Divide, where multiplying by five and dividing by five cancel cleanly.",
+  "durationMs": 11280,
+  "createdAt": "2026-12-10T19:15:46.734Z"
+}

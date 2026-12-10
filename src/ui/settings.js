@@ -9,6 +9,7 @@
 import { el, clear, on } from '../util/dom.js';
 
 export const DEFAULT_SETTINGS = {
+  classicMode: false,
   allowMultiply: true,
   difficulty: 'easy',
   minTerm: 1,
@@ -59,6 +60,23 @@ export class SettingsMenu {
   open() {
     const panel = el('div', { class: 'settings-panel' });
 
+    // Classic Basics mode toggle.
+    const classicChk = el('input', {
+      type: 'checkbox',
+      id: 'settings-classic-mode',
+      checked: Boolean(this.settings.classicMode),
+    });
+    const mulLabelSpan = el('span', {}, this.settings.classicMode ? ' Enable ×' : ' Enable × ÷');
+    classicChk.addEventListener('change', () => {
+      this.settings.classicMode = classicChk.checked;
+      mulLabelSpan.textContent = this.settings.classicMode ? ' Enable ×' : ' Enable × ÷';
+      this._emit();
+    });
+    const classicRow = el('label', { class: 'settings-row', for: 'settings-classic-mode' }, [
+      classicChk,
+      el('span', {}, ' Classic Basics (+ and × only)'),
+    ]);
+
     // Multiply/divide toggle.
     const mulChk = el('input', {
       type: 'checkbox',
@@ -71,7 +89,7 @@ export class SettingsMenu {
     });
     const mulRow = el('label', { class: 'settings-row', for: 'settings-allow-multiply' }, [
       mulChk,
-      el('span', {}, ' Enable × ÷'),
+      mulLabelSpan,
     ]);
 
     // Difficulty selector.
@@ -194,6 +212,7 @@ export class SettingsMenu {
 
     panel.append(
       el('div', { class: 'settings-title' }, 'Settings'),
+      classicRow,
       mulRow,
       diffRow,
       customRow,
@@ -250,6 +269,10 @@ export class SettingsMenu {
     this._offDoc = on(document, 'pointerdown', (e) => {
       if (!this.root.contains(e.target)) this.close();
     });
+  }
+
+  isOpen() {
+    return Boolean(this._panel);
   }
 
   close() {

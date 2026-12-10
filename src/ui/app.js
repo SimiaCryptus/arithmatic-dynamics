@@ -2,7 +2,13 @@
 
 import { GameSession } from '../game/session.js';
 import { evaluateStars } from '../game/stars.js';
-import { allLevels, findLevel } from '../game/levels/index.js';
+import {
+  allLevels,
+  classicLevels,
+  getLevelsForMode,
+  findLevel,
+  CLASSIC_VERBS,
+} from '../game/levels/index.js';
 import { generateRandom } from '../game/generator.js';
 import { legalVerbs, combineNeedsInput } from '../core/legality.js';
 import { findNode, isNum, isSum, isProduct, isGroup, membersOf } from '../core/expression.js';
@@ -19,15 +25,76 @@ import { themes, applyTheme } from '../../themes.js';
 import { createThemeSync } from '../color/themeSync.js';
 import { createUrlSettings, parsers } from '../urlSettings.js';
 
+const BEST_STORAGE_PREFIX = 'arithmatic-dynamics:best:';
+
+function bestStorageKey(isClassic) {
+  return `${BEST_STORAGE_PREFIX}${isClassic ? 'classic' : 'signature'}`;
+}
+
+function readBestScores(isClassic) {
+  try {
+    const raw = localStorage.getItem(bestStorageKey(isClassic));
+    return raw ? JSON.parse(raw) : {};
+  } catch {
+    return {};
+  }
+}
+
+function recordBestScore(isClassic, levelId, moves, stars) {
+  if (!levelId) return null;
+  const scores = readBestScores(isClassic);
+  const prev = scores[levelId];
+  const next = {
+    bestMoves: prev ? Math.min(prev.bestMoves, moves) : moves,
+    bestStars: prev ? Math.max(prev.bestStars, stars) : stars,
+  };
+  scores[levelId] = next;
+  try {
+    localStorage.setItem(bestStorageKey(isClassic), JSON.stringify(scores));
+  } catch {
+    /* storage unavailable */
+  }
+  return next;
+}
+
+function hasNegativeOrFraction(node) {
+  if (!node) return false;
+  if (node.neg || node.recip) return true;
+  if (isNum(node)) return node.value < 0 || !Number.isInteger(node.value);
+  if (isGroup(node)) return hasNegativeOrFraction(node.child);
+  if (isSum(node) || isProduct(node)) {
+    return membersOf(node).some((m) => hasNegativeOrFraction(m));
+  }
+  return false;
+}
+
+function isEditableTarget(target) {
+  if (!target || typeof target !== 'object') return false;
+  const tag = target.tagName;
+  return tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || Boolean(target.isContentEditable);
+}
+
 export function boot(mount) {
   console.log('[app] booting Arithmetic Dynamics');
   const defaultLevelId = allLevels[0]?.id || '';
-  const levelIds = allLevels.map((l) => l.id);
+  const allLevelIds = [...allLevels, ...classicLevels].map((l) => l.id);
+  const rawSearchParams = new URLSearchParams(window.location.search);
+  const modeAliasClassic = rawSearchParams.get('mode') === 'classic';
+  const shouldBypassWelcome =
+    rawSearchParams.get('autostart') === '1' ||
+    rawSearchParams.get('autostart') === 'true' ||
+    rawSearchParams.has('room');
+
   const urlSettings = createUrlSettings({
     schema: {
+      classic: {
+        default: false,
+        parse: parsers.bool,
+        serialize: (val) => (val ? '1' : null),
+      },
       level: {
         default: defaultLevelId,
-        parse: parsers.enumOf(levelIds, defaultLevelId),
+        parse: parsers.enumOf(allLevelIds, defaultLevelId),
       },
       expr: {
         default: '',
@@ -83,11 +150,16 @@ export function boot(mount) {
     },
   });
 
-  function extractSettings(urlVals) {
+  function defaultLevelForMode(isClassic) {
+    return getLevelsForMode(isClassic)[0]?.id || defaultLevelId;
+  }
+
+  function extractSettings(urlVals, forceClassic = false) {
     const minTerm = urlVals.minTerm;
     const maxTerm = Math.max(minTerm, urlVals.maxTerm);
     return {
       ...DEFAULT_SETTINGS,
+      classicMode: Boolean(urlVals.classic || forceClassic),
       allowMultiply: urlVals.allowMultiply,
       difficulty: urlVals.difficulty,
       minTerm,
@@ -99,17 +171,20 @@ export function boot(mount) {
   }
 
   const initialUrl = urlSettings.read();
+  const initialSettings = extractSettings(initialUrl, modeAliasClassic);
   const state = {
     level: null,
     session: null,
-    settings: extractSettings(initialUrl),
+    settings: initialSettings,
     activeLevelId: initialUrl.level,
     activeExpr: initialUrl.expr,
   };
 
   function syncUrl() {
+    const modeDefault = defaultLevelForMode(state.settings.classicMode);
     urlSettings.write({
-      level: state.activeExpr ? defaultLevelId : state.activeLevelId,
+      classic: state.settings.classicMode,
+      level: state.activeExpr || state.activeLevelId === modeDefault ? defaultLevelId : state.activeLevelId,
       expr: state.activeExpr || '',
       allowMultiply: state.settings.allowMultiply,
       difficulty: state.settings.difficulty,
@@ -163,7 +238,11 @@ export function boot(mount) {
     getTheme: () => themeSync.getTheme(),
     onThemeSelect: (id) => themeSync.select(id),
     onChange: (s) => {
+      const classicChanged = Boolean(s.classicMode) !== Boolean(state.settings.classicMode);
       state.settings = s;
+      if (classicChanged) {
+        applyClassicModeUI({ reloadLevel: true });
+      }
       syncUrl();
     },
   });
@@ -185,13 +264,213 @@ export function boot(mount) {
     onDragSwap: (fromId, toId) => tryPair(fromId, toId, 'swap'),
   });
 
+  // Welcome overlay & Help modal elements (defined in index.html).
+  const welcomeOverlay = document.getElementById('welcome-overlay');
+  const welcomePlayBtn = document.getElementById('welcome-play-btn');
+  const welcomeHelpBtn = document.getElementById('welcome-help-btn');
+  const modeSignatureBtn = document.getElementById('mode-signature');
+  const modeClassicBtn = document.getElementById('mode-classic');
+  const helpModal = document.getElementById('help-modal');
+  const helpCloseBtn = document.getElementById('help-close-btn');
+  let lastFocusBeforeModal = null;
+
+  function isWelcomeOpen() {
+    return Boolean(welcomeOverlay && !welcomeOverlay.hidden);
+  }
+
+  function isHelpOpen() {
+    return Boolean(helpModal && !helpModal.hidden);
+  }
+
+  function showWelcome() {
+    if (!welcomeOverlay) return;
+    welcomeOverlay.hidden = false;
+    syncWelcomeModeButtons();
+    if (welcomePlayBtn) welcomePlayBtn.focus();
+  }
+
+  function hideWelcome() {
+    if (!welcomeOverlay) return;
+    welcomeOverlay.hidden = true;
+    const firstTile = stageEl.querySelector('.tile:not(.tile-op-sign)');
+    if (firstTile && typeof firstTile.focus === 'function') {
+      firstTile.focus();
+    }
+  }
+
+  function openHelp() {
+    if (!helpModal) return;
+    lastFocusBeforeModal = document.activeElement;
+    helpModal.hidden = false;
+    if (helpCloseBtn) helpCloseBtn.focus();
+  }
+
+  function closeHelp() {
+    if (!helpModal || helpModal.hidden) return;
+    helpModal.hidden = true;
+    if (lastFocusBeforeModal && typeof lastFocusBeforeModal.focus === 'function') {
+      lastFocusBeforeModal.focus();
+    }
+    lastFocusBeforeModal = null;
+  }
+
+  function syncWelcomeModeButtons() {
+    const isClassic = Boolean(state.settings.classicMode);
+    if (modeSignatureBtn) modeSignatureBtn.setAttribute('aria-pressed', String(!isClassic));
+    if (modeClassicBtn) modeClassicBtn.setAttribute('aria-pressed', String(isClassic));
+  }
+
+  function setClassicMode(isClassic, { reloadLevel = true, syncUrlNow = true } = {}) {
+    const next = Boolean(isClassic);
+    if (Boolean(state.settings.classicMode) === next) {
+      syncWelcomeModeButtons();
+      return;
+    }
+    state.settings = { ...state.settings, classicMode: next };
+    settings.setSettings(state.settings);
+    applyClassicModeUI({ reloadLevel });
+    if (syncUrlNow) syncUrl();
+  }
+
+  function populateLevelSelect() {
+    const sel = state._levelSelect;
+    if (!sel) return;
+    clear(sel);
+    const levels = getLevelsForMode(state.settings.classicMode);
+    for (const lvl of levels) {
+      sel.appendChild(el('option', { value: lvl.id }, lvl.id));
+    }
+  }
+
+  function applyClassicModeUI({ reloadLevel = false } = {}) {
+    const isClassic = Boolean(state.settings.classicMode);
+    document.documentElement.dataset.classic = isClassic ? 'true' : 'false';
+    mount.dataset.classic = isClassic ? 'true' : 'false';
+    if (state._classicBadge) {
+      state._classicBadge.hidden = !isClassic;
+    }
+    if (state._customInput) {
+      state._customInput.placeholder = isClassic ? 'e.g. 4 + 19 * 2' : 'e.g. 4 + 19 * 2';
+    }
+    syncWelcomeModeButtons();
+    populateLevelSelect();
+
+    if (reloadLevel) {
+      const modeLevels = getLevelsForMode(isClassic);
+      const currentValid =
+        !state.activeExpr && modeLevels.some((l) => l.id === state.activeLevelId);
+      if (!currentValid) {
+        loadLevel(defaultLevelForMode(isClassic), { syncUrl: false });
+      } else if (state._levelSelect) {
+        state._levelSelect.value = state.activeLevelId;
+      }
+      updateStatus();
+    }
+  }
+
+  if (modeSignatureBtn) {
+    modeSignatureBtn.addEventListener('click', () => setClassicMode(false));
+  }
+  if (modeClassicBtn) {
+    modeClassicBtn.addEventListener('click', () => setClassicMode(true));
+  }
+  if (welcomePlayBtn) {
+    welcomePlayBtn.addEventListener('click', () => hideWelcome());
+  }
+  if (welcomeHelpBtn) {
+    welcomeHelpBtn.addEventListener('click', () => openHelp());
+  }
+  if (helpCloseBtn) {
+    helpCloseBtn.addEventListener('click', () => closeHelp());
+  }
+  if (helpModal) {
+    helpModal.addEventListener('pointerdown', (e) => {
+      if (e.target === helpModal) closeHelp();
+    });
+  }
+
+  // Global keyboard handler: Escape closes topmost modal/drawer/selection or
+  // toggles the Welcome/Mode overlay; shortcuts never swallow Ctrl/Cmd/Alt
+  // browser shortcuts or fire inside form inputs.
+  document.addEventListener('keydown', (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+
+    if (e.key === 'Escape') {
+      if (isHelpOpen()) {
+        e.preventDefault();
+        closeHelp();
+        return;
+      }
+      if (chooser.isOpen()) {
+        e.preventDefault();
+        chooser.hide();
+        return;
+      }
+      if (settings.isOpen()) {
+        e.preventDefault();
+        settings.close();
+        return;
+      }
+      if (radial.isOpen() || selection.length > 0) {
+        e.preventDefault();
+        clearSelection();
+        return;
+      }
+      if (isWelcomeOpen()) {
+        e.preventDefault();
+        hideWelcome();
+        return;
+      }
+      e.preventDefault();
+      showWelcome();
+      return;
+    }
+
+    if (isEditableTarget(e.target)) return;
+
+    if (e.key === '?') {
+      e.preventDefault();
+      if (isHelpOpen()) closeHelp();
+      else openHelp();
+      return;
+    }
+
+    if (isWelcomeOpen() || isHelpOpen() || chooser.isOpen()) return;
+
+    const k = e.key.toLowerCase();
+    if (k === 'u') {
+      e.preventDefault();
+      state.session.undo();
+      syncHistoryToSession();
+    } else if (k === 'y') {
+      e.preventDefault();
+      state.session.redo();
+      syncHistoryToSession();
+    } else if (k === 'r') {
+      e.preventDefault();
+      state.session.reset();
+      history.reset();
+    } else if (k === 'n') {
+      e.preventDefault();
+      loadGenerated();
+    }
+  });
+
   buildLevelBar();
   buildToolbar();
+  applyClassicModeUI({ reloadLevel: false });
   applyUrlPuzzle(initialUrl);
+  if (modeAliasClassic) syncUrl();
+
+  if (!shouldBypassWelcome) {
+    showWelcome();
+  }
 
   urlSettings.onNavigate((next) => {
-    state.settings = extractSettings(next);
+    const navAliasClassic = new URLSearchParams(window.location.search).get('mode') === 'classic';
+    state.settings = extractSettings(next, navAliasClassic);
     settings.setSettings(state.settings);
+    applyClassicModeUI({ reloadLevel: false });
     applyUrlPuzzle(next);
   });
 
@@ -201,7 +480,11 @@ export function boot(mount) {
       if (loadFromText(urlVals.expr, { syncUrl: false })) return;
     }
     if (state._customInput) state._customInput.value = '';
-    loadLevel(urlVals.level || defaultLevelId, { syncUrl: false });
+    const modeLevels = getLevelsForMode(state.settings.classicMode);
+    const requested = urlVals.level;
+    const isValidForMode = modeLevels.some((l) => l.id === requested);
+    const targetId = isValidForMode ? requested : defaultLevelForMode(state.settings.classicMode);
+    loadLevel(targetId, { syncUrl: false });
   }
 
   function buildLevelBar() {
@@ -211,10 +494,19 @@ export function boot(mount) {
       'aria-label': 'Select level',
       onChange: (e) => loadLevel(e.target.value),
     });
-    for (const lvl of allLevels) {
-      sel.appendChild(el('option', { value: lvl.id }, lvl.id));
-    }
     state._levelSelect = sel;
+    populateLevelSelect();
+    const classicBadge = el(
+      'span',
+      {
+        id: 'classic-badge',
+        class: 'classic-badge',
+        title: 'Classic Basics Mode: positive integers with + and × only',
+        hidden: !state.settings.classicMode,
+      },
+      'CLASSIC',
+    );
+    state._classicBadge = classicBadge;
     const randBtn = el(
       'button',
       {
@@ -248,7 +540,18 @@ export function boot(mount) {
       },
       '⌨ Load',
     );
-    levelBarEl.append(sel, randBtn, customInput, customBtn, settingsEl);
+    const helpBtn = el(
+      'button',
+      {
+        class: 'tool-btn tool-btn-icon',
+        type: 'button',
+        'aria-label': 'How to play and keyboard shortcuts',
+        title: 'Help & Shortcuts (?)',
+        onClick: () => openHelp(),
+      },
+      '?',
+    );
+    levelBarEl.append(sel, classicBadge, randBtn, customInput, customBtn, helpBtn, settingsEl);
   }
 
   function buildToolbar() {
@@ -322,8 +625,9 @@ export function boot(mount) {
       minTerm: s.minTerm,
       maxTerm: s.maxTerm,
       ops: s.ops,
+      classic: Boolean(s.classicMode),
     });
-    state.activeLevelId = defaultLevelId;
+    state.activeLevelId = defaultLevelForMode(Boolean(s.classicMode));
     state.activeExpr = level.start;
     if (state._customInput) state._customInput.value = level.start;
     startLevel(level, null);
@@ -331,31 +635,39 @@ export function boot(mount) {
   }
   // Build a level from a free-text expression the player typed in.
   function loadFromText(text, { syncUrl: shouldSync = true } = {}) {
+    let parsedAst;
     try {
-      parse(text); // validate before committing
+      parsedAst = parse(text); // validate before committing
     } catch (err) {
       flashError(`Could not parse "${text}": ${err.message}`);
+      return false;
+    }
+    const isClassic = Boolean(state.settings.classicMode);
+    if (isClassic && hasNegativeOrFraction(parsedAst)) {
+      flashError('Classic Basics supports positive integers with + and × only.');
       return false;
     }
     const level = {
       id: null,
       start: text,
-      allowedVerbs: [
-        'split',
-        'factorize',
-        'swap',
-        'group',
-        'ungroup',
-        'combine',
-        'cancel',
-        'distribute',
-        'extract',
-      ],
-      allowedOps: ['+', '-', '*', '/'],
+      allowedVerbs: isClassic
+        ? [...CLASSIC_VERBS]
+        : [
+            'split',
+            'factorize',
+            'swap',
+            'group',
+            'ungroup',
+            'combine',
+            'cancel',
+            'distribute',
+            'extract',
+          ],
+      allowedOps: isClassic ? ['+', '*'] : ['+', '-', '*', '/'],
       stars: [{ id: 'solve', label: 'Solve it', test: (s) => s.isSolved() }],
       hint: null,
     };
-    state.activeLevelId = defaultLevelId;
+    state.activeLevelId = defaultLevelForMode(isClassic);
     state.activeExpr = text;
     startLevel(level, null);
     if (shouldSync) syncUrl();
@@ -380,8 +692,12 @@ export function boot(mount) {
   function updateStatus() {
     clear(statusEl);
     const s = state.session;
+    const isClassic = Boolean(state.settings.classicMode);
+    const best =
+      state.level && state.level.id ? readBestScores(isClassic)[state.level.id] : null;
+    const bestText = best ? ` · Best: ${best.bestMoves}` : '';
     const hintText = state.level.hint ? ` · Hint: ${state.level.hint}` : '';
-    statusEl.appendChild(el('span', {}, `Moves: ${s.moveCount}${hintText}`));
+    statusEl.appendChild(el('span', {}, `Moves: ${s.moveCount}${bestText}${hintText}`));
   }
   // Resolve the difficulty passed to legality checks. For 'custom' we pass a
   // parameter object { threshold, factors } that difficultyAllows understands;
@@ -441,8 +757,14 @@ export function boot(mount) {
     radial.hide();
   }
 
+  function allowedVerbsForCurrentMode() {
+    const base = state.session.allowedVerbs;
+    if (!state.settings.classicMode) return base;
+    return base.filter((v) => CLASSIC_VERBS.includes(v));
+  }
+
   function openMenu(ids, elm) {
-    const verbs = legalVerbs(state.session.expr, ids, state.session.allowedVerbs, {
+    const verbs = legalVerbs(state.session.expr, ids, allowedVerbsForCurrentMode(), {
       difficulty: resolveDifficulty(),
     });
     if (verbs.length === 0) {
@@ -697,7 +1019,7 @@ export function boot(mount) {
   // they are adjacent siblings; combine falls back to cancel when apt.
   function tryPair(fromId, toId, preferred) {
     if (!areAdjacentSiblings(fromId, toId)) return;
-    const verbs = legalVerbs(state.session.expr, [fromId, toId], state.session.allowedVerbs, {
+    const verbs = legalVerbs(state.session.expr, [fromId, toId], allowedVerbsForCurrentMode(), {
       difficulty: resolveDifficulty(),
     });
     let verb = preferred;
@@ -729,23 +1051,40 @@ export function boot(mount) {
   function onSolved() {
     radial.hide();
     const { earned } = evaluateStars(state.session, state.level);
-    const banner = el('div', { class: 'solved-banner' }, [
-      el('div', { class: 'solved-title' }, `Solved! = ${serialize(state.session.expr)}`),
-      el(
-        'div',
-        { class: 'solved-stars' },
-        state.level.stars.map((star) =>
-          el(
-            'span',
-            {
-              class: `star ${earned.includes(star.id) ? 'earned' : ''}`,
-              title: star.label || star.id,
-            },
-            earned.includes(star.id) ? '★' : '☆',
+    const isClassic = Boolean(state.settings.classicMode);
+    const best =
+      state.level && state.level.id
+        ? recordBestScore(isClassic, state.level.id, state.session.moveCount, earned.length)
+        : null;
+    const bestLine = best
+      ? el(
+          'div',
+          { class: 'solved-best' },
+          `${isClassic ? 'Classic' : 'Signature'} Best: ${best.bestMoves} ${best.bestMoves === 1 ? 'move' : 'moves'}`,
+        )
+      : null;
+    const banner = el(
+      'div',
+      { class: 'solved-banner' },
+      [
+        el('div', { class: 'solved-title' }, `Solved! = ${serialize(state.session.expr)}`),
+        el(
+          'div',
+          { class: 'solved-stars' },
+          state.level.stars.map((star) =>
+            el(
+              'span',
+              {
+                class: `star ${earned.includes(star.id) ? 'earned' : ''}`,
+                title: star.label || star.id,
+              },
+              earned.includes(star.id) ? '★' : '☆',
+            ),
           ),
         ),
-      ),
-    ]);
+        bestLine,
+      ].filter(Boolean),
+    );
     statusEl.appendChild(banner);
     celebrate(stageEl.querySelector('.tile'));
   }

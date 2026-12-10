@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "slug": "04-difficulty-and-themes",
+  "title": "Episode 4 — Difficulty Gates, Settings & ThemeCAD Themes",
+  "projectName": "Arithmetic Dynamics",
+  "generatedAt": "2026-12-10T20:45:46.054Z",
+  "clockOriginEpochMs": 1796935536335,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "durationMs": 9719
+  },
+  "segments": {
+    "introSplash": null,
+    "gameplay": {
+      "startMs": 0,
+      "endMs": 9719,
+      "durationMs": 9719,
+      "label": "gameplay"
+    },
+    "outroSplash": null,
+    "sections": [
+      {
+        "title": "Episode 4: Hard and custom difficulty modes, URL settings, and ThemeCAD themes",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 9702,
+        "durationMs": 9734
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "click",
+      "label": "⚙ Settings",
+      "startMs": 134,
+      "endMs": 299,
+      "point": {
+        "x": 1357.2,
+        "y": -143.5,
+        "normX": 0.9425,
+        "normY": -0.1435
+      },
+      "box": {
+        "x": 1296.1,
+        "y": -165.4,
+        "width": 122.3,
+        "height": 43.8,
+        "normX": 0.9,
+        "normY": -0.1654,
+        "normWidth": 0.085,
+        "normHeight": 0.0438
+      },
+      "target": {
+        "tag": "button",
+        "className": "tool-btn",
+        "text": "⚙ Settings"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 1,
+      "durationMs": 165
+    },
+    {
+      "kind": "screenshot",
+      "label": "settings-open",
+      "startMs": 647,
+      "endMs": 1457,
+      "data": {
+        "slug": "settings-open",
+        "narrative": "Settings panel open showing multiply toggle, difficulty selector, generator bounds, and ThemeCAD swatches.",
+        "imageRelPath": "screenshots/01-settings-open.png",
+        "index": 1
+      },
+      "id": 2,
+      "durationMs": 810
+    },
+    {
+      "kind": "select",
+      "label": "select",
+      "startMs": 1457,
+      "endMs": 1481,
+      "point": {
+        "x": 1216.9,
+        "y": 220.2,
+        "normX": 0.8451,
+        "normY": 0.2202
+      },
+      "box": {
+        "x": 1035.1,
+        "y": 202.3,
+        "width": 363.7,
+        "height": 35.8,
+        "normX": 0.7188,
+        "normY": 0.2023,
+        "normWidth": 0.2526,
+        "normHeight": 0.0358
+      },
+      "target": {
+        "tag": "select",
+        "className": "settings-difficulty",
+        "text": "Easy — any combination Medium — each < 5 or 2·5 factorable Hard — type every ans"
+      },
+      "data": {
+        "value": "hard"
+      },
+      "id": 3,
+      "durationMs": 24
+    },
+    {
+      "kind": "click",
+      "label": "⚙ Settings",
+      "startMs": 1486,
+      "endMs": 1656,
+      "point": {
+        "x": 1357.2,
+        "y": 35.5,
+        "normX": 0.9425,
+        "normY": 0.0355
+      },
+      "box": {
+        "x": 1296.1,
+        "y": 13.6,
+        "width": 122.3,
+        "height": 43.8,
+        "normX": 0.9,
+        "normY": 0.0136,
+        "normWidth": 0.085,
+        "normHeight": 0.0438
+      },
+      "target": {
+        "tag": "button",
+        "className": "tool-btn",
+        "text": "⚙ Settings"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 4,
+      "durationMs": 170
+    },
+    {
+      "kind": "click",
+      "label": "25",
+      "startMs": 1665,
+      "endMs": 1847,
+      "point": {
+        "x": 522,
+        "y": 523.3,
+        "normX": 0.3625,
+        "normY": 0.5233
+      },
+      "box": {
+        "x": 492,
+        "y": 494.5,
+        "width": 60,
+        "height": 57.6,
+        "normX": 0.3417,
+        "normY": 0.4945,
+        "normWidth": 0.0417,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num tile-round",
+        "role": "button",
+        "text": "25"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 5,
+      "durationMs": 182
+    },
+    {
+      "kind": "click",
+      "label": "2",
+      "startMs": 1852,
+      "endMs": 2031,
+      "point": {
+        "x": 646.4,
+        "y": 523.3,
+        "normX": 0.4489,
+        "normY": 0.5233
+      },
+      "box": {
+        "x": 620.8,
+        "y": 494.5,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.4311,
+        "normY": 0.4945,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "2"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 6,
+      "durationMs": 179
+    },
+    {
+      "kind": "click",
+      "label": "⊕ Combine",
+      "startMs": 2036,
+      "endMs": 2207,
+      "point": {
+        "x": 648.4,
+        "y": 448.2,
+        "normX": 0.4503,
+        "normY": 0.4482
+      },
+      "box": {
+        "x": 623,
+        "y": 424.1,
+        "width": 50.8,
+        "height": 48.3,
+        "normX": 0.4326,
+        "normY": 0.4241,
+        "normWidth": 0.0353,
+        "normHeight": 0.0483
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "⊕ Combine"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 7,
+      "durationMs": 171
+    },
+    {
+      "kind": "screenshot",
+      "label": "hard-mode-prompt",
+      "startMs": 2747,
+      "endMs": 3591,
+      "data": {
+        "slug": "hard-mode-prompt",
+        "narrative": "Hard difficulty prompts the player to type the answer when combining tiles.",
+        "imageRelPath": "screenshots/02-hard-mode-prompt.png",
+        "index": 2
+      },
+      "id": 8,
+      "durationMs": 844
+    },
+    {
+      "kind": "type",
+      "label": "type",
+      "startMs": 3591,
+      "endMs": 3609,
+      "point": {
+        "x": 492.6,
+        "y": 524.3,
+        "normX": 0.3421,
+        "normY": 0.5243
+      },
+      "box": {
+        "x": 460.6,
+        "y": 506.9,
+        "width": 64,
+        "height": 34.8,
+        "normX": 0.3199,
+        "normY": 0.5069,
+        "normWidth": 0.0444,
+        "normHeight": 0.0348
+      },
+      "target": {
+        "tag": "input",
+        "className": "chooser-input"
+      },
+      "data": {
+        "text": "23"
+      },
+      "id": 9,
+      "durationMs": 18
+    },
+    {
+      "kind": "click",
+      "label": "Check",
+      "startMs": 3609,
+      "endMs": 3866,
+      "point": {
+        "x": 581,
+        "y": 524.3,
+        "normX": 0.4035,
+        "normY": 0.5243
+      },
+      "box": {
+        "x": 537.4,
+        "y": 501.4,
+        "width": 87.2,
+        "height": 45.8,
+        "normX": 0.3732,
+        "normY": 0.5014,
+        "normWidth": 0.0605,
+        "normHeight": 0.0458
+      },
+      "target": {
+        "tag": "button",
+        "className": "chooser-btn",
+        "text": "Check"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 10,
+      "durationMs": 257
+    },
+    {
+      "kind": "screenshot",
+      "label": "hard-mode-solved",
+      "startMs": 5171,
+      "endMs": 5722,
+      "data": {
+        "slug": "hard-mode-solved",
+        "narrative": "Manual answer 23 verified and accepted, completing the level in Hard mode.",
+        "imageRelPath": "screenshots/03-hard-mode-solved.png",
+        "index": 3
+      },
+      "id": 11,
+      "durationMs": 551
+    },
+    {
+      "kind": "select",
+      "label": "Select level",
+      "startMs": 5722,
+      "endMs": 5741,
+      "point": {
+        "x": 99.7,
+        "y": 35.5,
+        "normX": 0.0692,
+        "normY": 0.0355
+      },
+      "box": {
+        "x": 21.6,
+        "y": 17.6,
+        "width": 156.2,
+        "height": 35.8,
+        "normX": 0.015,
+        "normY": 0.0176,
+        "normWidth": 0.1085,
+        "normHeight": 0.0358
+      },
+      "target": {
+        "tag": "select",
+        "className": "level-select",
+        "ariaLabel": "Select level",
+        "text": "add-01-warmup add-02-swap add-03-plus-19 add-04-cancel mul-01-warmup mul-02-canc"
+      },
+      "data": {
+        "value": "add-03-plus-19"
+      },
+      "id": 12,
+      "durationMs": 19
+    },
+    {
+      "kind": "click",
+      "label": "⚙ Settings",
+      "startMs": 5874,
+      "endMs": 5965,
+      "point": {
+        "x": 1357.2,
+        "y": 35.5,
+        "normX": 0.9425,
+        "normY": 0.0355
+      },
+      "box": {
+        "x": 1296.1,
+        "y": 13.6,
+        "width": 122.3,
+        "height": 43.8,
+        "normX": 0.9,
+        "normY": 0.0136,
+        "normWidth": 0.085,
+        "normHeight": 0.0438
+      },
+      "target": {
+        "tag": "button",
+        "className": "tool-btn",
+        "text": "⚙ Settings"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 13,
+      "durationMs": 91
+    },
+    {
+      "kind": "select",
+      "label": "select",
+      "startMs": 5970,
+      "endMs": 5988,
+      "point": {
+        "x": 1216.1,
+        "y": 215.8,
+        "normX": 0.8445,
+        "normY": 0.2158
+      },
+      "box": {
+        "x": 1037.8,
+        "y": 198.3,
+        "width": 356.5,
+        "height": 35.1,
+        "normX": 0.7207,
+        "normY": 0.1983,
+        "normWidth": 0.2475,
+        "normHeight": 0.0351
+      },
+      "target": {
+        "tag": "select",
+        "className": "settings-difficulty",
+        "text": "Easy — any combination Medium — each < 5 or 2·5 factorable Hard — type every ans"
+      },
+      "data": {
+        "value": "custom"
+      },
+      "id": 14,
+      "durationMs": 18
+    },
+    {
+      "kind": "click",
+      "label": "Synthwave",
+      "startMs": 5994,
+      "endMs": 6266,
+      "point": {
+        "x": 1264.3,
+        "y": 464.8,
+        "normX": 0.878,
+        "normY": 0.4648
+      },
+      "box": {
+        "x": 1135.2,
+        "y": 449.2,
+        "width": 258.3,
+        "height": 31.1,
+        "normX": 0.7883,
+        "normY": 0.4492,
+        "normWidth": 0.1794,
+        "normHeight": 0.0311
+      },
+      "target": {
+        "tag": "button",
+        "className": "theme-chip",
+        "text": "Synthwave"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 15,
+      "durationMs": 272
+    },
+    {
+      "kind": "screenshot",
+      "label": "theme-synthwave",
+      "startMs": 6596,
+      "endMs": 7234,
+      "data": {
+        "slug": "theme-synthwave",
+        "narrative": "Synthwave dark theme applied live with neon magenta and cyan OKLab accents.",
+        "imageRelPath": "screenshots/04-theme-synthwave.png",
+        "index": 4
+      },
+      "id": 16,
+      "durationMs": 638
+    },
+    {
+      "kind": "click",
+      "label": "Quest Log",
+      "startMs": 7234,
+      "endMs": 7426,
+      "point": {
+        "x": 997,
+        "y": 550.1,
+        "normX": 0.6924,
+        "normY": 0.5501
+      },
+      "box": {
+        "x": 865.2,
+        "y": 534.2,
+        "width": 263.6,
+        "height": 31.8,
+        "normX": 0.6009,
+        "normY": 0.5342,
+        "normWidth": 0.1831,
+        "normHeight": 0.0318
+      },
+      "target": {
+        "tag": "button",
+        "className": "theme-chip",
+        "text": "Quest Log"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 17,
+      "durationMs": 192
+    },
+    {
+      "kind": "screenshot",
+      "label": "theme-questlog",
+      "startMs": 7669,
+      "endMs": 8273,
+      "data": {
+        "slug": "theme-questlog",
+        "narrative": "Quest Log warm parchment light theme applied live via the ThemeCAD swatch picker.",
+        "imageRelPath": "screenshots/05-theme-questlog.png",
+        "index": 5
+      },
+      "id": 18,
+      "durationMs": 604
+    },
+    {
+      "kind": "click",
+      "label": "Hydro Zone",
+      "startMs": 8273,
+      "endMs": 8468,
+      "point": {
+        "x": 997,
+        "y": 511.9,
+        "normX": 0.6924,
+        "normY": 0.5119
+      },
+      "box": {
+        "x": 865.2,
+        "y": 496,
+        "width": 263.6,
+        "height": 31.8,
+        "normX": 0.6009,
+        "normY": 0.496,
+        "normWidth": 0.1831,
+        "normHeight": 0.0318
+      },
+      "target": {
+        "tag": "button",
+        "className": "theme-chip",
+        "text": "Hydro Zone"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 19,
+      "durationMs": 195
+    },
+    {
+      "kind": "click",
+      "label": "⚙ Settings",
+      "startMs": 8482,
+      "endMs": 8666,
+      "point": {
+        "x": 1357.2,
+        "y": 35.5,
+        "normX": 0.9425,
+        "normY": 0.0355
+      },
+      "box": {
+        "x": 1296.1,
+        "y": 13.6,
+        "width": 122.3,
+        "height": 43.8,
+        "normX": 0.9,
+        "normY": 0.0136,
+        "normWidth": 0.085,
+        "normHeight": 0.0438
+      },
+      "target": {
+        "tag": "button",
+        "className": "tool-btn",
+        "text": "⚙ Settings"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 20,
+      "durationMs": 184
+    },
+    {
+      "kind": "screenshot",
+      "label": "theme-hydrozone",
+      "startMs": 9017,
+      "endMs": 9702,
+      "data": {
+        "slug": "theme-hydrozone",
+        "narrative": "Hydro Zone deep ocean theme on the main play stage with Settings closed.",
+        "imageRelPath": "screenshots/06-theme-hydrozone.png",
+        "index": 6
+      },
+      "id": 21,
+      "durationMs": 685
+    }
+  ]
+}

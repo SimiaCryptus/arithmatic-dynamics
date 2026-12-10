@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Next, let's unwrap a grouped expression. Tap the parenthesis to Ungroup seven plus three minus three, then select the opposing threes to Cancel them out.",
+  "durationMs": 10160,
+  "createdAt": "2026-12-10T19:08:56.791Z"
+}

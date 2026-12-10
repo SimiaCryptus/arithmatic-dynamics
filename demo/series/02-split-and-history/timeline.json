@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "slug": "02-split-and-history",
+  "title": "Episode 2 — Splitting, Grouping & Path History",
+  "projectName": "Arithmetic Dynamics",
+  "generatedAt": "2026-12-10T20:45:23.133Z",
+  "clockOriginEpochMs": 1796935514011,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "durationMs": 9122
+  },
+  "segments": {
+    "introSplash": null,
+    "gameplay": {
+      "startMs": 0,
+      "endMs": 9122,
+      "durationMs": 9122,
+      "label": "gameplay"
+    },
+    "outroSplash": null,
+    "sections": [
+      {
+        "title": "Episode 2: Splitting numbers, grouping, and rewinding history",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 9104,
+        "durationMs": 9135
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "select",
+      "label": "Select level",
+      "startMs": 203,
+      "endMs": 246,
+      "point": {
+        "x": 99.7,
+        "y": -143.5,
+        "normX": 0.0692,
+        "normY": -0.1435
+      },
+      "box": {
+        "x": 21.6,
+        "y": -161.4,
+        "width": 156.2,
+        "height": 35.8,
+        "normX": 0.015,
+        "normY": -0.1614,
+        "normWidth": 0.1085,
+        "normHeight": 0.0358
+      },
+      "target": {
+        "tag": "select",
+        "className": "level-select",
+        "ariaLabel": "Select level",
+        "text": "add-01-warmup add-02-swap add-03-plus-19 add-04-cancel mul-01-warmup mul-02-canc"
+      },
+      "data": {
+        "value": "add-03-plus-19"
+      },
+      "id": 1,
+      "durationMs": 43
+    },
+    {
+      "kind": "screenshot",
+      "label": "plus-19-start",
+      "startMs": 483,
+      "endMs": 1029,
+      "data": {
+        "slug": "plus-19-start",
+        "narrative": "Level add-03-plus-19 (4 + 19) ready for multi-step decomposition.",
+        "imageRelPath": "screenshots/01-plus-19-start.png",
+        "index": 1
+      },
+      "id": 2,
+      "durationMs": 546
+    },
+    {
+      "kind": "click",
+      "label": "19",
+      "startMs": 1034,
+      "endMs": 1125,
+      "point": {
+        "x": 642,
+        "y": 344.3,
+        "normX": 0.4458,
+        "normY": 0.3443
+      },
+      "box": {
+        "x": 612,
+        "y": 315.5,
+        "width": 60,
+        "height": 57.6,
+        "normX": 0.425,
+        "normY": 0.3155,
+        "normWidth": 0.0417,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "19"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 3,
+      "durationMs": 91
+    },
+    {
+      "kind": "click",
+      "label": "✂ Split",
+      "startMs": 1129,
+      "endMs": 1589,
+      "point": {
+        "x": 644,
+        "y": 272.2,
+        "normX": 0.4472,
+        "normY": 0.2722
+      },
+      "box": {
+        "x": 626.6,
+        "y": 250.2,
+        "width": 34.7,
+        "height": 44.1,
+        "normX": 0.4352,
+        "normY": 0.2502,
+        "normWidth": 0.0241,
+        "normHeight": 0.0441
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "✂ Split"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 4,
+      "durationMs": 460
+    },
+    {
+      "kind": "range",
+      "label": "range",
+      "startMs": 1594,
+      "endMs": 1615,
+      "point": {
+        "x": 438.4,
+        "y": 286.9,
+        "normX": 0.3044,
+        "normY": 0.2869
+      },
+      "box": {
+        "x": 353.4,
+        "y": 281.3,
+        "width": 170,
+        "height": 11.2,
+        "normX": 0.2454,
+        "normY": 0.2813,
+        "normWidth": 0.118,
+        "normHeight": 0.0112
+      },
+      "target": {
+        "tag": "input",
+        "className": "chooser-range"
+      },
+      "data": {
+        "value": 16
+      },
+      "id": 5,
+      "durationMs": 21
+    },
+    {
+      "kind": "screenshot",
+      "label": "split-chooser",
+      "startMs": 1983,
+      "endMs": 2927,
+      "data": {
+        "slug": "split-chooser",
+        "narrative": "Split slider chooser set to 16 + 3 before committing the decomposition of 19.",
+        "imageRelPath": "screenshots/02-split-chooser.png",
+        "index": 2
+      },
+      "id": 6,
+      "durationMs": 944
+    },
+    {
+      "kind": "click",
+      "label": "Use",
+      "startMs": 2927,
+      "endMs": 3196,
+      "point": {
+        "x": 582,
+        "y": 559.3,
+        "normX": 0.4042,
+        "normY": 0.5593
+      },
+      "box": {
+        "x": 460.6,
+        "y": 536.4,
+        "width": 242.8,
+        "height": 45.8,
+        "normX": 0.3199,
+        "normY": 0.5364,
+        "normWidth": 0.1686,
+        "normHeight": 0.0458
+      },
+      "target": {
+        "tag": "button",
+        "className": "chooser-btn",
+        "text": "Use"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 7,
+      "durationMs": 269
+    },
+    {
+      "kind": "click",
+      "label": "4",
+      "startMs": 3203,
+      "endMs": 3453,
+      "point": {
+        "x": 517.6,
+        "y": 523.3,
+        "normX": 0.3595,
+        "normY": 0.5233
+      },
+      "box": {
+        "x": 492,
+        "y": 494.5,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.3417,
+        "normY": 0.4945,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "4"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 8,
+      "durationMs": 250
+    },
+    {
+      "kind": "click",
+      "label": "16",
+      "startMs": 3458,
+      "endMs": 3784,
+      "point": {
+        "x": 582,
+        "y": 523.3,
+        "normX": 0.4042,
+        "normY": 0.5233
+      },
+      "box": {
+        "x": 552,
+        "y": 494.5,
+        "width": 60,
+        "height": 57.6,
+        "normX": 0.3833,
+        "normY": 0.4945,
+        "normWidth": 0.0417,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "16"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 9,
+      "durationMs": 326
+    },
+    {
+      "kind": "click",
+      "label": "⊕ Combine",
+      "startMs": 3789,
+      "endMs": 3959,
+      "point": {
+        "x": 628.4,
+        "y": 448.2,
+        "normX": 0.4364,
+        "normY": 0.4482
+      },
+      "box": {
+        "x": 602.9,
+        "y": 424.1,
+        "width": 50.8,
+        "height": 48.3,
+        "normX": 0.4187,
+        "normY": 0.4241,
+        "normWidth": 0.0353,
+        "normHeight": 0.0483
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "⊕ Combine"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 10,
+      "durationMs": 170
+    },
+    {
+      "kind": "screenshot",
+      "label": "round-twenty",
+      "startMs": 4361,
+      "endMs": 5130,
+      "data": {
+        "slug": "round-twenty",
+        "narrative": "Terms 4 and 16 combined into a glowing round 20, leaving 20 + 3.",
+        "imageRelPath": "screenshots/03-round-twenty.png",
+        "index": 3
+      },
+      "id": 11,
+      "durationMs": 769
+    },
+    {
+      "kind": "click",
+      "label": "20",
+      "startMs": 5134,
+      "endMs": 5304,
+      "point": {
+        "x": 522,
+        "y": 523.3,
+        "normX": 0.3625,
+        "normY": 0.5233
+      },
+      "box": {
+        "x": 492,
+        "y": 494.5,
+        "width": 60,
+        "height": 57.6,
+        "normX": 0.3417,
+        "normY": 0.4945,
+        "normWidth": 0.0417,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num tile-round",
+        "role": "button",
+        "text": "20"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 12,
+      "durationMs": 170
+    },
+    {
+      "kind": "click",
+      "label": "3",
+      "startMs": 5309,
+      "endMs": 5480,
+      "point": {
+        "x": 646.4,
+        "y": 523.3,
+        "normX": 0.4489,
+        "normY": 0.5233
+      },
+      "box": {
+        "x": 620.8,
+        "y": 494.5,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.4311,
+        "normY": 0.4945,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "3"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 13,
+      "durationMs": 171
+    },
+    {
+      "kind": "click",
+      "label": "⊕ Combine",
+      "startMs": 5485,
+      "endMs": 5650,
+      "point": {
+        "x": 692.7,
+        "y": 448.2,
+        "normX": 0.4811,
+        "normY": 0.4482
+      },
+      "box": {
+        "x": 667.3,
+        "y": 424.1,
+        "width": 50.8,
+        "height": 48.3,
+        "normX": 0.4634,
+        "normY": 0.4241,
+        "normWidth": 0.0353,
+        "normHeight": 0.0483
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "⊕ Combine"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 14,
+      "durationMs": 165
+    },
+    {
+      "kind": "screenshot",
+      "label": "solved-with-history",
+      "startMs": 6929,
+      "endMs": 7478,
+      "data": {
+        "slug": "solved-with-history",
+        "narrative": "Expression collapsed to 23 with all three stars earned and the full reasoning trail in Your Path.",
+        "imageRelPath": "screenshots/04-solved-with-history.png",
+        "index": 4
+      },
+      "id": 15,
+      "durationMs": 549
+    },
+    {
+      "kind": "click",
+      "label": "4 + 16 + 3 combine",
+      "startMs": 7483,
+      "endMs": 7631,
+      "point": {
+        "x": 1294,
+        "y": 235,
+        "normX": 0.8986,
+        "normY": 0.235
+      },
+      "box": {
+        "x": 1182,
+        "y": 216.8,
+        "width": 224,
+        "height": 36.6,
+        "normX": 0.8208,
+        "normY": 0.2168,
+        "normWidth": 0.1556,
+        "normHeight": 0.0366
+      },
+      "target": {
+        "tag": "div",
+        "className": "history-row",
+        "text": "4 + 16 + 3 combine"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 16,
+      "durationMs": 148
+    },
+    {
+      "kind": "click",
+      "label": "↷ Redo",
+      "startMs": 7635,
+      "endMs": 7776,
+      "point": {
+        "x": 180.7,
+        "y": 959.6,
+        "normX": 0.1255,
+        "normY": 0.9596
+      },
+      "box": {
+        "x": 130.1,
+        "y": 935.2,
+        "width": 101.2,
+        "height": 48.8,
+        "normX": 0.0904,
+        "normY": 0.9352,
+        "normWidth": 0.0703,
+        "normHeight": 0.0488
+      },
+      "target": {
+        "tag": "button",
+        "className": "tool-btn",
+        "text": "↷ Redo"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 17,
+      "durationMs": 141
+    },
+    {
+      "kind": "click",
+      "label": "↶ Undo",
+      "startMs": 7780,
+      "endMs": 7955,
+      "point": {
+        "x": 67.1,
+        "y": 959.6,
+        "normX": 0.0466,
+        "normY": 0.9596
+      },
+      "box": {
+        "x": 16,
+        "y": 935.2,
+        "width": 102.1,
+        "height": 48.8,
+        "normX": 0.0111,
+        "normY": 0.9352,
+        "normWidth": 0.0709,
+        "normHeight": 0.0488
+      },
+      "target": {
+        "tag": "button",
+        "className": "tool-btn",
+        "text": "↶ Undo"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 18,
+      "durationMs": 175
+    },
+    {
+      "kind": "screenshot",
+      "label": "history-rewind",
+      "startMs": 8365,
+      "endMs": 9103,
+      "data": {
+        "slug": "history-rewind",
+        "narrative": "Rewound back to 4 + 16 + 3 via the clickable Your Path history ribbon and Undo/Redo toolbar.",
+        "imageRelPath": "screenshots/05-history-rewind.png",
+        "index": 5
+      },
+      "id": 19,
+      "durationMs": 738
+    }
+  ]
+}

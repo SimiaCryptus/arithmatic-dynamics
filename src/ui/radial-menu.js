@@ -69,6 +69,10 @@ export class RadialMenu {
     });
   }
 
+  isOpen() {
+    return this.root.classList.contains('visible');
+  }
+
   hide() {
     this.root.classList.remove('visible');
     clear(this.root);

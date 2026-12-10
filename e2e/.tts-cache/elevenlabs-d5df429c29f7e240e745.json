@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "In three plus twenty, addition is commutative. Select both tiles and tap Swap to put the glowing round twenty first, then combine them for two stars.",
+  "durationMs": 10560,
+  "createdAt": "2026-12-10T19:08:53.571Z"
+}

@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "You can type any custom expression in the top bar. Let's load three times ten plus four, select the factor and the group, and Distribute across the sum.",
+  "durationMs": 9920,
+  "createdAt": "2026-12-10T19:15:49.999Z"
+}

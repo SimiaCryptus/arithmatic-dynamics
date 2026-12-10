@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "slug": "01-core-moves",
+  "title": "Episode 1 — Core Moves: Combine, Swap & Cancel",
+  "projectName": "Arithmetic Dynamics",
+  "generatedAt": "2026-12-10T20:57:41.444Z",
+  "theme": "mainMenu",
+  "stats": {
+    "sectionsTotal": 1,
+    "sectionsPassed": 0,
+    "sectionsFailed": 1,
+    "screenshots": 2
+  },
+  "video": null,
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Episode 1: Core moves — combine, swap, ungroup, and cancel",
+      "status": "failed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Opening warmup level (25 − 2) with round-number glow on 25 and hint bar above the stage.",
+          "imageRelPath": "screenshots/01-opening-warmup.png",
+          "alt": "Opening warmup level (25 − 2) with round-number glow on 25 and hint bar above the stage."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Warmup solved in one combine move, displaying the Solved! = 23 banner and earned star.",
+          "imageRelPath": "screenshots/02-warmup-solved.png",
+          "alt": "Warmup solved in one combine move, displaying the Solved! = 23 banner and earned star."
+        }
+      ],
+      "durationMs": 75001
+    }
+  ]
+}

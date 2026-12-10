@@ -151,6 +151,10 @@ export class SplitChooser {
     return wrap;
   }
 
+  isOpen() {
+    return this.root.classList.contains('visible');
+  }
+
   hide() {
     this.root.classList.remove('visible');
     clear(this.root);

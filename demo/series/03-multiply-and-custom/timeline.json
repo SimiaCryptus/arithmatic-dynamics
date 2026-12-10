@@ -1,0 +1,1213 @@
+{
+  "schemaVersion": 1,
+  "slug": "03-multiply-and-custom",
+  "title": "Episode 3 — Multiplication, Factoring & Custom Expressions",
+  "projectName": "Arithmetic Dynamics",
+  "generatedAt": "2026-12-10T20:45:36.266Z",
+  "clockOriginEpochMs": 1796935523202,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "durationMs": 13064
+  },
+  "segments": {
+    "introSplash": null,
+    "gameplay": {
+      "startMs": 0,
+      "endMs": 13064,
+      "durationMs": 13064,
+      "label": "gameplay"
+    },
+    "outroSplash": null,
+    "sections": [
+      {
+        "title": "Episode 3: Multiplicative cancel, distribute, factorize, and random puzzles",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 13046,
+        "durationMs": 13077
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "select",
+      "label": "Select level",
+      "startMs": 194,
+      "endMs": 237,
+      "point": {
+        "x": 99.7,
+        "y": -143.5,
+        "normX": 0.0692,
+        "normY": -0.1435
+      },
+      "box": {
+        "x": 21.6,
+        "y": -161.4,
+        "width": 156.2,
+        "height": 35.8,
+        "normX": 0.015,
+        "normY": -0.1614,
+        "normWidth": 0.1085,
+        "normHeight": 0.0358
+      },
+      "target": {
+        "tag": "select",
+        "className": "level-select",
+        "ariaLabel": "Select level",
+        "text": "add-01-warmup add-02-swap add-03-plus-19 add-04-cancel mul-01-warmup mul-02-canc"
+      },
+      "data": {
+        "value": "mul-02-cancel"
+      },
+      "id": 1,
+      "durationMs": 43
+    },
+    {
+      "kind": "click",
+      "label": "(",
+      "startMs": 345,
+      "endMs": 487,
+      "point": {
+        "x": 410,
+        "y": 344.3,
+        "normX": 0.2847,
+        "normY": 0.3443
+      },
+      "box": {
+        "x": 392.3,
+        "y": 315.5,
+        "width": 35.3,
+        "height": 57.6,
+        "normX": 0.2725,
+        "normY": 0.3155,
+        "normWidth": 0.0245,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-paren",
+        "role": "button",
+        "text": "("
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 2,
+      "durationMs": 142
+    },
+    {
+      "kind": "click",
+      "label": ")( Ungroup",
+      "startMs": 493,
+      "endMs": 630,
+      "point": {
+        "x": 412,
+        "y": 272.7,
+        "normX": 0.2861,
+        "normY": 0.2727
+      },
+      "box": {
+        "x": 387,
+        "y": 251,
+        "width": 50,
+        "height": 43.4,
+        "normX": 0.2687,
+        "normY": 0.251,
+        "normWidth": 0.0347,
+        "normHeight": 0.0434
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": ")( Ungroup"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 3,
+      "durationMs": 137
+    },
+    {
+      "kind": "click",
+      "label": "5",
+      "startMs": 638,
+      "endMs": 778,
+      "point": {
+        "x": 582,
+        "y": 344.3,
+        "normX": 0.4042,
+        "normY": 0.3443
+      },
+      "box": {
+        "x": 556.4,
+        "y": 315.5,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.3864,
+        "normY": 0.3155,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num tile-round",
+        "role": "button",
+        "text": "5"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 4,
+      "durationMs": 140
+    },
+    {
+      "kind": "click",
+      "label": "5",
+      "startMs": 782,
+      "endMs": 920,
+      "point": {
+        "x": 746.1,
+        "y": 344.3,
+        "normX": 0.5181,
+        "normY": 0.3443
+      },
+      "box": {
+        "x": 720.5,
+        "y": 315.5,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.5003,
+        "normY": 0.3155,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num tile-round",
+        "role": "button",
+        "text": "5"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 5,
+      "durationMs": 138
+    },
+    {
+      "kind": "click",
+      "label": "✦ Cancel",
+      "startMs": 927,
+      "endMs": 1077,
+      "point": {
+        "x": 731.9,
+        "y": 269.2,
+        "normX": 0.5083,
+        "normY": 0.2692
+      },
+      "box": {
+        "x": 710.4,
+        "y": 245.1,
+        "width": 43,
+        "height": 48.3,
+        "normX": 0.4933,
+        "normY": 0.2451,
+        "normWidth": 0.0299,
+        "normHeight": 0.0483
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "✦ Cancel"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 6,
+      "durationMs": 150
+    },
+    {
+      "kind": "screenshot",
+      "label": "mul-cancel-solved",
+      "startMs": 2222,
+      "endMs": 3014,
+      "data": {
+        "slug": "mul-cancel-solved",
+        "narrative": "Level mul-02-cancel solved by ungrouping (6 × 5) ÷ 5 and cancelling the ×5 / ÷5 pair to 6.",
+        "imageRelPath": "screenshots/01-mul-cancel-solved.png",
+        "index": 1
+      },
+      "id": 7,
+      "durationMs": 792
+    },
+    {
+      "kind": "type",
+      "label": "Custom expression",
+      "startMs": 3014,
+      "endMs": 3036,
+      "point": {
+        "x": 439.6,
+        "y": -143.5,
+        "normX": 0.3053,
+        "normY": -0.1435
+      },
+      "box": {
+        "x": 339,
+        "y": -160.9,
+        "width": 201.2,
+        "height": 34.8,
+        "normX": 0.2354,
+        "normY": -0.1609,
+        "normWidth": 0.1397,
+        "normHeight": 0.0348
+      },
+      "target": {
+        "tag": "input",
+        "className": "level-custom-input",
+        "ariaLabel": "Custom expression"
+      },
+      "data": {
+        "text": "3 * (10 + 4)"
+      },
+      "id": 8,
+      "durationMs": 22
+    },
+    {
+      "kind": "click",
+      "label": "⌨ Load",
+      "startMs": 3037,
+      "endMs": 3157,
+      "point": {
+        "x": 609.4,
+        "y": 9.5,
+        "normX": 0.4232,
+        "normY": 0.0095
+      },
+      "box": {
+        "x": 556.2,
+        "y": -12.4,
+        "width": 106.5,
+        "height": 43.8,
+        "normX": 0.3863,
+        "normY": -0.0124,
+        "normWidth": 0.0739,
+        "normHeight": 0.0438
+      },
+      "target": {
+        "tag": "button",
+        "className": "tool-btn",
+        "text": "⌨ Load"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 9,
+      "durationMs": 120
+    },
+    {
+      "kind": "click",
+      "label": "3",
+      "startMs": 3489,
+      "endMs": 3654,
+      "point": {
+        "x": 413.5,
+        "y": 509.3,
+        "normX": 0.2872,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 387.9,
+        "y": 480.5,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.2694,
+        "normY": 0.4805,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "3"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 10,
+      "durationMs": 165
+    },
+    {
+      "kind": "click",
+      "label": "(",
+      "startMs": 3659,
+      "endMs": 3823,
+      "point": {
+        "x": 525.6,
+        "y": 509.3,
+        "normX": 0.365,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 507.9,
+        "y": 480.5,
+        "width": 35.3,
+        "height": 57.6,
+        "normX": 0.3527,
+        "normY": 0.4805,
+        "normWidth": 0.0245,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-paren",
+        "role": "button",
+        "text": "("
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 11,
+      "durationMs": 164
+    },
+    {
+      "kind": "click",
+      "label": "⊗ Distribute",
+      "startMs": 3830,
+      "endMs": 3992,
+      "point": {
+        "x": 571.9,
+        "y": 434.2,
+        "normX": 0.3972,
+        "normY": 0.4342
+      },
+      "box": {
+        "x": 545,
+        "y": 410.1,
+        "width": 53.9,
+        "height": 48.3,
+        "normX": 0.3784,
+        "normY": 0.4101,
+        "normWidth": 0.0374,
+        "normHeight": 0.0483
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "⊗ Distribute"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 12,
+      "durationMs": 162
+    },
+    {
+      "kind": "screenshot",
+      "label": "distributed",
+      "startMs": 4155,
+      "endMs": 4920,
+      "data": {
+        "slug": "distributed",
+        "narrative": "Custom expression 3 × (10 + 4) distributed into 3 × 10 + 3 × 4.",
+        "imageRelPath": "screenshots/02-distributed.png",
+        "index": 2
+      },
+      "id": 13,
+      "durationMs": 765
+    },
+    {
+      "kind": "click",
+      "label": "3",
+      "startMs": 4926,
+      "endMs": 5097,
+      "point": {
+        "x": 353.5,
+        "y": 509.3,
+        "normX": 0.2455,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 328,
+        "y": 480.5,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.2277,
+        "normY": 0.4805,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "3"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 14,
+      "durationMs": 171
+    },
+    {
+      "kind": "click",
+      "label": "10",
+      "startMs": 5103,
+      "endMs": 5259,
+      "point": {
+        "x": 477.9,
+        "y": 509.3,
+        "normX": 0.3319,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 447.9,
+        "y": 480.5,
+        "width": 60,
+        "height": 57.6,
+        "normX": 0.3111,
+        "normY": 0.4805,
+        "normWidth": 0.0417,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num tile-round",
+        "role": "button",
+        "text": "10"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 15,
+      "durationMs": 156
+    },
+    {
+      "kind": "click",
+      "label": "⊕ Combine",
+      "startMs": 5264,
+      "endMs": 5428,
+      "point": {
+        "x": 524.3,
+        "y": 434.2,
+        "normX": 0.3641,
+        "normY": 0.4342
+      },
+      "box": {
+        "x": 498.9,
+        "y": 410.1,
+        "width": 50.8,
+        "height": 48.3,
+        "normX": 0.3464,
+        "normY": 0.4101,
+        "normWidth": 0.0353,
+        "normHeight": 0.0483
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "⊕ Combine"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 16,
+      "durationMs": 164
+    },
+    {
+      "kind": "click",
+      "label": "3",
+      "startMs": 5433,
+      "endMs": 5591,
+      "point": {
+        "x": 690.5,
+        "y": 509.3,
+        "normX": 0.4795,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 664.9,
+        "y": 480.5,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.4617,
+        "normY": 0.4805,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "3"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 17,
+      "durationMs": 158
+    },
+    {
+      "kind": "click",
+      "label": "4",
+      "startMs": 5596,
+      "endMs": 5754,
+      "point": {
+        "x": 810.5,
+        "y": 509.3,
+        "normX": 0.5628,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 784.9,
+        "y": 480.5,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.545,
+        "normY": 0.4805,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "4"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 18,
+      "durationMs": 158
+    },
+    {
+      "kind": "click",
+      "label": "⊕ Combine",
+      "startMs": 5763,
+      "endMs": 5933,
+      "point": {
+        "x": 752.7,
+        "y": 434.2,
+        "normX": 0.5227,
+        "normY": 0.4342
+      },
+      "box": {
+        "x": 727.3,
+        "y": 410.1,
+        "width": 50.8,
+        "height": 48.3,
+        "normX": 0.5051,
+        "normY": 0.4101,
+        "normWidth": 0.0353,
+        "normHeight": 0.0483
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "⊕ Combine"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 19,
+      "durationMs": 170
+    },
+    {
+      "kind": "click",
+      "label": "30",
+      "startMs": 5941,
+      "endMs": 6095,
+      "point": {
+        "x": 417.9,
+        "y": 509.3,
+        "normX": 0.2902,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 387.9,
+        "y": 480.5,
+        "width": 60,
+        "height": 57.6,
+        "normX": 0.2694,
+        "normY": 0.4805,
+        "normWidth": 0.0417,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num tile-round",
+        "role": "button",
+        "text": "30"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 20,
+      "durationMs": 154
+    },
+    {
+      "kind": "click",
+      "label": "12",
+      "startMs": 6100,
+      "endMs": 6256,
+      "point": {
+        "x": 646.4,
+        "y": 509.3,
+        "normX": 0.4489,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 616.4,
+        "y": 480.5,
+        "width": 60,
+        "height": 57.6,
+        "normX": 0.428,
+        "normY": 0.4805,
+        "normWidth": 0.0417,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "12"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 21,
+      "durationMs": 156
+    },
+    {
+      "kind": "click",
+      "label": "⊕ Combine",
+      "startMs": 6260,
+      "endMs": 6421,
+      "point": {
+        "x": 692.7,
+        "y": 434.2,
+        "normX": 0.4811,
+        "normY": 0.4342
+      },
+      "box": {
+        "x": 667.3,
+        "y": 410.1,
+        "width": 50.8,
+        "height": 48.3,
+        "normX": 0.4634,
+        "normY": 0.4101,
+        "normWidth": 0.0353,
+        "normHeight": 0.0483
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "⊕ Combine"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 22,
+      "durationMs": 161
+    },
+    {
+      "kind": "screenshot",
+      "label": "distribute-solved",
+      "startMs": 7617,
+      "endMs": 8170,
+      "data": {
+        "slug": "distribute-solved",
+        "narrative": "Distributed products combined into 30 + 12 and solved to 42.",
+        "imageRelPath": "screenshots/03-distribute-solved.png",
+        "index": 3
+      },
+      "id": 23,
+      "durationMs": 553
+    },
+    {
+      "kind": "type",
+      "label": "Custom expression",
+      "startMs": 8170,
+      "endMs": 8188,
+      "point": {
+        "x": 439.6,
+        "y": 21.5,
+        "normX": 0.3053,
+        "normY": 0.0215
+      },
+      "box": {
+        "x": 339,
+        "y": 4.1,
+        "width": 201.2,
+        "height": 34.8,
+        "normX": 0.2354,
+        "normY": 0.0041,
+        "normWidth": 0.1397,
+        "normHeight": 0.0348
+      },
+      "target": {
+        "tag": "input",
+        "className": "level-custom-input",
+        "ariaLabel": "Custom expression"
+      },
+      "data": {
+        "text": "12 * 5"
+      },
+      "id": 24,
+      "durationMs": 18
+    },
+    {
+      "kind": "click",
+      "label": "⌨ Load",
+      "startMs": 8188,
+      "endMs": 8326,
+      "point": {
+        "x": 609.4,
+        "y": 21.5,
+        "normX": 0.4232,
+        "normY": 0.0215
+      },
+      "box": {
+        "x": 556.2,
+        "y": -0.4,
+        "width": 106.5,
+        "height": 43.8,
+        "normX": 0.3863,
+        "normY": -0.0004,
+        "normWidth": 0.0739,
+        "normHeight": 0.0438
+      },
+      "target": {
+        "tag": "button",
+        "className": "tool-btn",
+        "text": "⌨ Load"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 25,
+      "durationMs": 138
+    },
+    {
+      "kind": "click",
+      "label": "12",
+      "startMs": 8671,
+      "endMs": 8833,
+      "point": {
+        "x": 522,
+        "y": 509.3,
+        "normX": 0.3625,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 492,
+        "y": 480.5,
+        "width": 60,
+        "height": 57.6,
+        "normX": 0.3417,
+        "normY": 0.4805,
+        "normWidth": 0.0417,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "12"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 26,
+      "durationMs": 162
+    },
+    {
+      "kind": "click",
+      "label": "⋈ Factorize",
+      "startMs": 8837,
+      "endMs": 8997,
+      "point": {
+        "x": 543.9,
+        "y": 434.2,
+        "normX": 0.3777,
+        "normY": 0.4342
+      },
+      "box": {
+        "x": 518,
+        "y": 410.1,
+        "width": 51.7,
+        "height": 48.3,
+        "normX": 0.3597,
+        "normY": 0.4101,
+        "normWidth": 0.0359,
+        "normHeight": 0.0483
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "⋈ Factorize"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 27,
+      "durationMs": 160
+    },
+    {
+      "kind": "screenshot",
+      "label": "factorized",
+      "startMs": 9393,
+      "endMs": 10149,
+      "data": {
+        "slug": "factorized",
+        "narrative": "12 × 5 prime-factorized into 2 × 2 × 3 × 5 so 2 and 5 can pair into a round 10.",
+        "imageRelPath": "screenshots/04-factorized.png",
+        "index": 4
+      },
+      "id": 28,
+      "durationMs": 756
+    },
+    {
+      "kind": "click",
+      "label": "2",
+      "startMs": 10154,
+      "endMs": 10324,
+      "point": {
+        "x": 402,
+        "y": 509.3,
+        "normX": 0.2792,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 376.5,
+        "y": 480.5,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.2614,
+        "normY": 0.4805,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "2"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 29,
+      "durationMs": 170
+    },
+    {
+      "kind": "click",
+      "label": "5",
+      "startMs": 10328,
+      "endMs": 10489,
+      "point": {
+        "x": 762,
+        "y": 509.3,
+        "normX": 0.5291,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 736.4,
+        "y": 480.5,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.5114,
+        "normY": 0.4805,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num tile-round",
+        "role": "button",
+        "text": "5"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 30,
+      "durationMs": 161
+    },
+    {
+      "kind": "click",
+      "label": "⊕ Combine",
+      "startMs": 10493,
+      "endMs": 10648,
+      "point": {
+        "x": 808.3,
+        "y": 434.2,
+        "normX": 0.5613,
+        "normY": 0.4342
+      },
+      "box": {
+        "x": 782.9,
+        "y": 410.1,
+        "width": 50.8,
+        "height": 48.3,
+        "normX": 0.5437,
+        "normY": 0.4101,
+        "normWidth": 0.0353,
+        "normHeight": 0.0483
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "⊕ Combine"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 31,
+      "durationMs": 155
+    },
+    {
+      "kind": "click",
+      "label": "2",
+      "startMs": 10653,
+      "endMs": 10807,
+      "point": {
+        "x": 522,
+        "y": 509.3,
+        "normX": 0.3625,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 496.4,
+        "y": 480.5,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.3447,
+        "normY": 0.4805,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "2"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 32,
+      "durationMs": 154
+    },
+    {
+      "kind": "click",
+      "label": "3",
+      "startMs": 10811,
+      "endMs": 10971,
+      "point": {
+        "x": 642,
+        "y": 509.3,
+        "normX": 0.4458,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 616.4,
+        "y": 480.5,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.428,
+        "normY": 0.4805,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "3"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 33,
+      "durationMs": 160
+    },
+    {
+      "kind": "click",
+      "label": "⊕ Combine",
+      "startMs": 10976,
+      "endMs": 11146,
+      "point": {
+        "x": 752.7,
+        "y": 434.2,
+        "normX": 0.5227,
+        "normY": 0.4342
+      },
+      "box": {
+        "x": 727.3,
+        "y": 410.1,
+        "width": 50.8,
+        "height": 48.3,
+        "normX": 0.5051,
+        "normY": 0.4101,
+        "normWidth": 0.0353,
+        "normHeight": 0.0483
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "⊕ Combine"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 34,
+      "durationMs": 170
+    },
+    {
+      "kind": "click",
+      "label": "10",
+      "startMs": 11150,
+      "endMs": 11303,
+      "point": {
+        "x": 462,
+        "y": 509.3,
+        "normX": 0.3209,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 432,
+        "y": 480.5,
+        "width": 60,
+        "height": 57.6,
+        "normX": 0.3,
+        "normY": 0.4805,
+        "normWidth": 0.0417,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num tile-round",
+        "role": "button",
+        "text": "10"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 35,
+      "durationMs": 153
+    },
+    {
+      "kind": "click",
+      "label": "6",
+      "startMs": 11307,
+      "endMs": 11469,
+      "point": {
+        "x": 646.4,
+        "y": 509.3,
+        "normX": 0.4489,
+        "normY": 0.5093
+      },
+      "box": {
+        "x": 620.8,
+        "y": 480.5,
+        "width": 51.2,
+        "height": 57.6,
+        "normX": 0.4311,
+        "normY": 0.4805,
+        "normWidth": 0.0355,
+        "normHeight": 0.0576
+      },
+      "target": {
+        "tag": "div",
+        "className": "tile tile-num",
+        "role": "button",
+        "text": "6"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 36,
+      "durationMs": 162
+    },
+    {
+      "kind": "click",
+      "label": "⊕ Combine",
+      "startMs": 11474,
+      "endMs": 11639,
+      "point": {
+        "x": 692.7,
+        "y": 434.2,
+        "normX": 0.4811,
+        "normY": 0.4342
+      },
+      "box": {
+        "x": 667.3,
+        "y": 410.1,
+        "width": 50.8,
+        "height": 48.3,
+        "normX": 0.4634,
+        "normY": 0.4101,
+        "normWidth": 0.0353,
+        "normHeight": 0.0483
+      },
+      "target": {
+        "tag": "button",
+        "className": "radial-btn",
+        "text": "⊕ Combine"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 37,
+      "durationMs": 165
+    },
+    {
+      "kind": "click",
+      "label": "🎲 Random",
+      "startMs": 11644,
+      "endMs": 11807,
+      "point": {
+        "x": 258.4,
+        "y": 21.5,
+        "normX": 0.1794,
+        "normY": 0.0215
+      },
+      "box": {
+        "x": 193.8,
+        "y": -0.4,
+        "width": 129.2,
+        "height": 43.8,
+        "normX": 0.1346,
+        "normY": -0.0004,
+        "normWidth": 0.0897,
+        "normHeight": 0.0438
+      },
+      "target": {
+        "tag": "button",
+        "className": "tool-btn",
+        "text": "🎲 Random"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 38,
+      "durationMs": 163
+    },
+    {
+      "kind": "screenshot",
+      "label": "random-puzzle",
+      "startMs": 12198,
+      "endMs": 13045,
+      "data": {
+        "slug": "random-puzzle",
+        "narrative": "Fresh procedurally generated puzzle rolled via Random and synced to the expression bar and URL.",
+        "imageRelPath": "screenshots/05-random-puzzle.png",
+        "index": 5
+      },
+      "id": 39,
+      "durationMs": 847
+    }
+  ]
+}
