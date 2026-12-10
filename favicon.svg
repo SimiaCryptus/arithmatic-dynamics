@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Dark rounded badge -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0d1220" stroke="#3b4f78" stroke-width="2.5" />
+  <!-- Top-left blue '+' tile -->
+  <rect x="7" y="8" width="23" height="23" rx="6" fill="#4da3ff" />
+  <path d="M 18.5 13 V 26 M 12 19.5 H 25" fill="none" stroke="#ffffff" stroke-width="3.8" stroke-linecap="round" />
+  <!-- Top-right pink 'x' tile -->
+  <rect x="34" y="8" width="23" height="23" rx="6" fill="#f0569c" />
+  <path d="M 40 14 L 51 25 M 51 14 L 40 25" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" />
+  <!-- Bottom green '=' collapsed result tile -->
+  <rect x="13" y="36" width="38" height="20" rx="6" fill="#56d364" />
+  <path d="M 23 42 H 41 M 23 50 H 41" fill="none" stroke="#0a0d14" stroke-width="3.8" stroke-linecap="round" />
+</svg>

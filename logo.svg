@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141b2e" />
+      <stop offset="100%" stop-color="#0a0d14" />
+    </linearGradient>
+    <linearGradient id="blueTile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#70b8ff" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="pinkTile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff85bc" />
+      <stop offset="100%" stop-color="#d63384" />
+    </linearGradient>
+    <linearGradient id="greenTile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#85ed8e" />
+      <stop offset="100%" stop-color="#3fb950" />
+    </linearGradient>
+    <linearGradient id="swapArc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="50%" stop-color="#bc8cff" />
+      <stop offset="100%" stop-color="#ff7eb6" />
+    </linearGradient>
+  </defs>
+
+  <!-- Self-contained rounded badge -->
+  <rect x="16" y="16" width="480" height="480" rx="104" fill="url(#bg)" stroke="#344568" stroke-width="6" />
+  <rect x="24" y="24" width="464" height="464" rx="96" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="2" />
+
+  <!-- Optically centered composition (+12px vertical shift) -->
+  <g transform="translate(0 12)">
+    <!-- Subtle radial equation orbit ring -->
+    <circle cx="256" cy="252" r="168" fill="none" stroke="#2d3c5c" stroke-width="3" stroke-dasharray="10 10" />
+
+    <!-- Top Swap Arc (commutativity / dynamic tile swap between + and x) -->
+    <path d="M 168 108 C 214 72, 298 72, 344 108" fill="none" stroke="url(#swapArc)" stroke-width="9.5" stroke-linecap="round" />
+    <polyline points="326,91 346,109 321,115" fill="none" stroke="#ff85bc" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="186,91 166,109 191,115" fill="none" stroke="#58a6ff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Converging Collapse Flow Lines from Top Tiles down to Result Tile -->
+    <path d="M 156 266 C 156 324, 198 346, 224 346" fill="none" stroke="#58a6ff" stroke-opacity="0.82" stroke-width="9" stroke-linecap="round" />
+    <path d="M 356 266 C 356 324, 314 346, 288 346" fill="none" stroke="#ff7eb6" stroke-opacity="0.82" stroke-width="9" stroke-linecap="round" />
+
+    <!-- Top-Left Tactile Tile: Plus (+) -->
+    <g>
+      <rect x="90" y="140" width="130" height="130" rx="30" fill="#1d4ed8" />
+      <rect x="90" y="128" width="130" height="130" rx="30" fill="url(#blueTile)" stroke="#b3dcff" stroke-width="3" />
+      <path d="M 155 160 V 226 M 122 193 H 188" fill="none" stroke="#ffffff" stroke-width="17" stroke-linecap="round" />
+    </g>
+
+    <!-- Top-Right Tactile Tile: Multiply (x) -->
+    <g>
+      <rect x="292" y="140" width="130" height="130" rx="30" fill="#9d174d" />
+      <rect x="292" y="128" width="130" height="130" rx="30" fill="url(#pinkTile)" stroke="#ffc7e2" stroke-width="3" />
+      <path d="M 332 168 L 382 218 M 382 168 L 332 218" fill="none" stroke="#ffffff" stroke-width="17" stroke-linecap="round" />
+    </g>
+
+    <!-- Center Golden Collapse Node -->
+    <circle cx="256" cy="240" r="26" fill="#13192b" stroke="#f0b429" stroke-width="5.5" />
+    <path d="M 244 239 L 256 251 L 268 239 M 256 227 V 249" fill="none" stroke="#f0b429" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Bottom-Center Tactile Result Tile: Equals / Collapsed Value -->
+    <g>
+      <rect x="170" y="294" width="172" height="134" rx="36" fill="#56d364" fill-opacity="0.18" />
+      <rect x="182" y="314" width="148" height="114" rx="30" fill="#1e6b34" />
+      <rect x="182" y="302" width="148" height="114" rx="30" fill="url(#greenTile)" stroke="#c7f7cc" stroke-width="3.5" />
+      <path d="M 222 343 H 290 M 222 375 H 290" fill="none" stroke="#0a0d14" stroke-width="17" stroke-linecap="round" />
+    </g>
+  </g>
+</svg>
