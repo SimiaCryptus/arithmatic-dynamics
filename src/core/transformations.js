@@ -104,7 +104,7 @@ export function split(expr, numId, { into }) {
       rule: 'genuine break-apart (>=2 non-zero parts, none equal to original)',
     });
     throw new Error(
-      `split: parts must form a genuine break-apart (need >= 2 non-zero parts, none equal to the original ${a})`,
+      `split: parts must form a genuine break-apart (need >= 2 non-zero parts, none equal to the original ${a})`
     );
   }
   // Preserve unambiguity by wrapping structured replacements in a group.
@@ -265,7 +265,7 @@ export function ungroup(expr, groupId) {
     if (isSum(child)) {
       child = withMembers(
         child,
-        membersOf(child).map((m) => negate(m)),
+        membersOf(child).map((m) => negate(m))
       );
     } else {
       child = negate(child);
@@ -275,7 +275,7 @@ export function ungroup(expr, groupId) {
     if (isProduct(child)) {
       child = withMembers(
         child,
-        membersOf(child).map((m) => reciprocate(m)),
+        membersOf(child).map((m) => reciprocate(m))
       );
     } else {
       child = reciprocate(child);

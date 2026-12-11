@@ -1,17 +1,21 @@
 import js from '@eslint/js';
 import globals from 'globals';
-import prettier from 'eslint-config-prettier';
 
 export default [
-  // Ignore build artifacts and dependencies
   {
-    ignores: ['node_modules/**', 'dist/**', 'build/**', 'coverage/**', '.themecad/**', 'themes.js'],
+    ignores: [
+      'node_modules/**',
+      'dist/**',
+      'coverage/**',
+      'vendor/**',
+      'demo/**',
+      '.themecad/**',
+      '.tartlet/**',
+      'themes.js',
+      'e2e/**',
+    ],
   },
-
-  // Base recommended rules
   js.configs.recommended,
-
-  // Project-wide language options
   {
     files: ['**/*.js', '**/*.mjs'],
     languageOptions: {
@@ -23,23 +27,10 @@ export default [
       },
     },
     rules: {
-      'no-unused-vars': ['warn', { argsIgnorePattern: '^_' }],
-      'no-console': 'off',
+      'no-unused-vars': ['warn', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
       'prefer-const': 'error',
       eqeqeq: ['error', 'always'],
+      'no-var': 'error',
     },
   },
-
-  // Test files: allow node test globals
-  {
-    files: ['tests/**/*.js', '**/*.test.js'],
-    languageOptions: {
-      globals: {
-        ...globals.node,
-      },
-    },
-  },
-
-  // Turn off rules that conflict with Prettier (keep this last)
-  prettier,
 ];

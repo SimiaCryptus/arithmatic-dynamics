@@ -42,7 +42,7 @@ export class History {
         [
           el('span', { class: 'history-expr' }, step.text),
           el('span', { class: 'history-verb' }, step.verb),
-        ],
+        ]
       );
       this.root.appendChild(row);
     });

@@ -38,8 +38,8 @@ export class SplitChooser {
                 this.onChoose && this.onChoose(opt.into);
               },
             },
-            opt.label,
-          ),
+            opt.label
+          )
         );
       }
       panel.appendChild(list);
@@ -57,8 +57,8 @@ export class SplitChooser {
           type: 'button',
           onClick: () => this.hide(),
         },
-        'Cancel',
-      ),
+        'Cancel'
+      )
     );
 
     this.root.appendChild(panel);
@@ -201,8 +201,8 @@ export class SplitChooser {
           type: 'button',
           onClick: () => this.hide(),
         },
-        'Cancel',
-      ),
+        'Cancel'
+      )
     );
     this.root.appendChild(panel);
     this.root.classList.add('visible');

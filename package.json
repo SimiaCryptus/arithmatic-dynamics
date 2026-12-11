@@ -4,20 +4,28 @@
   "type": "module",
   "private": true,
   "description": "Touch-first puzzle game teaching the mechanics of arithmetic.",
+  "engines": {
+    "node": ">=20.11.0"
+  },
   "scripts": {
+    "setup": "./setup",
+    "serve": "npx --yes http-server . -p ${PORT:-8080} -c-1",
+    "dev": "npm run serve",
+    "build": "node scripts/build.mjs",
+    "preview": "npx --yes http-server dist -p ${PORT:-8080} -c-1",
     "solve:theme": "node .themecad/themecad.mjs solve theme.themecad.js --strict --json",
-    "test": "node --test tests/",
+    "test": "node --test tests/*.test.js",
+    "test:coverage": "node --test --experimental-test-coverage --test-coverage-lines=60 tests/*.test.js",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "typecheck": "tsc --noEmit",
-    "check": "npm run lint && npm run format:check && npm run test"
+    "check": "./check"
   },
   "devDependencies": {
     "@eslint/js": "^9.0.0",
     "eslint": "^9.0.0",
-    "eslint-config-prettier": "^9.1.0",
     "globals": "^15.0.0",
     "prettier": "^3.2.0",
     "typescript": "^5.4.0"

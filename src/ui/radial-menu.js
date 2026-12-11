@@ -47,7 +47,7 @@ export class RadialMenu {
         [
           el('span', { class: 'radial-glyph' }, info.glyph),
           el('span', { class: 'radial-label' }, info.label),
-        ],
+        ]
       );
       menu.appendChild(btn);
     }

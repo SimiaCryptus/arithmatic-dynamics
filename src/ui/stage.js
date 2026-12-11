@@ -102,7 +102,7 @@ export class Stage {
         onSelect: null,
         selected: false,
         rawGlyph: glyph,
-      },
+      }
     );
   }
 

@@ -144,7 +144,7 @@ export function initMultiplayer(hooks) {
         window.CognotikMultiplayer.send(
           'round:start',
           { round: 0, startExpr: round0.start, startedAt: Date.now() },
-          { claimKey: 'round:0:start' },
+          { claimKey: 'round:0:start' }
         );
       }
     },

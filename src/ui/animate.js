@@ -11,7 +11,7 @@ export function pop(elm) {
         { transform: 'scale(1.3)', opacity: 0.7 },
         { transform: 'scale(0)', opacity: 0 },
       ],
-      { duration: 260, easing: 'ease-in' },
+      { duration: 260, easing: 'ease-in' }
     )
     .finished.catch(() => {});
 }
@@ -25,7 +25,7 @@ export function mergeGlow(elm) {
         { transform: 'scale(1.15)', opacity: 1 },
         { transform: 'scale(1)', opacity: 1 },
       ],
-      { duration: 240, easing: 'ease-out' },
+      { duration: 240, easing: 'ease-out' }
     )
     .finished.catch(() => {});
 }

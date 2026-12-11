@@ -71,7 +71,9 @@ function hasNegativeOrFraction(node) {
 function isEditableTarget(target) {
   if (!target || typeof target !== 'object') return false;
   const tag = target.tagName;
-  return tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || Boolean(target.isContentEditable);
+  return (
+    tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || Boolean(target.isContentEditable)
+  );
 }
 
 export function boot(mount) {
@@ -184,7 +186,10 @@ export function boot(mount) {
     const modeDefault = defaultLevelForMode(state.settings.classicMode);
     urlSettings.write({
       classic: state.settings.classicMode,
-      level: state.activeExpr || state.activeLevelId === modeDefault ? defaultLevelId : state.activeLevelId,
+      level:
+        state.activeExpr || state.activeLevelId === modeDefault
+          ? defaultLevelId
+          : state.activeLevelId,
       expr: state.activeExpr || '',
       allowMultiply: state.settings.allowMultiply,
       difficulty: state.settings.difficulty,
@@ -214,7 +219,7 @@ export function boot(mount) {
     el('div', { class: 'main' }, [
       el('div', { class: 'play-col' }, [statusEl, stageWrap, toolbarEl]),
       historyEl,
-    ]),
+    ])
   );
 
   let settings = null;
@@ -504,7 +509,7 @@ export function boot(mount) {
         title: 'Classic Basics Mode: positive integers with + and × only',
         hidden: !state.settings.classicMode,
       },
-      'CLASSIC',
+      'CLASSIC'
     );
     state._classicBadge = classicBadge;
     const randBtn = el(
@@ -514,7 +519,7 @@ export function boot(mount) {
         type: 'button',
         onClick: () => loadGenerated(),
       },
-      '🎲 Random',
+      '🎲 Random'
     );
     const customInput = el('input', {
       type: 'text',
@@ -538,7 +543,7 @@ export function boot(mount) {
         type: 'button',
         onClick: loadCustom,
       },
-      '⌨ Load',
+      '⌨ Load'
     );
     const helpBtn = el(
       'button',
@@ -549,7 +554,7 @@ export function boot(mount) {
         title: 'Help & Shortcuts (?)',
         onClick: () => openHelp(),
       },
-      '?',
+      '?'
     );
     levelBarEl.append(sel, classicBadge, randBtn, customInput, customBtn, helpBtn, settingsEl);
   }
@@ -566,7 +571,7 @@ export function boot(mount) {
           syncHistoryToSession();
         },
       },
-      '↶ Undo',
+      '↶ Undo'
     );
     const redoBtn = el(
       'button',
@@ -578,7 +583,7 @@ export function boot(mount) {
           syncHistoryToSession();
         },
       },
-      '↷ Redo',
+      '↷ Redo'
     );
     const resetBtn = el(
       'button',
@@ -590,7 +595,7 @@ export function boot(mount) {
           history.reset();
         },
       },
-      '⟲ Reset',
+      '⟲ Reset'
     );
     toolbarEl.append(undoBtn, redoBtn, resetBtn);
   }
@@ -693,8 +698,7 @@ export function boot(mount) {
     clear(statusEl);
     const s = state.session;
     const isClassic = Boolean(state.settings.classicMode);
-    const best =
-      state.level && state.level.id ? readBestScores(isClassic)[state.level.id] : null;
+    const best = state.level && state.level.id ? readBestScores(isClassic)[state.level.id] : null;
     const bestText = best ? ` · Best: ${best.bestMoves}` : '';
     const hintText = state.level.hint ? ` · Hint: ${state.level.hint}` : '';
     statusEl.appendChild(el('span', {}, `Moves: ${s.moveCount}${bestText}${hintText}`));
@@ -1064,7 +1068,7 @@ export function boot(mount) {
       ? el(
           'div',
           { class: 'solved-best' },
-          `${isClassic ? 'Classic' : 'Signature'} Best: ${best.bestMoves} ${best.bestMoves === 1 ? 'move' : 'moves'}`,
+          `${isClassic ? 'Classic' : 'Signature'} Best: ${best.bestMoves} ${best.bestMoves === 1 ? 'move' : 'moves'}`
         )
       : null;
     const banner = el(
@@ -1082,12 +1086,12 @@ export function boot(mount) {
                 class: `star ${earned.includes(star.id) ? 'earned' : ''}`,
                 title: star.label || star.id,
               },
-              earned.includes(star.id) ? '★' : '☆',
-            ),
-          ),
+              earned.includes(star.id) ? '★' : '☆'
+            )
+          )
         ),
         bestLine,
-      ].filter(Boolean),
+      ].filter(Boolean)
     );
     statusEl.appendChild(banner);
     celebrate(stageEl.querySelector('.tile'));

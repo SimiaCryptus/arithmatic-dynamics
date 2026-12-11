@@ -17,7 +17,7 @@ export function numberTile(node, { selected, onSelect } = {}) {
       role: 'button',
       tabindex: '0',
     },
-    String(node.value),
+    String(node.value)
   );
   wireSelect(t, node.id, onSelect);
   return t;
@@ -38,7 +38,7 @@ export function operatorTile(node, { selected, onSelect, rawGlyph } = {}) {
       role: rawGlyph ? undefined : 'button',
       tabindex: rawGlyph ? undefined : '0',
     },
-    glyph,
+    glyph
   );
   wireSelect(t, node.id, onSelect);
   return t;
@@ -55,7 +55,7 @@ export function parenTile(groupId, which, { selected, onSelect } = {}) {
       role: 'button',
       tabindex: '0',
     },
-    which === 'open' ? '(' : ')',
+    which === 'open' ? '(' : ')'
   );
   wireSelect(t, groupId, onSelect);
   return t;

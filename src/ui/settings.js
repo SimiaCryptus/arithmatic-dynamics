@@ -21,7 +21,10 @@ export const DEFAULT_SETTINGS = {
 };
 
 export class SettingsMenu {
-  constructor(root, { onChange, settings, themes = [], getTheme = null, onThemeSelect = null } = {}) {
+  constructor(
+    root,
+    { onChange, settings, themes = [], getTheme = null, onThemeSelect = null } = {}
+  ) {
     this.root = root;
     this.onChange = onChange;
     this.settings = { ...DEFAULT_SETTINGS, ...(settings || {}) };
@@ -44,7 +47,7 @@ export class SettingsMenu {
           this.toggle();
         },
       },
-      '⚙ Settings',
+      '⚙ Settings'
     );
     this.root.appendChild(this._toggle);
   }
@@ -107,7 +110,7 @@ export class SettingsMenu {
         el('option', { value: 'medium' }, 'Medium — each < 5 or 2·5 factorable'),
         el('option', { value: 'hard' }, 'Hard — type every answer'),
         el('option', { value: 'custom' }, 'Custom — each < X or factorable'),
-      ],
+      ]
     );
     diffSel.value = this.settings.difficulty;
     const diffRow = el('div', { class: 'settings-row' }, [
@@ -217,7 +220,7 @@ export class SettingsMenu {
       diffRow,
       customRow,
       rangeRow,
-      opsRow,
+      opsRow
     );
 
     if (this.themes.length && this.onThemeSelect) {
@@ -250,7 +253,7 @@ export class SettingsMenu {
               this.syncTheme(theme.id);
             },
           },
-          [swatches, el('span', { class: 'theme-chip-label' }, theme.label)],
+          [swatches, el('span', { class: 'theme-chip-label' }, theme.label)]
         );
         grid.appendChild(chip);
       }
@@ -258,7 +261,7 @@ export class SettingsMenu {
         el('div', { class: 'settings-theme-section' }, [
           el('span', { class: 'settings-label' }, 'Theme:'),
           grid,
-        ]),
+        ])
       );
     }
 

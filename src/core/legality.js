@@ -86,7 +86,7 @@ export function legalVerbs(expr, selection, allowed = null, opts = {}) {
     const locs = ids.map((id) => locate(expr, id));
     if (
       locs.every(
-        (l) => l && l.inContainer && l.inContainer.container === locs[0].inContainer.container,
+        (l) => l && l.inContainer && l.inContainer.container === locs[0].inContainer.container
       )
     ) {
       const container = locs[0].inContainer.container;
@@ -174,7 +174,7 @@ export function difficultyAllows(difficulty, operands, result) {
   // factors. This lets e.g. 5 + 10 or 1 + 25 combine even when one of
   // the numbers is "ugly".
   const satisfied = vals.filter(
-    (v) => Math.abs(v) <= threshold || factorizableBy(v, factors),
+    (v) => Math.abs(v) <= threshold || factorizableBy(v, factors)
   ).length;
   return satisfied >= 2;
 }

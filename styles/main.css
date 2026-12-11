@@ -140,8 +140,7 @@ body {
   display: flex;
   gap: 1rem;
   padding: 1rem calc(1rem + env(safe-area-inset-right, 0px))
-    calc(1rem + env(safe-area-inset-bottom, 0px))
-    calc(1rem + env(safe-area-inset-left, 0px));
+    calc(1rem + env(safe-area-inset-bottom, 0px)) calc(1rem + env(safe-area-inset-left, 0px));
   align-items: stretch;
 }
 
