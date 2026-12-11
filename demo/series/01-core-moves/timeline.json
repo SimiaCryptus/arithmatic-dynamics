@@ -65,12 +65,7 @@
         "badge": "Episode 1",
         "title": "Core Moves",
         "subtitle": "Combine, swap, ungroup, and cancel tiles with zero-risk moves.",
-        "commands": [
-          "Combine",
-          "Swap",
-          "Ungroup",
-          "Cancel"
-        ],
+        "commands": ["Combine", "Swap", "Ungroup", "Cancel"],
         "theme": "system"
       },
       "id": 1,

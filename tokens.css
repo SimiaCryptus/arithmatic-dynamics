@@ -24,7 +24,7 @@
   --color-on-success: oklch(18% 0.0202 148);
   --color-on-warning: oklch(18% 0.03 84);
 }
-[data-theme="mainMenu"] {
+[data-theme='mainMenu'] {
   --color-canvas: oklch(16% 0.02 266);
   --color-brand: oklch(72% 0.14 252);
   --color-surface-1: oklch(21.5% 0.02 272);
@@ -49,7 +49,7 @@
   --color-on-success: oklch(18% 0.0202 148);
   --color-on-warning: oklch(18% 0.03 84);
 }
-[data-theme="newGame"] {
+[data-theme='newGame'] {
   --color-canvas: oklch(97% 0.01 250);
   --color-brand: oklch(48% 0.16 256);
   --color-surface-1: oklch(92.2% 0.01 256);
@@ -74,7 +74,7 @@
   --color-on-success: oklch(98% 0.01823 148);
   --color-on-warning: oklch(97.247% 0.02805 84);
 }
-[data-theme="hardcoreMode"] {
+[data-theme='hardcoreMode'] {
   --color-canvas: oklch(8% 0.004 260);
   --color-brand: oklch(88% 0.15 95);
   --color-surface-1: oklch(14% 0.004 266);
@@ -99,7 +99,7 @@
   --color-on-success: oklch(10% 0.01823 148);
   --color-on-warning: oklch(9.998% 0.02987 84);
 }
-[data-theme="synthwave"] {
+[data-theme='synthwave'] {
   --color-canvas: oklch(22% 0.09 295);
   --color-brand: oklch(74% 0.17 345);
   --color-surface-1: oklch(28% 0.09 301);
@@ -124,7 +124,7 @@
   --color-on-success: oklch(18% 0.0202 148);
   --color-on-warning: oklch(18% 0.03 84);
 }
-[data-theme="hydroZone"] {
+[data-theme='hydroZone'] {
   --color-canvas: oklch(23% 0.08 254);
   --color-brand: oklch(80% 0.13 198);
   --color-surface-1: oklch(29% 0.08 260);
@@ -149,7 +149,7 @@
   --color-on-success: oklch(18% 0.0202 148);
   --color-on-warning: oklch(18% 0.03 84);
 }
-[data-theme="jungleBiome"] {
+[data-theme='jungleBiome'] {
   --color-canvas: oklch(23% 0.06 162);
   --color-brand: oklch(80% 0.15 134);
   --color-surface-1: oklch(29.01% 0.059 168);
@@ -174,7 +174,7 @@
   --color-on-success: oklch(18% 0.0202 148);
   --color-on-warning: oklch(18% 0.03 84);
 }
-[data-theme="questLog"] {
+[data-theme='questLog'] {
   --color-canvas: oklch(93% 0.04 68);
   --color-brand: oklch(46% 0.14 32);
   --color-surface-1: oklch(88% 0.04 74);
@@ -199,7 +199,7 @@
   --color-on-success: oklch(98% 0.01823 148);
   --color-on-warning: oklch(97.247% 0.02805 84);
 }
-[data-theme="powerUp"] {
+[data-theme='powerUp'] {
   --color-canvas: oklch(94% 0.038 140);
   --color-brand: oklch(44% 0.13 152);
   --color-surface-1: oklch(89% 0.038 146);
