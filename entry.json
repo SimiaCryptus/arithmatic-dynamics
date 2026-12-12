@@ -1,6 +1,10 @@
 {
   "id": "arithmatic-dynamics",
   "title": "Arithmetic Dynamics",
+  "tags": [
+    "Puzzle & Math",
+    "Educational"
+  ],
   "category": "game",
   "href": "index.html",
   "readme": "COGNOTIK.md",
