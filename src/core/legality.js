@@ -143,23 +143,37 @@ function factorizableBy(n, factors) {
 }
 
 // Difficulty gate for a candidate combination.
-//   easy   - anything
-//   medium - each operand and the result is either magnitude < 5 or
-//            factorizable using only 2 and 5
-//   hard   - never auto-combines; every combination requires the player
-//            to enter the answer manually
-//   custom - each operand and the result is either magnitude < threshold
-//            or factorizable using the allowed factors. Parameterized via
-//            opts: { threshold, factors }.
+//   grade-3..grade-10 / easy - auto-combines anything
+//   medium                   - each operand and the result is either magnitude <= 5 or
+//                              factorizable using only 2 and 5 (at least 2 of 3)
+//   hard / very-hard / insane - never auto-combines; every combination requires the
+//                              player to enter the answer manually
+//   custom / object          - supports { combineMode: 'all' | 'manual' } or
+//                              { threshold, factors }
+const MANUAL_COMBINE_DIFFICULTIES = new Set(['hard', 'very-hard', 'insane']);
+const AUTO_COMBINE_DIFFICULTIES = new Set([
+  'easy',
+  'grade-3',
+  'grade-4',
+  'grade-5',
+  'grade-6',
+  'grade-7',
+  'grade-8',
+  'grade-9',
+  'grade-10',
+]);
+
 export function difficultyAllows(difficulty, operands, result) {
   const vals = [...operands, result];
-  if (difficulty === 'easy') return true;
-  // Hard mode: nothing auto-combines — the player always types the answer.
-  if (difficulty === 'hard') return false;
+  if (!difficulty || AUTO_COMBINE_DIFFICULTIES.has(difficulty)) return true;
+  // Hard / Very Hard / Insane: nothing auto-combines — player always types the answer.
+  if (MANUAL_COMBINE_DIFFICULTIES.has(difficulty)) return false;
   // Resolve threshold + factors for the named/custom difficulty.
   let threshold;
   let factors;
   if (typeof difficulty === 'object' && difficulty) {
+    if (difficulty.combineMode === 'all') return true;
+    if (difficulty.combineMode === 'manual') return false;
     // Allow passing a parameter object directly.
     threshold = difficulty.threshold;
     factors = difficulty.factors || [2, 5];

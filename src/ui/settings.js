@@ -2,16 +2,19 @@
 //
 // Options:
 //   allowMultiply : boolean  (enable ×/÷)
-//   difficulty    : 'easy' | 'medium' | 'hard'
+//   difficulty    : canonical 11-level ID ('grade-3'..'grade-10', 'hard',
+//                   'very-hard', 'insane') or 'custom'
 //
 // Emits changes through the onChange callback with the full settings.
 
 import { el, clear, on } from '../util/dom.js';
+import { DEFAULT_DIFFICULTY } from '../difficultySync.js';
+import { getDifficultyConfig } from '../difficultyConfig.js';
 
 export const DEFAULT_SETTINGS = {
   classicMode: false,
   allowMultiply: true,
-  difficulty: 'easy',
+  difficulty: DEFAULT_DIFFICULTY,
   minTerm: 1,
   maxTerm: 30,
   ops: 2,
@@ -23,7 +26,15 @@ export const DEFAULT_SETTINGS = {
 export class SettingsMenu {
   constructor(
     root,
-    { onChange, settings, themes = [], getTheme = null, onThemeSelect = null } = {}
+    {
+      onChange,
+      settings,
+      themes = [],
+      getTheme = null,
+      onThemeSelect = null,
+      populateDifficultySelect = null,
+      onDifficultySelect = null,
+    } = {}
   ) {
     this.root = root;
     this.onChange = onChange;
@@ -31,6 +42,8 @@ export class SettingsMenu {
     this.themes = themes;
     this.getTheme = getTheme;
     this.onThemeSelect = onThemeSelect;
+    this.populateDifficultySelect = populateDifficultySelect;
+    this.onDifficultySelect = onDifficultySelect;
     this._offDoc = null;
     this._renderButton();
   }
@@ -95,24 +108,30 @@ export class SettingsMenu {
       mulLabelSpan,
     ]);
 
-    // Difficulty selector.
-    const diffSel = el(
-      'select',
-      {
-        class: 'settings-difficulty',
-        onChange: () => {
-          this.settings.difficulty = diffSel.value;
-          this._emit();
-        },
-      },
-      [
-        el('option', { value: 'easy' }, 'Easy — any combination'),
-        el('option', { value: 'medium' }, 'Medium — each < 5 or 2·5 factorable'),
-        el('option', { value: 'hard' }, 'Hard — type every answer'),
-        el('option', { value: 'custom' }, 'Custom — each < X or factorable'),
-      ]
-    );
+    // Difficulty selector (standardized 11-level scale + optional Custom gate).
+    const diffSel = el('select', {
+      class: 'settings-difficulty',
+      'aria-label': 'Difficulty',
+    });
+    if (typeof this.populateDifficultySelect === 'function') {
+      this.populateDifficultySelect(diffSel);
+    }
+    const customGroup = el('optgroup', { label: 'Custom' }, [
+      el('option', { value: 'custom' }, 'Custom — manual gate'),
+    ]);
+    diffSel.appendChild(customGroup);
     diffSel.value = this.settings.difficulty;
+
+    const diffSummary = el('div', { class: 'settings-diff-summary' });
+    const updateDiffSummary = (val) => {
+      if (val === 'custom') {
+        diffSummary.textContent = 'Custom auto-combine gate (threshold & allowed factors)';
+      } else {
+        diffSummary.textContent = getDifficultyConfig(val).summary;
+      }
+    };
+    updateDiffSummary(this.settings.difficulty);
+
     const diffRow = el('div', { class: 'settings-row' }, [
       el('span', { class: 'settings-label' }, 'Difficulty:'),
       diffSel,
@@ -156,7 +175,6 @@ export class SettingsMenu {
     const updateCustomVisibility = () => {
       customRow.style.display = diffSel.value === 'custom' ? '' : 'none';
     };
-    diffSel.addEventListener('change', updateCustomVisibility);
     updateCustomVisibility();
 
     // Min / max spawned number.
@@ -213,11 +231,35 @@ export class SettingsMenu {
       opsInput,
     ]);
 
+    diffSel.addEventListener('change', () => {
+      const next = diffSel.value;
+      this.settings.difficulty = next;
+      updateCustomVisibility();
+      updateDiffSummary(next);
+      if (next !== 'custom') {
+        const cfg = getDifficultyConfig(next);
+        this.settings.minTerm = cfg.minTerm;
+        this.settings.maxTerm = cfg.maxTerm;
+        this.settings.ops = cfg.ops;
+        this.settings.allowMultiply = cfg.allowMultiply;
+        minInput.value = String(cfg.minTerm);
+        maxInput.value = String(cfg.maxTerm);
+        opsInput.value = String(cfg.ops);
+        mulChk.checked = cfg.allowMultiply;
+        if (typeof this.onDifficultySelect === 'function') {
+          this.onDifficultySelect(next);
+          return;
+        }
+      }
+      this._emit();
+    });
+
     panel.append(
       el('div', { class: 'settings-title' }, 'Settings'),
       classicRow,
       mulRow,
       diffRow,
+      diffSummary,
       customRow,
       rangeRow,
       opsRow
@@ -294,6 +336,38 @@ export class SettingsMenu {
     for (const chip of this._panel.querySelectorAll('.theme-chip')) {
       chip.setAttribute('aria-pressed', String(chip.dataset.themeId === themeId));
     }
+  }
+
+  syncDifficulty(difficultyId, nextSettings = null) {
+    if (nextSettings) {
+      this.settings = { ...DEFAULT_SETTINGS, ...nextSettings };
+    } else {
+      this.settings.difficulty = difficultyId;
+    }
+    if (!this._panel) return;
+    const diffSel = this._panel.querySelector('.settings-difficulty');
+    if (diffSel && diffSel.value !== this.settings.difficulty) {
+      diffSel.value = this.settings.difficulty;
+    }
+    const customRow = this._panel.querySelector('#settings-custom-row');
+    if (customRow) {
+      customRow.style.display = this.settings.difficulty === 'custom' ? '' : 'none';
+    }
+    const summaryEl = this._panel.querySelector('.settings-diff-summary');
+    if (summaryEl) {
+      summaryEl.textContent =
+        this.settings.difficulty === 'custom'
+          ? 'Custom auto-combine gate (threshold & allowed factors)'
+          : getDifficultyConfig(this.settings.difficulty).summary;
+    }
+    const minInput = this._panel.querySelector('#settings-min-term');
+    if (minInput) minInput.value = String(this.settings.minTerm);
+    const maxInput = this._panel.querySelector('#settings-max-term');
+    if (maxInput) maxInput.value = String(this.settings.maxTerm);
+    const opsInput = this._panel.querySelector('#settings-ops');
+    if (opsInput) opsInput.value = String(this.settings.ops);
+    const mulChk = this._panel.querySelector('#settings-allow-multiply');
+    if (mulChk) mulChk.checked = Boolean(this.settings.allowMultiply);
   }
 
   getSettings() {

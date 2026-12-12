@@ -23,6 +23,13 @@ import { celebrate } from './animate.js';
 import { SettingsMenu, DEFAULT_SETTINGS } from './settings.js';
 import { themes, applyTheme } from '../../themes.js';
 import { createThemeSync } from '../color/themeSync.js';
+import {
+  createDifficultySync,
+  DEFAULT_DIFFICULTY,
+  normalizeDifficulty,
+  describeDifficulty,
+} from '../difficultySync.js';
+import { getDifficultyConfig } from '../difficultyConfig.js';
 import { createUrlSettings, parsers } from '../urlSettings.js';
 
 const BEST_STORAGE_PREFIX = 'arithmatic-dynamics:best:';
@@ -109,9 +116,15 @@ export function boot(mount) {
         serialize: (val) => (val ? '1' : '0'),
       },
       difficulty: {
-        key: 'diff',
-        default: DEFAULT_SETTINGS.difficulty,
-        parse: parsers.enumOf(['easy', 'medium', 'hard', 'custom'], DEFAULT_SETTINGS.difficulty),
+        key: 'difficulty',
+        default: DEFAULT_DIFFICULTY,
+        parse: (raw) => {
+          const trimmed = String(raw || '')
+            .trim()
+            .toLowerCase();
+          if (trimmed === 'custom') return 'custom';
+          return normalizeDifficulty(trimmed);
+        },
       },
       minTerm: {
         key: 'min',
@@ -156,24 +169,36 @@ export function boot(mount) {
     return getLevelsForMode(isClassic)[0]?.id || defaultLevelId;
   }
 
-  function extractSettings(urlVals, forceClassic = false) {
-    const minTerm = urlVals.minTerm;
-    const maxTerm = Math.max(minTerm, urlVals.maxTerm);
+  function extractSettings(urlVals, forceClassic = false, rawParams = rawSearchParams) {
+    const rawDiff = rawParams.get('difficulty') || rawParams.get('diff');
+    const isCustomDiff = rawDiff && rawDiff.trim().toLowerCase() === 'custom';
+    const difficulty = isCustomDiff
+      ? 'custom'
+      : rawDiff
+        ? normalizeDifficulty(rawDiff)
+        : urlVals.difficulty;
+    const cfg = getDifficultyConfig(difficulty === 'custom' ? DEFAULT_DIFFICULTY : difficulty);
+    const hasMin = rawParams.has('min');
+    const hasMax = rawParams.has('max');
+    const hasOps = rawParams.has('ops');
+    const hasMul = rawParams.has('mul');
+    const minTerm = hasMin ? urlVals.minTerm : cfg.minTerm;
+    const maxTerm = Math.max(minTerm, hasMax ? urlVals.maxTerm : cfg.maxTerm);
     return {
       ...DEFAULT_SETTINGS,
       classicMode: Boolean(urlVals.classic || forceClassic),
-      allowMultiply: urlVals.allowMultiply,
-      difficulty: urlVals.difficulty,
+      allowMultiply: hasMul ? urlVals.allowMultiply : cfg.allowMultiply,
+      difficulty,
       minTerm,
       maxTerm,
-      ops: urlVals.ops,
+      ops: hasOps ? urlVals.ops : cfg.ops,
       customThreshold: urlVals.customThreshold,
       customFactors: [...urlVals.customFactors],
     };
   }
 
   const initialUrl = urlSettings.read();
-  const initialSettings = extractSettings(initialUrl, modeAliasClassic);
+  const initialSettings = extractSettings(initialUrl, modeAliasClassic, rawSearchParams);
   const state = {
     level: null,
     session: null,
@@ -184,6 +209,8 @@ export function boot(mount) {
 
   function syncUrl() {
     const modeDefault = defaultLevelForMode(state.settings.classicMode);
+    const isCustom = state.settings.difficulty === 'custom';
+    const diffCfg = getDifficultyConfig(isCustom ? DEFAULT_DIFFICULTY : state.settings.difficulty);
     urlSettings.write({
       classic: state.settings.classicMode,
       level:
@@ -191,11 +218,23 @@ export function boot(mount) {
           ? defaultLevelId
           : state.activeLevelId,
       expr: state.activeExpr || '',
-      allowMultiply: state.settings.allowMultiply,
+      allowMultiply:
+        !isCustom && state.settings.allowMultiply === diffCfg.allowMultiply
+          ? DEFAULT_SETTINGS.allowMultiply
+          : state.settings.allowMultiply,
       difficulty: state.settings.difficulty,
-      minTerm: state.settings.minTerm,
-      maxTerm: state.settings.maxTerm,
-      ops: state.settings.ops,
+      minTerm:
+        !isCustom && state.settings.minTerm === diffCfg.minTerm
+          ? DEFAULT_SETTINGS.minTerm
+          : state.settings.minTerm,
+      maxTerm:
+        !isCustom && state.settings.maxTerm === diffCfg.maxTerm
+          ? DEFAULT_SETTINGS.maxTerm
+          : state.settings.maxTerm,
+      ops:
+        !isCustom && state.settings.ops === diffCfg.ops
+          ? DEFAULT_SETTINGS.ops
+          : state.settings.ops,
       customThreshold: state.settings.customThreshold,
       customFactors: state.settings.customFactors,
     });
@@ -223,6 +262,89 @@ export function boot(mount) {
   );
 
   let settings = null;
+  const welcomeDiffSelect = document.getElementById('welcome-difficulty-select');
+  const rawDiffParam = rawSearchParams.get('difficulty') || rawSearchParams.get('diff');
+  const initialCustomDiff = Boolean(rawDiffParam && rawDiffParam.trim().toLowerCase() === 'custom');
+
+  function syncDifficultyBadge() {
+    const badge = state._difficultyBadge;
+    if (!badge) return;
+    if (state.settings.difficulty === 'custom') {
+      badge.textContent = 'Custom';
+      badge.title = 'Difficulty: Custom auto-combine gate';
+      return;
+    }
+    const info = describeDifficulty(state.settings.difficulty);
+    const cfg = getDifficultyConfig(info.id);
+    badge.textContent = info.shortLabel;
+    badge.title = `Difficulty: ${info.label} — ${cfg.summary}`;
+  }
+
+  function applyDifficultyUpdate(info, { source }) {
+    const cfg = getDifficultyConfig(info.id);
+    if (source === 'boot' || source === 'url') {
+      if (!initialCustomDiff) {
+        state.settings = {
+          ...state.settings,
+          difficulty: info.id,
+          minTerm: rawSearchParams.has('min') ? state.settings.minTerm : cfg.minTerm,
+          maxTerm: Math.max(
+            rawSearchParams.has('min') ? state.settings.minTerm : cfg.minTerm,
+            rawSearchParams.has('max') ? state.settings.maxTerm : cfg.maxTerm
+          ),
+          ops: rawSearchParams.has('ops') ? state.settings.ops : cfg.ops,
+          allowMultiply: rawSearchParams.has('mul')
+            ? state.settings.allowMultiply
+            : cfg.allowMultiply,
+        };
+      }
+    } else {
+      state.settings = {
+        ...state.settings,
+        difficulty: info.id,
+        minTerm: cfg.minTerm,
+        maxTerm: cfg.maxTerm,
+        ops: cfg.ops,
+        allowMultiply: cfg.allowMultiply,
+      };
+    }
+
+    if (welcomeDiffSelect && state.settings.difficulty !== 'custom') {
+      welcomeDiffSelect.value = info.id;
+    }
+    settings?.syncDifficulty(state.settings.difficulty, state.settings);
+    syncDifficultyBadge();
+
+    if (source !== 'boot' && source !== 'url') {
+      syncUrl();
+      if (state.session) {
+        if (
+          (source === 'bar' || source === 'storage') &&
+          state.session.moveCount === 0 &&
+          state.level &&
+          String(state.level.id || '').startsWith('rand-')
+        ) {
+          loadGenerated();
+        } else {
+          updateStatus();
+        }
+      }
+    }
+  }
+
+  const difficultySync = createDifficultySync({
+    onApply: applyDifficultyUpdate,
+  });
+
+  if (welcomeDiffSelect) {
+    difficultySync.populateSelect(welcomeDiffSelect);
+    welcomeDiffSelect.value =
+      state.settings.difficulty === 'custom' ? difficultySync.get() : state.settings.difficulty;
+    welcomeDiffSelect.addEventListener('change', () => {
+      difficultySync.set(welcomeDiffSelect.value);
+    });
+  }
+
   const themeSync = createThemeSync({
     gameId: 'arithmatic-dynamics',
     themes,
@@ -242,12 +364,16 @@ export function boot(mount) {
     themes,
     getTheme: () => themeSync.getTheme(),
     onThemeSelect: (id) => themeSync.select(id),
+    populateDifficultySelect: (sel) => difficultySync.populateSelect(sel),
+    onDifficultySelect: (id) => difficultySync.set(id),
     onChange: (s) => {
       const classicChanged = Boolean(s.classicMode) !== Boolean(state.settings.classicMode);
       state.settings = s;
       if (classicChanged) {
         applyClassicModeUI({ reloadLevel: true });
       }
+      syncDifficultyBadge();
+      if (state.session) updateStatus();
       syncUrl();
     },
   });
@@ -463,18 +589,26 @@ export function boot(mount) {
 
   buildLevelBar();
   buildToolbar();
+  syncDifficultyBadge();
   applyClassicModeUI({ reloadLevel: false });
   applyUrlPuzzle(initialUrl);
-  if (modeAliasClassic) syncUrl();
+  if (modeAliasClassic || (state.settings.difficulty !== DEFAULT_DIFFICULTY && !rawDiffParam)) {
+    syncUrl();
+  }
 
   if (!shouldBypassWelcome) {
     showWelcome();
   }
 
   urlSettings.onNavigate((next) => {
-    const navAliasClassic = new URLSearchParams(window.location.search).get('mode') === 'classic';
-    state.settings = extractSettings(next, navAliasClassic);
+    const navParams = new URLSearchParams(window.location.search);
+    const navAliasClassic = navParams.get('mode') === 'classic';
+    state.settings = extractSettings(next, navAliasClassic, navParams);
+    if (state.settings.difficulty !== 'custom') {
+      difficultySync.set(state.settings.difficulty);
+    }
     settings.setSettings(state.settings);
+    syncDifficultyBadge();
     applyClassicModeUI({ reloadLevel: false });
     applyUrlPuzzle(next);
   });
@@ -556,7 +690,31 @@ export function boot(mount) {
       },
       '?'
     );
-    levelBarEl.append(sel, classicBadge, randBtn, customInput, customBtn, helpBtn, settingsEl);
+    const difficultyBadge = el(
+      'button',
+      {
+        id: 'difficulty-badge',
+        class: 'difficulty-badge',
+        type: 'button',
+        'aria-label': 'Current difficulty — open settings',
+        onClick: (e) => {
+          e.stopPropagation();
+          settings.toggle();
+        },
+      },
+      'Normal'
+    );
+    state._difficultyBadge = difficultyBadge;
+    levelBarEl.append(
+      sel,
+      classicBadge,
+      difficultyBadge,
+      randBtn,
+      customInput,
+      customBtn,
+      helpBtn,
+      settingsEl
+    );
   }
 
   function buildToolbar() {
@@ -625,7 +783,9 @@ export function boot(mount) {
 
   function loadGenerated() {
     const s = state.settings || {};
+    const diffId = s.difficulty === 'custom' ? difficultySync.get() : s.difficulty;
     const level = generateRandom({
+      difficulty: diffId,
       allowMultiply: s.allowMultiply !== undefined ? s.allowMultiply : true,
       minTerm: s.minTerm,
       maxTerm: s.maxTerm,
@@ -700,7 +860,11 @@ export function boot(mount) {
     const isClassic = Boolean(state.settings.classicMode);
     const best = state.level && state.level.id ? readBestScores(isClassic)[state.level.id] : null;
     const bestText = best ? ` · Best: ${best.bestMoves}` : '';
-    const hintText = state.level.hint ? ` · Hint: ${state.level.hint}` : '';
+    const showHints =
+      state.settings.difficulty === 'custom'
+        ? true
+        : getDifficultyConfig(state.settings.difficulty).showHints;
+    const hintText = showHints && state.level.hint ? ` · Hint: ${state.level.hint}` : '';
     statusEl.appendChild(el('span', {}, `Moves: ${s.moveCount}${bestText}${hintText}`));
   }
   // Resolve the difficulty passed to legality checks. For 'custom' we pass a
