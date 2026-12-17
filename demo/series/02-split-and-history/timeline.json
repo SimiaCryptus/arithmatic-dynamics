@@ -3,55 +3,99 @@
   "slug": "02-split-and-history",
   "title": "Episode 2 — Splitting, Grouping & Path History",
   "projectName": "Arithmetic Dynamics",
-  "generatedAt": "2026-12-10T20:45:23.133Z",
-  "clockOriginEpochMs": 1796935514011,
+  "generatedAt": "2026-12-17T03:15:54.140Z",
+  "clockOriginEpochMs": 1797477281250,
   "viewport": {
     "width": 1440,
     "height": 1000
   },
   "video": {
-    "durationMs": 9122
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 67760,
+    "rawVideoDurationMs": 67240
   },
   "segments": {
-    "introSplash": null,
+    "introSplash": {
+      "startMs": 2,
+      "endMs": 2493,
+      "durationMs": 2491,
+      "label": "Split & Rewind"
+    },
     "gameplay": {
-      "startMs": 0,
-      "endMs": 9122,
-      "durationMs": 9122,
+      "startMs": 2493,
+      "endMs": 63432,
+      "durationMs": 60939,
       "label": "gameplay"
     },
-    "outroSplash": null,
+    "outroSplash": {
+      "startMs": 63432,
+      "endMs": 67298,
+      "durationMs": 3866,
+      "label": "Explore Arithmetic Dynamics"
+    },
     "sections": [
       {
         "title": "Episode 2: Splitting numbers, grouping, and rewinding history",
         "status": "passed",
         "startMs": 0,
-        "endMs": 9104,
-        "durationMs": 9135
+        "endMs": 67299,
+        "durationMs": 67365
       }
     ]
   },
   "events": [
     {
+      "kind": "splash_intro",
+      "label": "Split & Rewind",
+      "startMs": 2,
+      "endMs": 2493,
+      "box": {
+        "x": 166.1,
+        "y": 328.5,
+        "width": 1107.8,
+        "height": 369.2,
+        "normX": 0.1154,
+        "normY": 0.3285,
+        "normWidth": 0.7693,
+        "normHeight": 0.3692
+      },
+      "data": {
+        "badge": "Episode 2",
+        "title": "Split & Rewind",
+        "subtitle": "Break awkward numbers into round pairs and rewind any step in Your Path.",
+        "commands": [
+          "Split",
+          "Combine",
+          "Your Path",
+          "Undo / Redo"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2491
+    },
+    {
       "kind": "select",
       "label": "Select level",
-      "startMs": 203,
-      "endMs": 246,
+      "startMs": 3190,
+      "endMs": 4950,
       "point": {
-        "x": 99.7,
-        "y": -143.5,
-        "normX": 0.0692,
-        "normY": -0.1435
+        "x": 100.5,
+        "y": 35.6,
+        "normX": 0.0698,
+        "normY": 0.0356
       },
       "box": {
         "x": 21.6,
-        "y": -161.4,
-        "width": 156.2,
-        "height": 35.8,
+        "y": 13.6,
+        "width": 157.8,
+        "height": 44,
         "normX": 0.015,
-        "normY": -0.1614,
-        "normWidth": 0.1085,
-        "normHeight": 0.0358
+        "normY": 0.0136,
+        "normWidth": 0.1096,
+        "normHeight": 0.044
       },
       "target": {
         "tag": "select",
@@ -62,41 +106,69 @@
       "data": {
         "value": "add-03-plus-19"
       },
-      "id": 1,
-      "durationMs": 43
+      "id": 2,
+      "durationMs": 1760
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 4974,
+      "endMs": 13534,
+      "durationMs": 8560,
+      "data": {
+        "cueIndex": 1,
+        "text": "Four plus nineteen is a classic mental-math puzzle. Instead of memorizing the sum, we can break nineteen apart into friendlier pieces.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 3
     },
     {
       "kind": "screenshot",
       "label": "plus-19-start",
-      "startMs": 483,
-      "endMs": 1029,
+      "startMs": 14011,
+      "endMs": 14409,
       "data": {
         "slug": "plus-19-start",
         "narrative": "Level add-03-plus-19 (4 + 19) ready for multi-step decomposition.",
         "imageRelPath": "screenshots/01-plus-19-start.png",
         "index": 1
       },
-      "id": 2,
-      "durationMs": 546
+      "id": 4,
+      "durationMs": 398
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 14409,
+      "endMs": 24009,
+      "durationMs": 9600,
+      "data": {
+        "cueIndex": 2,
+        "text": "Select nineteen and tap Split to open the slider chooser. Slide it to sixteen plus three so sixteen can pair with four to make a clean twenty.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 5
     },
     {
       "kind": "click",
       "label": "19",
-      "startMs": 1034,
-      "endMs": 1125,
+      "startMs": 15449,
+      "endMs": 15896,
       "point": {
         "x": 642,
-        "y": 344.3,
+        "y": 524.2,
         "normX": 0.4458,
-        "normY": 0.3443
+        "normY": 0.5242
       },
       "box": {
         "x": 612,
-        "y": 315.5,
+        "y": 495.4,
         "width": 60,
         "height": 57.6,
         "normX": 0.425,
-        "normY": 0.3155,
+        "normY": 0.4954,
         "normWidth": 0.0417,
         "normHeight": 0.0576
       },
@@ -107,31 +179,32 @@
         "text": "19"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 14417
       },
-      "id": 3,
-      "durationMs": 91
+      "id": 6,
+      "durationMs": 447
     },
     {
       "kind": "click",
       "label": "✂ Split",
-      "startMs": 1129,
-      "endMs": 1589,
+      "startMs": 17200,
+      "endMs": 17712,
       "point": {
         "x": 644,
-        "y": 272.2,
+        "y": 443.6,
         "normX": 0.4472,
-        "normY": 0.2722
+        "normY": 0.4436
       },
       "box": {
-        "x": 626.6,
-        "y": 250.2,
-        "width": 34.7,
-        "height": 44.1,
-        "normX": 0.4352,
-        "normY": 0.2502,
-        "normWidth": 0.0241,
-        "normHeight": 0.0441
+        "x": 619.2,
+        "y": 412.2,
+        "width": 49.6,
+        "height": 63,
+        "normX": 0.43,
+        "normY": 0.4122,
+        "normWidth": 0.0344,
+        "normHeight": 0.063
       },
       "target": {
         "tag": "button",
@@ -139,31 +212,32 @@
         "text": "✂ Split"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 15904
       },
-      "id": 4,
-      "durationMs": 460
+      "id": 7,
+      "durationMs": 512
     },
     {
       "kind": "range",
       "label": "range",
-      "startMs": 1594,
-      "endMs": 1615,
+      "startMs": 18044,
+      "endMs": 20104,
       "point": {
-        "x": 438.4,
-        "y": 286.9,
-        "normX": 0.3044,
-        "normY": 0.2869
+        "x": 584,
+        "y": 515.3,
+        "normX": 0.4056,
+        "normY": 0.5153
       },
       "box": {
-        "x": 353.4,
-        "y": 281.3,
-        "width": 170,
-        "height": 11.2,
-        "normX": 0.2454,
-        "normY": 0.2813,
-        "normWidth": 0.118,
-        "normHeight": 0.0112
+        "x": 462.6,
+        "y": 507.3,
+        "width": 242.8,
+        "height": 16,
+        "normX": 0.3212,
+        "normY": 0.5073,
+        "normWidth": 0.1686,
+        "normHeight": 0.016
       },
       "target": {
         "tag": "input",
@@ -172,41 +246,41 @@
       "data": {
         "value": 16
       },
-      "id": 5,
-      "durationMs": 21
+      "id": 8,
+      "durationMs": 2060
     },
     {
       "kind": "screenshot",
       "label": "split-chooser",
-      "startMs": 1983,
-      "endMs": 2927,
+      "startMs": 24636,
+      "endMs": 25019,
       "data": {
         "slug": "split-chooser",
         "narrative": "Split slider chooser set to 16 + 3 before committing the decomposition of 19.",
         "imageRelPath": "screenshots/02-split-chooser.png",
         "index": 2
       },
-      "id": 6,
-      "durationMs": 944
+      "id": 9,
+      "durationMs": 383
     },
     {
       "kind": "click",
       "label": "Use",
-      "startMs": 2927,
-      "endMs": 3196,
+      "startMs": 26633,
+      "endMs": 27138,
       "point": {
         "x": 582,
-        "y": 559.3,
+        "y": 560.2,
         "normX": 0.4042,
-        "normY": 0.5593
+        "normY": 0.5602
       },
       "box": {
         "x": 460.6,
-        "y": 536.4,
+        "y": 537.3,
         "width": 242.8,
         "height": 45.8,
         "normX": 0.3199,
-        "normY": 0.5364,
+        "normY": 0.5373,
         "normWidth": 0.1686,
         "normHeight": 0.0458
       },
@@ -216,29 +290,44 @@
         "text": "Use"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 25019
       },
-      "id": 7,
-      "durationMs": 269
+      "id": 10,
+      "durationMs": 505
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 27142,
+      "endMs": 36422,
+      "durationMs": 9280,
+      "data": {
+        "cueIndex": 3,
+        "text": "Now pair four with sixteen and tap Combine to create a glowing round twenty, then combine twenty and three to solve with all three stars.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 11
     },
     {
       "kind": "click",
       "label": "4",
-      "startMs": 3203,
-      "endMs": 3453,
+      "startMs": 28473,
+      "endMs": 28996,
       "point": {
-        "x": 517.6,
-        "y": 523.3,
-        "normX": 0.3595,
-        "normY": 0.5233
+        "x": 457.6,
+        "y": 524.2,
+        "normX": 0.3178,
+        "normY": 0.5242
       },
       "box": {
         "x": 492,
-        "y": 494.5,
+        "y": 495.4,
         "width": 51.2,
         "height": 57.6,
         "normX": 0.3417,
-        "normY": 0.4945,
+        "normY": 0.4954,
         "normWidth": 0.0355,
         "normHeight": 0.0576
       },
@@ -249,29 +338,30 @@
         "text": "4"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 27148
       },
-      "id": 8,
-      "durationMs": 250
+      "id": 12,
+      "durationMs": 523
     },
     {
       "kind": "click",
       "label": "16",
-      "startMs": 3458,
-      "endMs": 3784,
+      "startMs": 30314,
+      "endMs": 30782,
       "point": {
         "x": 582,
-        "y": 523.3,
+        "y": 524.2,
         "normX": 0.4042,
-        "normY": 0.5233
+        "normY": 0.5242
       },
       "box": {
         "x": 552,
-        "y": 494.5,
+        "y": 495.4,
         "width": 60,
         "height": 57.6,
         "normX": 0.3833,
-        "normY": 0.4945,
+        "normY": 0.4954,
         "normWidth": 0.0417,
         "normHeight": 0.0576
       },
@@ -282,31 +372,32 @@
         "text": "16"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 29004
       },
-      "id": 9,
-      "durationMs": 326
+      "id": 13,
+      "durationMs": 468
     },
     {
       "kind": "click",
       "label": "⊕ Combine",
-      "startMs": 3789,
-      "endMs": 3959,
+      "startMs": 32091,
+      "endMs": 32547,
       "point": {
-        "x": 628.4,
-        "y": 448.2,
-        "normX": 0.4364,
-        "normY": 0.4482
+        "x": 647.4,
+        "y": 440,
+        "normX": 0.4496,
+        "normY": 0.44
       },
       "box": {
-        "x": 602.9,
-        "y": 424.1,
-        "width": 50.8,
-        "height": 48.3,
-        "normX": 0.4187,
-        "normY": 0.4241,
-        "normWidth": 0.0353,
-        "normHeight": 0.0483
+        "x": 611,
+        "y": 405.6,
+        "width": 72.6,
+        "height": 69,
+        "normX": 0.4243,
+        "normY": 0.4056,
+        "normWidth": 0.0504,
+        "normHeight": 0.069
       },
       "target": {
         "tag": "button",
@@ -314,43 +405,44 @@
         "text": "⊕ Combine"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 30789
       },
-      "id": 10,
-      "durationMs": 170
+      "id": 14,
+      "durationMs": 456
     },
     {
       "kind": "screenshot",
       "label": "round-twenty",
-      "startMs": 4361,
-      "endMs": 5130,
+      "startMs": 36966,
+      "endMs": 37444,
       "data": {
         "slug": "round-twenty",
         "narrative": "Terms 4 and 16 combined into a glowing round 20, leaving 20 + 3.",
         "imageRelPath": "screenshots/03-round-twenty.png",
         "index": 3
       },
-      "id": 11,
-      "durationMs": 769
+      "id": 15,
+      "durationMs": 478
     },
     {
       "kind": "click",
       "label": "20",
-      "startMs": 5134,
-      "endMs": 5304,
+      "startMs": 38732,
+      "endMs": 39184,
       "point": {
         "x": 522,
-        "y": 523.3,
+        "y": 524.2,
         "normX": 0.3625,
-        "normY": 0.5233
+        "normY": 0.5242
       },
       "box": {
         "x": 492,
-        "y": 494.5,
+        "y": 495.4,
         "width": 60,
         "height": 57.6,
         "normX": 0.3417,
-        "normY": 0.4945,
+        "normY": 0.4954,
         "normWidth": 0.0417,
         "normHeight": 0.0576
       },
@@ -361,29 +453,30 @@
         "text": "20"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 37453
       },
-      "id": 12,
-      "durationMs": 170
+      "id": 16,
+      "durationMs": 452
     },
     {
       "kind": "click",
       "label": "3",
-      "startMs": 5309,
-      "endMs": 5480,
+      "startMs": 40495,
+      "endMs": 40951,
       "point": {
         "x": 646.4,
-        "y": 523.3,
+        "y": 524.2,
         "normX": 0.4489,
-        "normY": 0.5233
+        "normY": 0.5242
       },
       "box": {
         "x": 620.8,
-        "y": 494.5,
+        "y": 495.4,
         "width": 51.2,
         "height": 57.6,
         "normX": 0.4311,
-        "normY": 0.4945,
+        "normY": 0.4954,
         "normWidth": 0.0355,
         "normHeight": 0.0576
       },
@@ -394,31 +487,32 @@
         "text": "3"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 39191
       },
-      "id": 13,
-      "durationMs": 171
+      "id": 17,
+      "durationMs": 456
     },
     {
       "kind": "click",
       "label": "⊕ Combine",
-      "startMs": 5485,
-      "endMs": 5650,
+      "startMs": 42280,
+      "endMs": 42746,
       "point": {
-        "x": 692.7,
-        "y": 448.2,
-        "normX": 0.4811,
-        "normY": 0.4482
+        "x": 711.8,
+        "y": 440,
+        "normX": 0.4943,
+        "normY": 0.44
       },
       "box": {
-        "x": 667.3,
-        "y": 424.1,
-        "width": 50.8,
-        "height": 48.3,
-        "normX": 0.4634,
-        "normY": 0.4241,
-        "normWidth": 0.0353,
-        "normHeight": 0.0483
+        "x": 675.4,
+        "y": 405.6,
+        "width": 72.6,
+        "height": 69,
+        "normX": 0.4691,
+        "normY": 0.4056,
+        "normWidth": 0.0504,
+        "normHeight": 0.069
       },
       "target": {
         "tag": "button",
@@ -426,43 +520,58 @@
         "text": "⊕ Combine"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 40957
       },
-      "id": 14,
-      "durationMs": 165
+      "id": 18,
+      "durationMs": 466
     },
     {
       "kind": "screenshot",
       "label": "solved-with-history",
-      "startMs": 6929,
-      "endMs": 7478,
+      "startMs": 43574,
+      "endMs": 44083,
       "data": {
         "slug": "solved-with-history",
         "narrative": "Expression collapsed to 23 with all three stars earned and the full reasoning trail in Your Path.",
         "imageRelPath": "screenshots/04-solved-with-history.png",
         "index": 4
       },
-      "id": 15,
-      "durationMs": 549
+      "id": 19,
+      "durationMs": 509
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 44083,
+      "endMs": 54243,
+      "durationMs": 10160,
+      "data": {
+        "cueIndex": 4,
+        "text": "Every step is logged in the Your Path ribbon on the right. Click any earlier step to rewind immediately, or use Undo and Redo to explore alternate routes.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 20
     },
     {
       "kind": "click",
       "label": "4 + 16 + 3 combine",
-      "startMs": 7483,
-      "endMs": 7631,
+      "startMs": 45053,
+      "endMs": 45553,
       "point": {
         "x": 1294,
-        "y": 235,
+        "y": 235.3,
         "normX": 0.8986,
-        "normY": 0.235
+        "normY": 0.2353
       },
       "box": {
         "x": 1182,
-        "y": 216.8,
+        "y": 217,
         "width": 224,
         "height": 36.6,
         "normX": 0.8208,
-        "normY": 0.2168,
+        "normY": 0.217,
         "normWidth": 0.1556,
         "normHeight": 0.0366
       },
@@ -472,31 +581,32 @@
         "text": "4 + 16 + 3 combine"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 44088
       },
-      "id": 16,
-      "durationMs": 148
+      "id": 21,
+      "durationMs": 500
     },
     {
       "kind": "click",
       "label": "↷ Redo",
-      "startMs": 7635,
-      "endMs": 7776,
+      "startMs": 46799,
+      "endMs": 47300,
       "point": {
-        "x": 180.7,
-        "y": 959.6,
-        "normX": 0.1255,
-        "normY": 0.9596
+        "x": 178.9,
+        "y": 960.4,
+        "normX": 0.1242,
+        "normY": 0.9604
       },
       "box": {
-        "x": 130.1,
-        "y": 935.2,
-        "width": 101.2,
-        "height": 48.8,
-        "normX": 0.0904,
-        "normY": 0.9352,
-        "normWidth": 0.0703,
-        "normHeight": 0.0488
+        "x": 128.9,
+        "y": 936.8,
+        "width": 100,
+        "height": 47.2,
+        "normX": 0.0895,
+        "normY": 0.9368,
+        "normWidth": 0.0694,
+        "normHeight": 0.0472
       },
       "target": {
         "tag": "button",
@@ -504,31 +614,32 @@
         "text": "↷ Redo"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 45915
       },
-      "id": 17,
-      "durationMs": 141
+      "id": 22,
+      "durationMs": 501
     },
     {
       "kind": "click",
       "label": "↶ Undo",
-      "startMs": 7780,
-      "endMs": 7955,
+      "startMs": 48873,
+      "endMs": 49383,
       "point": {
-        "x": 67.1,
-        "y": 959.6,
-        "normX": 0.0466,
-        "normY": 0.9596
+        "x": 66.4,
+        "y": 960.4,
+        "normX": 0.0461,
+        "normY": 0.9604
       },
       "box": {
         "x": 16,
-        "y": 935.2,
-        "width": 102.1,
-        "height": 48.8,
+        "y": 936.8,
+        "width": 100.9,
+        "height": 47.2,
         "normX": 0.0111,
-        "normY": 0.9352,
-        "normWidth": 0.0709,
-        "normHeight": 0.0488
+        "normY": 0.9368,
+        "normWidth": 0.07,
+        "normHeight": 0.0472
       },
       "target": {
         "tag": "button",
@@ -536,24 +647,73 @@
         "text": "↶ Undo"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 47613
       },
-      "id": 18,
-      "durationMs": 175
+      "id": 23,
+      "durationMs": 510
     },
     {
       "kind": "screenshot",
       "label": "history-rewind",
-      "startMs": 8365,
-      "endMs": 9103,
+      "startMs": 54723,
+      "endMs": 55127,
       "data": {
         "slug": "history-rewind",
         "narrative": "Rewound back to 4 + 16 + 3 via the clickable Your Path history ribbon and Undo/Redo toolbar.",
         "imageRelPath": "screenshots/05-history-rewind.png",
         "index": 5
       },
-      "id": 19,
-      "durationMs": 738
+      "id": 24,
+      "durationMs": 404
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 55127,
+      "endMs": 62967,
+      "durationMs": 7840,
+      "data": {
+        "cueIndex": 5,
+        "text": "Splitting, grouping, and instant path rewind turn multi-step arithmetic into a playground for discovering your own strategy.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 25
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore Arithmetic Dynamics",
+      "startMs": 63432,
+      "endMs": 67298,
+      "box": {
+        "x": 168.4,
+        "y": 245.9,
+        "width": 1103.2,
+        "height": 544.2,
+        "normX": 0.1169,
+        "normY": 0.2459,
+        "normWidth": 0.7661,
+        "normHeight": 0.5442
+      },
+      "data": {
+        "heading": "Explore Arithmetic Dynamics",
+        "repoUrl": "https://games.cognotik.com/games/arithmatic-dynamics/",
+        "installCmd": "python3 -m http.server 8766",
+        "theme": "newGame",
+        "qrBox": {
+          "x": 948.5,
+          "y": 378.6,
+          "width": 252.2,
+          "height": 278.8,
+          "normX": 0.6587,
+          "normY": 0.3786,
+          "normWidth": 0.1751,
+          "normHeight": 0.2788
+        }
+      },
+      "id": 26,
+      "durationMs": 3866
     }
   ]
 }

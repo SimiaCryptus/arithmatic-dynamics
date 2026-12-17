@@ -95,7 +95,7 @@ defineEpisode(
       await openSettings(page, paced);
       await demoSelect(page, page.locator(".settings-difficulty"), "custom", paced);
       await expect(page.locator("#settings-custom-row")).toBeVisible();
-      expect(page.url()).toContain("diff=custom");
+      expect(page.url()).toContain("difficulty=custom");
     });
 
     await narrator.speakDuring(page, NARRATION.themes, async () => {

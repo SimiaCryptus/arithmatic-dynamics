@@ -3,7 +3,7 @@
   "slug": "03-multiply-and-custom",
   "title": "Episode 3 — Multiplication, Factoring & Custom Expressions",
   "projectName": "Arithmetic Dynamics",
-  "generatedAt": "2026-12-10T20:45:36.267Z",
+  "generatedAt": "2026-12-17T03:17:38.047Z",
   "theme": "mainMenu",
   "stats": {
     "sectionsTotal": 1,
@@ -11,7 +11,16 @@
     "sectionsFailed": 0,
     "screenshots": 5
   },
-  "video": null,
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "ttsProvider": "elevenlabs",
+    "ttsVoice": "eVbXsk380msCd98VvvmQ",
+    "ttsModel": "eleven_v4",
+    "durationSec": 96.92,
+    "cueCount": 6
+  },
   "timelineRelPath": "timeline.json",
   "sections": [
     {
@@ -49,7 +58,7 @@
           "alt": "Fresh procedurally generated puzzle rolled via Random and synced to the expression bar and URL."
         }
       ],
-      "durationMs": 13077
+      "durationMs": 96558
     }
   ]
 }

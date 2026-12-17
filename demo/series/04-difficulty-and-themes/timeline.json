@@ -3,55 +3,113 @@
   "slug": "04-difficulty-and-themes",
   "title": "Episode 4 — Difficulty Gates, Settings & ThemeCAD Themes",
   "projectName": "Arithmetic Dynamics",
-  "generatedAt": "2026-12-10T20:45:46.054Z",
-  "clockOriginEpochMs": 1796935536335,
+  "generatedAt": "2026-12-17T10:20:20.608Z",
+  "clockOriginEpochMs": 1797502742380,
   "viewport": {
     "width": 1440,
     "height": 1000
   },
   "video": {
-    "durationMs": 9719
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 72200,
+    "rawVideoDurationMs": 71680
   },
   "segments": {
-    "introSplash": null,
+    "introSplash": {
+      "startMs": 11,
+      "endMs": 2567,
+      "durationMs": 2556,
+      "label": "Difficulty & Themes"
+    },
     "gameplay": {
-      "startMs": 0,
-      "endMs": 9719,
-      "durationMs": 9719,
+      "startMs": 2567,
+      "endMs": 67840,
+      "durationMs": 65273,
       "label": "gameplay"
     },
-    "outroSplash": null,
+    "outroSplash": {
+      "startMs": 67840,
+      "endMs": 71752,
+      "durationMs": 3912,
+      "label": "Explore Arithmetic Dynamics"
+    },
     "sections": [
       {
         "title": "Episode 4: Hard and custom difficulty modes, URL settings, and ThemeCAD themes",
         "status": "passed",
         "startMs": 0,
-        "endMs": 9702,
-        "durationMs": 9734
+        "endMs": 71754,
+        "durationMs": 71810
       }
     ]
   },
   "events": [
     {
+      "kind": "splash_intro",
+      "label": "Difficulty & Themes",
+      "startMs": 11,
+      "endMs": 2567,
+      "box": {
+        "x": 165.1,
+        "y": 308.5,
+        "width": 1109.7,
+        "height": 405,
+        "normX": 0.1147,
+        "normY": 0.3085,
+        "normWidth": 0.7706,
+        "normHeight": 0.405
+      },
+      "data": {
+        "badge": "Episode 4",
+        "title": "Difficulty & Themes",
+        "subtitle": "Manual-entry Hard mode, custom gates, URL sync, and ThemeCAD palettes.",
+        "commands": [
+          "Settings",
+          "Hard Mode",
+          "Custom",
+          "Themes"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2556
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 3500,
+      "endMs": 12140,
+      "durationMs": 8640,
+      "data": {
+        "cueIndex": 1,
+        "text": "Open the Settings menu to tailor Arithmetic Dynamics to any learner — from difficulty gates and random generator bounds to perceptual color themes.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 2
+    },
+    {
       "kind": "click",
       "label": "⚙ Settings",
-      "startMs": 134,
-      "endMs": 299,
+      "startMs": 4952,
+      "endMs": 5461,
       "point": {
-        "x": 1357.2,
-        "y": -143.5,
-        "normX": 0.9425,
-        "normY": -0.1435
+        "x": 1358,
+        "y": 35.6,
+        "normX": 0.9431,
+        "normY": 0.0356
       },
       "box": {
-        "x": 1296.1,
-        "y": -165.4,
-        "width": 122.3,
-        "height": 43.8,
-        "normX": 0.9,
-        "normY": -0.1654,
-        "normWidth": 0.085,
-        "normHeight": 0.0438
+        "x": 1297.7,
+        "y": 13.6,
+        "width": 120.8,
+        "height": 44,
+        "normX": 0.9012,
+        "normY": 0.0136,
+        "normWidth": 0.0839,
+        "normHeight": 0.044
       },
       "target": {
         "tag": "button",
@@ -59,77 +117,93 @@
         "text": "⚙ Settings"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 3508
       },
-      "id": 1,
-      "durationMs": 165
+      "id": 3,
+      "durationMs": 509
     },
     {
       "kind": "screenshot",
       "label": "settings-open",
-      "startMs": 647,
-      "endMs": 1457,
+      "startMs": 12777,
+      "endMs": 13523,
       "data": {
         "slug": "settings-open",
         "narrative": "Settings panel open showing multiply toggle, difficulty selector, generator bounds, and ThemeCAD swatches.",
         "imageRelPath": "screenshots/01-settings-open.png",
         "index": 1
       },
-      "id": 2,
-      "durationMs": 810
+      "id": 4,
+      "durationMs": 746
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 13524,
+      "endMs": 22964,
+      "durationMs": 9440,
+      "data": {
+        "cueIndex": 2,
+        "text": "In Hard difficulty, tiles never auto-combine. Instead, combining twenty-five minus two opens an answer prompt so you calculate the result yourself.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 5
     },
     {
       "kind": "select",
-      "label": "select",
-      "startMs": 1457,
-      "endMs": 1481,
+      "label": "Difficulty",
+      "startMs": 13524,
+      "endMs": 15395,
       "point": {
         "x": 1216.9,
-        "y": 220.2,
+        "y": 220.5,
         "normX": 0.8451,
-        "normY": 0.2202
+        "normY": 0.2205
       },
       "box": {
         "x": 1035.1,
-        "y": 202.3,
+        "y": 202.6,
         "width": 363.7,
         "height": 35.8,
         "normX": 0.7188,
-        "normY": 0.2023,
+        "normY": 0.2026,
         "normWidth": 0.2526,
         "normHeight": 0.0358
       },
       "target": {
         "tag": "select",
         "className": "settings-difficulty",
-        "text": "Easy — any combination Medium — each < 5 or 2·5 factorable Hard — type every ans"
+        "ariaLabel": "Difficulty",
+        "text": "Grade 3 Grade 4 Grade 5 Grade 6 Grade 7 Grade 8 Grade 9 Grade 10 (Normal) Hard V"
       },
       "data": {
         "value": "hard"
       },
-      "id": 3,
-      "durationMs": 24
+      "id": 6,
+      "durationMs": 1871
     },
     {
       "kind": "click",
       "label": "⚙ Settings",
-      "startMs": 1486,
-      "endMs": 1656,
+      "startMs": 16872,
+      "endMs": 17349,
       "point": {
-        "x": 1357.2,
-        "y": 35.5,
-        "normX": 0.9425,
-        "normY": 0.0355
+        "x": 1358,
+        "y": 35.6,
+        "normX": 0.9431,
+        "normY": 0.0356
       },
       "box": {
-        "x": 1296.1,
+        "x": 1297.7,
         "y": 13.6,
-        "width": 122.3,
-        "height": 43.8,
-        "normX": 0.9,
+        "width": 120.8,
+        "height": 44,
+        "normX": 0.9012,
         "normY": 0.0136,
-        "normWidth": 0.085,
-        "normHeight": 0.0438
+        "normWidth": 0.0839,
+        "normHeight": 0.044
       },
       "target": {
         "tag": "button",
@@ -137,29 +211,30 @@
         "text": "⚙ Settings"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 15403
       },
-      "id": 4,
-      "durationMs": 170
+      "id": 7,
+      "durationMs": 477
     },
     {
       "kind": "click",
       "label": "25",
-      "startMs": 1665,
-      "endMs": 1847,
+      "startMs": 18809,
+      "endMs": 19278,
       "point": {
         "x": 522,
-        "y": 523.3,
+        "y": 524.2,
         "normX": 0.3625,
-        "normY": 0.5233
+        "normY": 0.5242
       },
       "box": {
         "x": 492,
-        "y": 494.5,
+        "y": 495.4,
         "width": 60,
         "height": 57.6,
         "normX": 0.3417,
-        "normY": 0.4945,
+        "normY": 0.4954,
         "normWidth": 0.0417,
         "normHeight": 0.0576
       },
@@ -170,29 +245,30 @@
         "text": "25"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 17368
       },
-      "id": 5,
-      "durationMs": 182
+      "id": 8,
+      "durationMs": 469
     },
     {
       "kind": "click",
       "label": "2",
-      "startMs": 1852,
-      "endMs": 2031,
+      "startMs": 20775,
+      "endMs": 21261,
       "point": {
         "x": 646.4,
-        "y": 523.3,
+        "y": 524.2,
         "normX": 0.4489,
-        "normY": 0.5233
+        "normY": 0.5242
       },
       "box": {
         "x": 620.8,
-        "y": 494.5,
+        "y": 495.4,
         "width": 51.2,
         "height": 57.6,
         "normX": 0.4311,
-        "normY": 0.4945,
+        "normY": 0.4954,
         "normWidth": 0.0355,
         "normHeight": 0.0576
       },
@@ -203,31 +279,32 @@
         "text": "2"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 19290
       },
-      "id": 6,
-      "durationMs": 179
+      "id": 9,
+      "durationMs": 486
     },
     {
       "kind": "click",
       "label": "⊕ Combine",
-      "startMs": 2036,
-      "endMs": 2207,
+      "startMs": 22725,
+      "endMs": 23196,
       "point": {
         "x": 648.4,
-        "y": 448.2,
+        "y": 440,
         "normX": 0.4503,
-        "normY": 0.4482
+        "normY": 0.44
       },
       "box": {
-        "x": 623,
-        "y": 424.1,
-        "width": 50.8,
-        "height": 48.3,
-        "normX": 0.4326,
-        "normY": 0.4241,
-        "normWidth": 0.0353,
-        "normHeight": 0.0483
+        "x": 612.1,
+        "y": 405.6,
+        "width": 72.6,
+        "height": 69,
+        "normX": 0.425,
+        "normY": 0.4056,
+        "normWidth": 0.0504,
+        "normHeight": 0.069
       },
       "target": {
         "tag": "button",
@@ -235,43 +312,90 @@
         "text": "⊕ Combine"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 21269
       },
-      "id": 7,
-      "durationMs": 171
+      "id": 10,
+      "durationMs": 471
     },
     {
       "kind": "screenshot",
       "label": "hard-mode-prompt",
-      "startMs": 2747,
-      "endMs": 3591,
+      "startMs": 23785,
+      "endMs": 24217,
       "data": {
         "slug": "hard-mode-prompt",
         "narrative": "Hard difficulty prompts the player to type the answer when combining tiles.",
         "imageRelPath": "screenshots/02-hard-mode-prompt.png",
         "index": 2
       },
-      "id": 8,
-      "durationMs": 844
+      "id": 11,
+      "durationMs": 432
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 24217,
+      "endMs": 28777,
+      "durationMs": 4560,
+      "data": {
+        "cueIndex": 3,
+        "text": "Enter twenty-three and click Check to confirm the move and earn the star.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 12
+    },
+    {
+      "kind": "click",
+      "label": "click",
+      "startMs": 26153,
+      "endMs": 26525,
+      "point": {
+        "x": 492.6,
+        "y": 525.2,
+        "normX": 0.3421,
+        "normY": 0.5252
+      },
+      "box": {
+        "x": 460.6,
+        "y": 507.8,
+        "width": 64,
+        "height": 34.8,
+        "normX": 0.3199,
+        "normY": 0.5078,
+        "normWidth": 0.0444,
+        "normHeight": 0.0348
+      },
+      "target": {
+        "tag": "input",
+        "className": "chooser-input"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 24236
+      },
+      "id": 13,
+      "durationMs": 372
     },
     {
       "kind": "type",
       "label": "type",
-      "startMs": 3591,
-      "endMs": 3609,
+      "startMs": 26525,
+      "endMs": 26929,
       "point": {
         "x": 492.6,
-        "y": 524.3,
+        "y": 525.2,
         "normX": 0.3421,
-        "normY": 0.5243
+        "normY": 0.5252
       },
       "box": {
         "x": 460.6,
-        "y": 506.9,
+        "y": 507.8,
         "width": 64,
         "height": 34.8,
         "normX": 0.3199,
-        "normY": 0.5069,
+        "normY": 0.5078,
         "normWidth": 0.0444,
         "normHeight": 0.0348
       },
@@ -282,27 +406,27 @@
       "data": {
         "text": "23"
       },
-      "id": 9,
-      "durationMs": 18
+      "id": 14,
+      "durationMs": 404
     },
     {
       "kind": "click",
       "label": "Check",
-      "startMs": 3609,
-      "endMs": 3866,
+      "startMs": 28914,
+      "endMs": 29586,
       "point": {
         "x": 581,
-        "y": 524.3,
+        "y": 525.2,
         "normX": 0.4035,
-        "normY": 0.5243
+        "normY": 0.5252
       },
       "box": {
         "x": 537.4,
-        "y": 501.4,
+        "y": 502.3,
         "width": 87.2,
         "height": 45.8,
         "normX": 0.3732,
-        "normY": 0.5014,
+        "normY": 0.5023,
         "normWidth": 0.0605,
         "normHeight": 0.0458
       },
@@ -312,45 +436,60 @@
         "text": "Check"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 26929
       },
-      "id": 10,
-      "durationMs": 257
+      "id": 15,
+      "durationMs": 672
     },
     {
       "kind": "screenshot",
       "label": "hard-mode-solved",
-      "startMs": 5171,
-      "endMs": 5722,
+      "startMs": 30486,
+      "endMs": 31011,
       "data": {
         "slug": "hard-mode-solved",
         "narrative": "Manual answer 23 verified and accepted, completing the level in Hard mode.",
         "imageRelPath": "screenshots/03-hard-mode-solved.png",
         "index": 3
       },
-      "id": 11,
-      "durationMs": 551
+      "id": 16,
+      "durationMs": 525
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 31011,
+      "endMs": 39331,
+      "durationMs": 8320,
+      "data": {
+        "cueIndex": 4,
+        "text": "Custom difficulty lets you set your own auto-combine threshold and allowed factors, while keeping every setting synced directly in the page address.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 17
     },
     {
       "kind": "select",
       "label": "Select level",
-      "startMs": 5722,
-      "endMs": 5741,
+      "startMs": 31011,
+      "endMs": 32473,
       "point": {
-        "x": 99.7,
-        "y": 35.5,
-        "normX": 0.0692,
-        "normY": 0.0355
+        "x": 179.9,
+        "y": 35.6,
+        "normX": 0.1249,
+        "normY": 0.0356
       },
       "box": {
-        "x": 21.6,
-        "y": 17.6,
-        "width": 156.2,
-        "height": 35.8,
-        "normX": 0.015,
-        "normY": 0.0176,
-        "normWidth": 0.1085,
-        "normHeight": 0.0358
+        "x": 101,
+        "y": 13.6,
+        "width": 157.8,
+        "height": 44,
+        "normX": 0.0701,
+        "normY": 0.0136,
+        "normWidth": 0.1096,
+        "normHeight": 0.044
       },
       "target": {
         "tag": "select",
@@ -361,29 +500,29 @@
       "data": {
         "value": "add-03-plus-19"
       },
-      "id": 12,
-      "durationMs": 19
+      "id": 18,
+      "durationMs": 1462
     },
     {
       "kind": "click",
       "label": "⚙ Settings",
-      "startMs": 5874,
-      "endMs": 5965,
+      "startMs": 33806,
+      "endMs": 34373,
       "point": {
-        "x": 1357.2,
-        "y": 35.5,
-        "normX": 0.9425,
-        "normY": 0.0355
+        "x": 1358,
+        "y": 35.6,
+        "normX": 0.9431,
+        "normY": 0.0356
       },
       "box": {
-        "x": 1296.1,
+        "x": 1297.7,
         "y": 13.6,
-        "width": 122.3,
-        "height": 43.8,
-        "normX": 0.9,
+        "width": 120.8,
+        "height": 44,
+        "normX": 0.9012,
         "normY": 0.0136,
-        "normWidth": 0.085,
-        "normHeight": 0.0438
+        "normWidth": 0.0839,
+        "normHeight": 0.044
       },
       "target": {
         "tag": "button",
@@ -391,63 +530,79 @@
         "text": "⚙ Settings"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 32512
       },
-      "id": 13,
-      "durationMs": 91
+      "id": 19,
+      "durationMs": 567
     },
     {
       "kind": "select",
-      "label": "select",
-      "startMs": 5970,
-      "endMs": 5988,
+      "label": "Difficulty",
+      "startMs": 34382,
+      "endMs": 36319,
       "point": {
-        "x": 1216.1,
-        "y": 215.8,
-        "normX": 0.8445,
-        "normY": 0.2158
+        "x": 1216.9,
+        "y": 220.5,
+        "normX": 0.8451,
+        "normY": 0.2205
       },
       "box": {
-        "x": 1037.8,
-        "y": 198.3,
-        "width": 356.5,
-        "height": 35.1,
-        "normX": 0.7207,
-        "normY": 0.1983,
-        "normWidth": 0.2475,
-        "normHeight": 0.0351
+        "x": 1035.1,
+        "y": 202.6,
+        "width": 363.7,
+        "height": 35.8,
+        "normX": 0.7188,
+        "normY": 0.2026,
+        "normWidth": 0.2526,
+        "normHeight": 0.0358
       },
       "target": {
         "tag": "select",
         "className": "settings-difficulty",
-        "text": "Easy — any combination Medium — each < 5 or 2·5 factorable Hard — type every ans"
+        "ariaLabel": "Difficulty",
+        "text": "Grade 3 Grade 4 Grade 5 Grade 6 Grade 7 Grade 8 Grade 9 Grade 10 (Normal) Hard V"
       },
       "data": {
         "value": "custom"
       },
-      "id": 14,
-      "durationMs": 18
+      "id": 20,
+      "durationMs": 1937
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 39788,
+      "endMs": 51148,
+      "durationMs": 11360,
+      "data": {
+        "cueIndex": 5,
+        "text": "Every theme is built with perceptual OKLab color tokens. Switch from Main Menu to neon Synthwave, warm parchment Quest Log, or deep ocean Hydro Zone with a single click.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 21
     },
     {
       "kind": "click",
       "label": "Synthwave",
-      "startMs": 5994,
-      "endMs": 6266,
+      "startMs": 40992,
+      "endMs": 41567,
       "point": {
-        "x": 1264.3,
-        "y": 464.8,
-        "normX": 0.878,
-        "normY": 0.4648
+        "x": 1267,
+        "y": 505.6,
+        "normX": 0.8799,
+        "normY": 0.5056
       },
       "box": {
         "x": 1135.2,
-        "y": 449.2,
-        "width": 258.3,
-        "height": 31.1,
+        "y": 489.8,
+        "width": 263.6,
+        "height": 31.8,
         "normX": 0.7883,
-        "normY": 0.4492,
-        "normWidth": 0.1794,
-        "normHeight": 0.0311
+        "normY": 0.4898,
+        "normWidth": 0.1831,
+        "normHeight": 0.0318
       },
       "target": {
         "tag": "button",
@@ -455,43 +610,44 @@
         "text": "Synthwave"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 39788
       },
-      "id": 15,
-      "durationMs": 272
+      "id": 22,
+      "durationMs": 575
     },
     {
       "kind": "screenshot",
       "label": "theme-synthwave",
-      "startMs": 6596,
-      "endMs": 7234,
+      "startMs": 51631,
+      "endMs": 52130,
       "data": {
         "slug": "theme-synthwave",
         "narrative": "Synthwave dark theme applied live with neon magenta and cyan OKLab accents.",
         "imageRelPath": "screenshots/04-theme-synthwave.png",
         "index": 4
       },
-      "id": 16,
-      "durationMs": 638
+      "id": 23,
+      "durationMs": 499
     },
     {
       "kind": "click",
       "label": "Quest Log",
-      "startMs": 7234,
-      "endMs": 7426,
+      "startMs": 53787,
+      "endMs": 54374,
       "point": {
         "x": 997,
-        "y": 550.1,
+        "y": 582,
         "normX": 0.6924,
-        "normY": 0.5501
+        "normY": 0.582
       },
       "box": {
         "x": 865.2,
-        "y": 534.2,
+        "y": 566.1,
         "width": 263.6,
         "height": 31.8,
         "normX": 0.6009,
-        "normY": 0.5342,
+        "normY": 0.5661,
         "normWidth": 0.1831,
         "normHeight": 0.0318
       },
@@ -501,43 +657,44 @@
         "text": "Quest Log"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 52130
       },
-      "id": 17,
-      "durationMs": 192
+      "id": 24,
+      "durationMs": 587
     },
     {
       "kind": "screenshot",
       "label": "theme-questlog",
-      "startMs": 7669,
-      "endMs": 8273,
+      "startMs": 54812,
+      "endMs": 55257,
       "data": {
         "slug": "theme-questlog",
         "narrative": "Quest Log warm parchment light theme applied live via the ThemeCAD swatch picker.",
         "imageRelPath": "screenshots/05-theme-questlog.png",
         "index": 5
       },
-      "id": 18,
-      "durationMs": 604
+      "id": 25,
+      "durationMs": 445
     },
     {
       "kind": "click",
       "label": "Hydro Zone",
-      "startMs": 8273,
-      "endMs": 8468,
+      "startMs": 56653,
+      "endMs": 57230,
       "point": {
         "x": 997,
-        "y": 511.9,
+        "y": 543.8,
         "normX": 0.6924,
-        "normY": 0.5119
+        "normY": 0.5438
       },
       "box": {
         "x": 865.2,
-        "y": 496,
+        "y": 527.9,
         "width": 263.6,
         "height": 31.8,
         "normX": 0.6009,
-        "normY": 0.496,
+        "normY": 0.5279,
         "normWidth": 0.1831,
         "normHeight": 0.0318
       },
@@ -547,31 +704,32 @@
         "text": "Hydro Zone"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 55257
       },
-      "id": 19,
-      "durationMs": 195
+      "id": 26,
+      "durationMs": 577
     },
     {
       "kind": "click",
       "label": "⚙ Settings",
-      "startMs": 8482,
-      "endMs": 8666,
+      "startMs": 58736,
+      "endMs": 59302,
       "point": {
-        "x": 1357.2,
-        "y": 35.5,
-        "normX": 0.9425,
-        "normY": 0.0355
+        "x": 1358,
+        "y": 35.6,
+        "normX": 0.9431,
+        "normY": 0.0356
       },
       "box": {
-        "x": 1296.1,
+        "x": 1297.7,
         "y": 13.6,
-        "width": 122.3,
-        "height": 43.8,
-        "normX": 0.9,
+        "width": 120.8,
+        "height": 44,
+        "normX": 0.9012,
         "normY": 0.0136,
-        "normWidth": 0.085,
-        "normHeight": 0.0438
+        "normWidth": 0.0839,
+        "normHeight": 0.044
       },
       "target": {
         "tag": "button",
@@ -579,24 +737,73 @@
         "text": "⚙ Settings"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 57247
       },
-      "id": 20,
-      "durationMs": 184
+      "id": 27,
+      "durationMs": 566
     },
     {
       "kind": "screenshot",
       "label": "theme-hydrozone",
-      "startMs": 9017,
-      "endMs": 9702,
+      "startMs": 59448,
+      "endMs": 60001,
       "data": {
         "slug": "theme-hydrozone",
         "narrative": "Hydro Zone deep ocean theme on the main play stage with Settings closed.",
         "imageRelPath": "screenshots/06-theme-hydrozone.png",
         "index": 6
       },
-      "id": 21,
-      "durationMs": 685
+      "id": 28,
+      "durationMs": 553
+    },
+    {
+      "kind": "narration",
+      "label": "cue-6",
+      "startMs": 60001,
+      "endMs": 67361,
+      "durationMs": 7360,
+      "data": {
+        "cueIndex": 6,
+        "text": "Shareable links, zero installs, and adaptive palettes — Arithmetic Dynamics is ready to play in any browser.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 29
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore Arithmetic Dynamics",
+      "startMs": 67840,
+      "endMs": 71752,
+      "box": {
+        "x": 168.4,
+        "y": 245.9,
+        "width": 1103.2,
+        "height": 544.2,
+        "normX": 0.1169,
+        "normY": 0.2459,
+        "normWidth": 0.7661,
+        "normHeight": 0.5442
+      },
+      "data": {
+        "heading": "Explore Arithmetic Dynamics",
+        "repoUrl": "https://games.cognotik.com/games/arithmatic-dynamics/",
+        "installCmd": "python3 -m http.server 8766",
+        "theme": "hydroZone",
+        "qrBox": {
+          "x": 948.5,
+          "y": 378.6,
+          "width": 252.2,
+          "height": 278.8,
+          "normX": 0.6587,
+          "normY": 0.3786,
+          "normWidth": 0.1751,
+          "normHeight": 0.2788
+        }
+      },
+      "id": 30,
+      "durationMs": 3912
     }
   ]
 }

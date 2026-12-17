@@ -3,8 +3,8 @@
   "slug": "01-core-moves",
   "title": "Episode 1 — Core Moves: Combine, Swap & Cancel",
   "projectName": "Arithmetic Dynamics",
-  "generatedAt": "2026-12-10T21:00:04.680Z",
-  "clockOriginEpochMs": 1796936336961,
+  "generatedAt": "2026-12-17T03:14:41.132Z",
+  "clockOriginEpochMs": 1797477215246,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 62320,
-    "rawVideoDurationMs": 61800
+    "durationMs": 61120,
+    "rawVideoDurationMs": 60600
   },
   "segments": {
     "introSplash": {
-      "startMs": 10,
-      "endMs": 2531,
-      "durationMs": 2521,
+      "startMs": 9,
+      "endMs": 2549,
+      "durationMs": 2540,
       "label": "Core Moves"
     },
     "gameplay": {
-      "startMs": 2531,
-      "endMs": 58035,
-      "durationMs": 55504,
+      "startMs": 2549,
+      "endMs": 56777,
+      "durationMs": 54228,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 58035,
-      "endMs": 61908,
-      "durationMs": 3873,
+      "startMs": 56777,
+      "endMs": 60641,
+      "durationMs": 3864,
       "label": "Explore Arithmetic Dynamics"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 1: Core moves — combine, swap, ungroup, and cancel",
         "status": "passed",
         "startMs": 0,
-        "endMs": 61911,
-        "durationMs": 61956
+        "endMs": 60642,
+        "durationMs": 60756
       }
     ]
   },
@@ -49,33 +49,38 @@
     {
       "kind": "splash_intro",
       "label": "Core Moves",
-      "startMs": 10,
-      "endMs": 2531,
+      "startMs": 9,
+      "endMs": 2549,
       "box": {
-        "x": 166.1,
-        "y": 328.6,
-        "width": 1107.7,
-        "height": 369.1,
-        "normX": 0.1154,
-        "normY": 0.3286,
-        "normWidth": 0.7693,
-        "normHeight": 0.3691
+        "x": 165.1,
+        "y": 326.1,
+        "width": 1109.7,
+        "height": 369.8,
+        "normX": 0.1147,
+        "normY": 0.3261,
+        "normWidth": 0.7706,
+        "normHeight": 0.3698
       },
       "data": {
         "badge": "Episode 1",
         "title": "Core Moves",
         "subtitle": "Combine, swap, ungroup, and cancel tiles with zero-risk moves.",
-        "commands": ["Combine", "Swap", "Ungroup", "Cancel"],
+        "commands": [
+          "Combine",
+          "Swap",
+          "Ungroup",
+          "Cancel"
+        ],
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2521
+      "durationMs": 2540
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 3668,
-      "endMs": 12548,
+      "startMs": 3601,
+      "endMs": 12481,
       "durationMs": 8880,
       "data": {
         "cueIndex": 1,
@@ -88,8 +93,8 @@
     {
       "kind": "screenshot",
       "label": "opening-warmup",
-      "startMs": 13124,
-      "endMs": 13788,
+      "startMs": 13099,
+      "endMs": 13561,
       "data": {
         "slug": "opening-warmup",
         "narrative": "Opening warmup level (25 − 2) with round-number glow on 25 and hint bar above the stage.",
@@ -97,13 +102,13 @@
         "index": 1
       },
       "id": 3,
-      "durationMs": 664
+      "durationMs": 462
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 13788,
-      "endMs": 23228,
+      "startMs": 13561,
+      "endMs": 23001,
       "durationMs": 9440,
       "data": {
         "cueIndex": 2,
@@ -116,8 +121,8 @@
     {
       "kind": "click",
       "label": "25",
-      "startMs": 15460,
-      "endMs": 15915,
+      "startMs": 14841,
+      "endMs": 15294,
       "point": {
         "x": 522,
         "y": 524.2,
@@ -142,16 +147,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 13802
+        "glideStartMs": 13571
       },
       "id": 5,
-      "durationMs": 455
+      "durationMs": 453
     },
     {
       "kind": "click",
       "label": "2",
-      "startMs": 17244,
-      "endMs": 17720,
+      "startMs": 16587,
+      "endMs": 17039,
       "point": {
         "x": 646.4,
         "y": 524.2,
@@ -176,16 +181,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 15923
+        "glideStartMs": 15301
       },
       "id": 6,
-      "durationMs": 476
+      "durationMs": 452
     },
     {
       "kind": "click",
       "label": "⊕ Combine",
-      "startMs": 19193,
-      "endMs": 19843,
+      "startMs": 18313,
+      "endMs": 18866,
       "point": {
         "x": 648.4,
         "y": 440,
@@ -209,16 +214,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 17726
+        "glideStartMs": 17047
       },
       "id": 7,
-      "durationMs": 650
+      "durationMs": 553
     },
     {
       "kind": "screenshot",
       "label": "warmup-solved",
-      "startMs": 23707,
-      "endMs": 24332,
+      "startMs": 23481,
+      "endMs": 23866,
       "data": {
         "slug": "warmup-solved",
         "narrative": "Warmup solved in one combine move, displaying the Solved! = 23 banner and earned star.",
@@ -226,13 +231,13 @@
         "index": 2
       },
       "id": 8,
-      "durationMs": 625
+      "durationMs": 385
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 24332,
-      "endMs": 34892,
+      "startMs": 23866,
+      "endMs": 34426,
       "durationMs": 10560,
       "data": {
         "cueIndex": 3,
@@ -245,8 +250,8 @@
     {
       "kind": "select",
       "label": "Select level",
-      "startMs": 24332,
-      "endMs": 25904,
+      "startMs": 23867,
+      "endMs": 25257,
       "point": {
         "x": 100.5,
         "y": 35.6,
@@ -273,13 +278,13 @@
         "value": "add-02-swap"
       },
       "id": 10,
-      "durationMs": 1572
+      "durationMs": 1390
     },
     {
       "kind": "click",
       "label": "3",
-      "startMs": 27439,
-      "endMs": 27933,
+      "startMs": 26706,
+      "endMs": 27156,
       "point": {
         "x": 517.6,
         "y": 524.2,
@@ -304,16 +309,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 26071
+        "glideStartMs": 25415
       },
       "id": 11,
-      "durationMs": 494
+      "durationMs": 450
     },
     {
       "kind": "click",
       "label": "20",
-      "startMs": 29217,
-      "endMs": 29707,
+      "startMs": 28505,
+      "endMs": 28956,
       "point": {
         "x": 642,
         "y": 524.2,
@@ -338,16 +343,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 27942
+        "glideStartMs": 27163
       },
       "id": 12,
-      "durationMs": 490
+      "durationMs": 451
     },
     {
       "kind": "click",
       "label": "⇄ Swap",
-      "startMs": 31084,
-      "endMs": 31577,
+      "startMs": 30263,
+      "endMs": 30711,
       "point": {
         "x": 604.1,
         "y": 440,
@@ -371,16 +376,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 29712
+        "glideStartMs": 28965
       },
       "id": 13,
-      "durationMs": 493
+      "durationMs": 448
     },
     {
       "kind": "click",
       "label": "20",
-      "startMs": 33319,
-      "endMs": 33807,
+      "startMs": 32307,
+      "endMs": 32756,
       "point": {
         "x": 522,
         "y": 524.2,
@@ -405,16 +410,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 31917
+        "glideStartMs": 31045
       },
       "id": 14,
-      "durationMs": 488
+      "durationMs": 449
     },
     {
       "kind": "click",
       "label": "3",
-      "startMs": 35113,
-      "endMs": 35608,
+      "startMs": 34037,
+      "endMs": 34489,
       "point": {
         "x": 646.4,
         "y": 524.2,
@@ -439,16 +444,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 33814
+        "glideStartMs": 32765
       },
       "id": 15,
-      "durationMs": 495
+      "durationMs": 452
     },
     {
       "kind": "click",
       "label": "⊕ Combine",
-      "startMs": 36955,
-      "endMs": 37431,
+      "startMs": 35811,
+      "endMs": 36263,
       "point": {
         "x": 679,
         "y": 440,
@@ -472,16 +477,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 35613
+        "glideStartMs": 34496
       },
       "id": 16,
-      "durationMs": 476
+      "durationMs": 452
     },
     {
       "kind": "screenshot",
       "label": "swap-solved",
-      "startMs": 38298,
-      "endMs": 38905,
+      "startMs": 37151,
+      "endMs": 37709,
       "data": {
         "slug": "swap-solved",
         "narrative": "Level add-02-swap solved by swapping 3 + 20 into 20 + 3 and combining for two golden stars.",
@@ -489,13 +494,13 @@
         "index": 3
       },
       "id": 17,
-      "durationMs": 607
+      "durationMs": 558
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 38905,
-      "endMs": 49065,
+      "startMs": 37709,
+      "endMs": 47869,
       "durationMs": 10160,
       "data": {
         "cueIndex": 4,
@@ -508,8 +513,8 @@
     {
       "kind": "select",
       "label": "Select level",
-      "startMs": 38905,
-      "endMs": 40272,
+      "startMs": 37709,
+      "endMs": 39102,
       "point": {
         "x": 100.5,
         "y": 35.6,
@@ -536,13 +541,13 @@
         "value": "add-04-cancel"
       },
       "id": 19,
-      "durationMs": 1367
+      "durationMs": 1393
     },
     {
       "kind": "click",
       "label": "(",
-      "startMs": 41226,
-      "endMs": 41743,
+      "startMs": 40022,
+      "endMs": 40544,
       "point": {
         "x": 410,
         "y": 524.2,
@@ -567,16 +572,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 40304
+        "glideStartMs": 39134
       },
       "id": 20,
-      "durationMs": 517
+      "durationMs": 522
     },
     {
       "kind": "click",
       "label": ")( Ungroup",
-      "startMs": 43072,
-      "endMs": 43533,
+      "startMs": 41850,
+      "endMs": 42297,
       "point": {
         "x": 412,
         "y": 444.2,
@@ -600,16 +605,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 41750
+        "glideStartMs": 40553
       },
       "id": 21,
-      "durationMs": 461
+      "durationMs": 447
     },
     {
       "kind": "click",
       "label": "3",
-      "startMs": 44860,
-      "endMs": 45384,
+      "startMs": 43594,
+      "endMs": 44115,
       "point": {
         "x": 582,
         "y": 524.2,
@@ -634,16 +639,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 43867
+        "glideStartMs": 42634
       },
       "id": 22,
-      "durationMs": 524
+      "durationMs": 521
     },
     {
       "kind": "click",
       "label": "3",
-      "startMs": 46679,
-      "endMs": 47140,
+      "startMs": 45456,
+      "endMs": 45916,
       "point": {
         "x": 702,
         "y": 524.2,
@@ -668,16 +673,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 45391
+        "glideStartMs": 44122
       },
       "id": 23,
-      "durationMs": 461
+      "durationMs": 460
     },
     {
       "kind": "click",
       "label": "✦ Cancel",
-      "startMs": 48520,
-      "endMs": 48974,
+      "startMs": 47186,
+      "endMs": 47654,
       "point": {
         "x": 743.9,
         "y": 440,
@@ -701,16 +706,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 47150
+        "glideStartMs": 45923
       },
       "id": 24,
-      "durationMs": 454
+      "durationMs": 468
     },
     {
       "kind": "screenshot",
       "label": "cancel-solved",
-      "startMs": 49872,
-      "endMs": 50358,
+      "startMs": 48518,
+      "endMs": 49108,
       "data": {
         "slug": "cancel-solved",
         "narrative": "Ungrouped (7 + 3) − 3 and cancelled the inverse +3 / −3 pair straight to 7.",
@@ -718,13 +723,13 @@
         "index": 4
       },
       "id": 25,
-      "durationMs": 486
+      "durationMs": 590
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 50358,
-      "endMs": 57558,
+      "startMs": 49108,
+      "endMs": 56308,
       "durationMs": 7200,
       "data": {
         "cueIndex": 5,
@@ -737,8 +742,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Arithmetic Dynamics",
-      "startMs": 58035,
-      "endMs": 61908,
+      "startMs": 56777,
+      "endMs": 60641,
       "box": {
         "x": 168.4,
         "y": 245.9,
@@ -766,7 +771,7 @@
         }
       },
       "id": 27,
-      "durationMs": 3873
+      "durationMs": 3864
     }
   ]
 }
