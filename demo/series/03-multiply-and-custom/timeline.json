@@ -3,8 +3,8 @@
   "slug": "03-multiply-and-custom",
   "title": "Episode 3 — Multiplication, Factoring & Custom Expressions",
   "projectName": "Arithmetic Dynamics",
-  "generatedAt": "2026-12-17T03:17:38.045Z",
-  "clockOriginEpochMs": 1797477354242,
+  "generatedAt": "2026-12-17T13:08:17.685Z",
+  "clockOriginEpochMs": 1797512792896,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 96920,
-    "rawVideoDurationMs": 96400
+    "durationMs": 97800,
+    "rawVideoDurationMs": 97280
   },
   "segments": {
     "introSplash": {
-      "startMs": 3,
-      "endMs": 2513,
-      "durationMs": 2510,
+      "startMs": 1,
+      "endMs": 2493,
+      "durationMs": 2492,
       "label": "Multiply & Factor"
     },
     "gameplay": {
-      "startMs": 2513,
-      "endMs": 92619,
-      "durationMs": 90106,
+      "startMs": 2493,
+      "endMs": 93477,
+      "durationMs": 90984,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 92619,
-      "endMs": 96492,
-      "durationMs": 3873,
+      "startMs": 93477,
+      "endMs": 97340,
+      "durationMs": 3863,
       "label": "Explore Arithmetic Dynamics"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 3: Multiplicative cancel, distribute, factorize, and random puzzles",
         "status": "passed",
         "startMs": 0,
-        "endMs": 96493,
-        "durationMs": 96558
+        "endMs": 97341,
+        "durationMs": 97402
       }
     ]
   },
@@ -49,12 +49,12 @@
     {
       "kind": "splash_intro",
       "label": "Multiply & Factor",
-      "startMs": 3,
-      "endMs": 2513,
+      "startMs": 1,
+      "endMs": 2493,
       "box": {
         "x": 166.1,
         "y": 328.5,
-        "width": 1107.7,
+        "width": 1107.8,
         "height": 369.2,
         "normX": 0.1154,
         "normY": 0.3285,
@@ -74,13 +74,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2510
+      "durationMs": 2492
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 3496,
-      "endMs": 14776,
+      "startMs": 3215,
+      "endMs": 14495,
       "durationMs": 11280,
       "data": {
         "cueIndex": 1,
@@ -93,20 +93,20 @@
     {
       "kind": "select",
       "label": "Select level",
-      "startMs": 3497,
-      "endMs": 5208,
+      "startMs": 3215,
+      "endMs": 5129,
       "point": {
-        "x": 100.5,
+        "x": 179.9,
         "y": 35.6,
-        "normX": 0.0698,
+        "normX": 0.1249,
         "normY": 0.0356
       },
       "box": {
-        "x": 21.6,
+        "x": 101,
         "y": 13.6,
         "width": 157.8,
         "height": 44,
-        "normX": 0.015,
+        "normX": 0.0701,
         "normY": 0.0136,
         "normWidth": 0.1096,
         "normHeight": 0.044
@@ -121,13 +121,13 @@
         "value": "mul-02-cancel"
       },
       "id": 3,
-      "durationMs": 1711
+      "durationMs": 1914
     },
     {
       "kind": "click",
       "label": "(",
       "startMs": 6606,
-      "endMs": 7123,
+      "endMs": 7079,
       "point": {
         "x": 410,
         "y": 524.2,
@@ -152,16 +152,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 5341
+        "glideStartMs": 5287
       },
       "id": 4,
-      "durationMs": 517
+      "durationMs": 473
     },
     {
       "kind": "click",
       "label": ")( Ungroup",
-      "startMs": 8412,
-      "endMs": 8931,
+      "startMs": 8422,
+      "endMs": 8894,
       "point": {
         "x": 412,
         "y": 444.2,
@@ -169,14 +169,14 @@
         "normY": 0.4442
       },
       "box": {
-        "x": 376.3,
-        "y": 413.3,
-        "width": 71.4,
-        "height": 62,
+        "x": 376.2,
+        "y": 413.2,
+        "width": 71.5,
+        "height": 62.1,
         "normX": 0.2613,
-        "normY": 0.4133,
-        "normWidth": 0.0496,
-        "normHeight": 0.062
+        "normY": 0.4132,
+        "normWidth": 0.0497,
+        "normHeight": 0.0621
       },
       "target": {
         "tag": "button",
@@ -185,16 +185,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 7130
+        "glideStartMs": 7086
       },
       "id": 5,
-      "durationMs": 519
+      "durationMs": 472
     },
     {
       "kind": "click",
       "label": "5",
-      "startMs": 10493,
-      "endMs": 11001,
+      "startMs": 10508,
+      "endMs": 10969,
       "point": {
         "x": 582,
         "y": 524.2,
@@ -219,16 +219,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 9266
+        "glideStartMs": 9234
       },
       "id": 6,
-      "durationMs": 508
+      "durationMs": 461
     },
     {
       "kind": "click",
       "label": "5",
-      "startMs": 12250,
-      "endMs": 12698,
+      "startMs": 12287,
+      "endMs": 12743,
       "point": {
         "x": 702,
         "y": 524.2,
@@ -253,16 +253,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 11007
+        "glideStartMs": 10982
       },
       "id": 7,
-      "durationMs": 448
+      "durationMs": 456
     },
     {
       "kind": "click",
       "label": "✦ Cancel",
-      "startMs": 14066,
-      "endMs": 14587,
+      "startMs": 14095,
+      "endMs": 14576,
       "point": {
         "x": 743.9,
         "y": 440,
@@ -286,16 +286,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 12706
+        "glideStartMs": 12751
       },
       "id": 8,
-      "durationMs": 521
+      "durationMs": 481
     },
     {
       "kind": "screenshot",
       "label": "mul-cancel-solved",
-      "startMs": 15447,
-      "endMs": 16012,
+      "startMs": 15486,
+      "endMs": 16083,
       "data": {
         "slug": "mul-cancel-solved",
         "narrative": "Level mul-02-cancel solved by ungrouping (6 × 5) ÷ 5 and cancelling the ×5 / ÷5 pair to 6.",
@@ -303,13 +303,13 @@
         "index": 1
       },
       "id": 9,
-      "durationMs": 565
+      "durationMs": 597
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 16012,
-      "endMs": 25932,
+      "startMs": 16083,
+      "endMs": 26003,
       "durationMs": 9920,
       "data": {
         "cueIndex": 2,
@@ -322,20 +322,20 @@
     {
       "kind": "click",
       "label": "Custom expression",
-      "startMs": 16972,
-      "endMs": 17242,
+      "startMs": 17060,
+      "endMs": 17345,
       "point": {
-        "x": 515.6,
+        "x": 595,
         "y": 35.6,
-        "normX": 0.358,
+        "normX": 0.4132,
         "normY": 0.0356
       },
       "box": {
-        "x": 414.2,
+        "x": 493.6,
         "y": 13.6,
         "width": 202.8,
         "height": 44,
-        "normX": 0.2876,
+        "normX": 0.3428,
         "normY": 0.0136,
         "normWidth": 0.1408,
         "normHeight": 0.044
@@ -347,28 +347,28 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 16024
+        "glideStartMs": 16097
       },
       "id": 11,
-      "durationMs": 270
+      "durationMs": 285
     },
     {
       "kind": "type",
       "label": "Custom expression",
-      "startMs": 17242,
-      "endMs": 17976,
+      "startMs": 17345,
+      "endMs": 18082,
       "point": {
-        "x": 515.6,
+        "x": 595,
         "y": 35.6,
-        "normX": 0.358,
+        "normX": 0.4132,
         "normY": 0.0356
       },
       "box": {
-        "x": 414.2,
+        "x": 493.6,
         "y": 13.6,
         "width": 202.8,
         "height": 44,
-        "normX": 0.2876,
+        "normX": 0.3428,
         "normY": 0.0136,
         "normWidth": 0.1408,
         "normHeight": 0.044
@@ -382,25 +382,25 @@
         "text": "3 * (10 + 4)"
       },
       "id": 12,
-      "durationMs": 734
+      "durationMs": 737
     },
     {
       "kind": "click",
       "label": "⌨ Load",
-      "startMs": 18976,
-      "endMs": 19481,
+      "startMs": 19110,
+      "endMs": 19615,
       "point": {
-        "x": 683,
+        "x": 762.4,
         "y": 35.6,
-        "normX": 0.4743,
+        "normX": 0.5295,
         "normY": 0.0356
       },
       "box": {
-        "x": 630.5,
+        "x": 710,
         "y": 13.6,
         "width": 105,
         "height": 44,
-        "normX": 0.4379,
+        "normX": 0.493,
         "normY": 0.0136,
         "normWidth": 0.0729,
         "normHeight": 0.044
@@ -412,7 +412,7 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 17976
+        "glideStartMs": 18082
       },
       "id": 13,
       "durationMs": 505
@@ -420,8 +420,8 @@
     {
       "kind": "click",
       "label": "3",
-      "startMs": 20906,
-      "endMs": 21357,
+      "startMs": 21127,
+      "endMs": 21609,
       "point": {
         "x": 413.5,
         "y": 524.2,
@@ -446,16 +446,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 19635
+        "glideStartMs": 19733
       },
       "id": 14,
-      "durationMs": 451
+      "durationMs": 482
     },
     {
       "kind": "click",
       "label": "(",
-      "startMs": 22652,
-      "endMs": 23105,
+      "startMs": 22955,
+      "endMs": 23412,
       "point": {
         "x": 525.6,
         "y": 524.2,
@@ -480,16 +480,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 21368
+        "glideStartMs": 21618
       },
       "id": 15,
-      "durationMs": 453
+      "durationMs": 457
     },
     {
       "kind": "click",
       "label": "⊗ Distribute",
-      "startMs": 24388,
-      "endMs": 24837,
+      "startMs": 24731,
+      "endMs": 25129,
       "point": {
         "x": 590.9,
         "y": 440,
@@ -513,16 +513,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 23116
+        "glideStartMs": 23424
       },
       "id": 16,
-      "durationMs": 449
+      "durationMs": 398
     },
     {
       "kind": "screenshot",
       "label": "distributed",
-      "startMs": 26495,
-      "endMs": 27109,
+      "startMs": 26617,
+      "endMs": 27163,
       "data": {
         "slug": "distributed",
         "narrative": "Custom expression 3 × (10 + 4) distributed into 3 × 10 + 3 × 4.",
@@ -530,13 +530,13 @@
         "index": 2
       },
       "id": 17,
-      "durationMs": 614
+      "durationMs": 546
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 27109,
-      "endMs": 36629,
+      "startMs": 27163,
+      "endMs": 36683,
       "durationMs": 9520,
       "data": {
         "cueIndex": 3,
@@ -549,8 +549,8 @@
     {
       "kind": "click",
       "label": "3",
-      "startMs": 28473,
-      "endMs": 28941,
+      "startMs": 28510,
+      "endMs": 29002,
       "point": {
         "x": 353.5,
         "y": 524.2,
@@ -575,16 +575,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 27119
+        "glideStartMs": 27173
       },
       "id": 19,
-      "durationMs": 468
+      "durationMs": 492
     },
     {
       "kind": "click",
       "label": "10",
-      "startMs": 30250,
-      "endMs": 30695,
+      "startMs": 30359,
+      "endMs": 30819,
       "point": {
         "x": 477.9,
         "y": 524.2,
@@ -609,16 +609,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 28952
+        "glideStartMs": 29010
       },
       "id": 20,
-      "durationMs": 445
+      "durationMs": 460
     },
     {
       "kind": "click",
       "label": "⊕ Combine",
-      "startMs": 32032,
-      "endMs": 32500,
+      "startMs": 32245,
+      "endMs": 32739,
       "point": {
         "x": 543.3,
         "y": 440,
@@ -642,16 +642,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 30701
+        "glideStartMs": 30829
       },
       "id": 21,
-      "durationMs": 468
+      "durationMs": 494
     },
     {
       "kind": "click",
       "label": "3",
-      "startMs": 34086,
-      "endMs": 34593,
+      "startMs": 34365,
+      "endMs": 34825,
       "point": {
         "x": 586.4,
         "y": 524.2,
@@ -676,16 +676,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 32829
+        "glideStartMs": 33075
       },
       "id": 22,
-      "durationMs": 507
+      "durationMs": 460
     },
     {
       "kind": "click",
       "label": "4",
-      "startMs": 35887,
-      "endMs": 36329,
+      "startMs": 36144,
+      "endMs": 36598,
       "point": {
         "x": 706.4,
         "y": 524.2,
@@ -710,16 +710,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 34602
+        "glideStartMs": 34838
       },
       "id": 23,
-      "durationMs": 442
+      "durationMs": 454
     },
     {
       "kind": "click",
       "label": "⊕ Combine",
-      "startMs": 37615,
-      "endMs": 38062,
+      "startMs": 37915,
+      "endMs": 38374,
       "point": {
         "x": 771.7,
         "y": 440,
@@ -743,16 +743,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 36340
+        "glideStartMs": 36609
       },
       "id": 24,
-      "durationMs": 447
+      "durationMs": 459
     },
     {
       "kind": "click",
       "label": "30",
-      "startMs": 39687,
-      "endMs": 40203,
+      "startMs": 40135,
+      "endMs": 40612,
       "point": {
         "x": 517.6,
         "y": 524.2,
@@ -777,16 +777,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 38398
+        "glideStartMs": 38716
       },
       "id": 25,
-      "durationMs": 516
+      "durationMs": 477
     },
     {
       "kind": "click",
       "label": "12",
-      "startMs": 41496,
-      "endMs": 41964,
+      "startMs": 41948,
+      "endMs": 42420,
       "point": {
         "x": 646.4,
         "y": 524.2,
@@ -811,16 +811,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 40210
+        "glideStartMs": 40621
       },
       "id": 26,
-      "durationMs": 468
+      "durationMs": 472
     },
     {
       "kind": "click",
       "label": "⊕ Combine",
-      "startMs": 43262,
-      "endMs": 43711,
+      "startMs": 43765,
+      "endMs": 44228,
       "point": {
         "x": 711.8,
         "y": 440,
@@ -844,16 +844,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 41975
+        "glideStartMs": 42428
       },
       "id": 27,
-      "durationMs": 449
+      "durationMs": 463
     },
     {
       "kind": "screenshot",
       "label": "distribute-solved",
-      "startMs": 44623,
-      "endMs": 45135,
+      "startMs": 45048,
+      "endMs": 45517,
       "data": {
         "slug": "distribute-solved",
         "narrative": "Distributed products combined into 30 + 12 and solved to 42.",
@@ -861,13 +861,13 @@
         "index": 3
       },
       "id": 28,
-      "durationMs": 512
+      "durationMs": 469
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 45135,
-      "endMs": 58415,
+      "startMs": 45517,
+      "endMs": 58797,
       "durationMs": 13280,
       "data": {
         "cueIndex": 4,
@@ -880,20 +880,20 @@
     {
       "kind": "click",
       "label": "Custom expression",
-      "startMs": 46105,
-      "endMs": 46383,
+      "startMs": 46605,
+      "endMs": 46899,
       "point": {
-        "x": 515.6,
+        "x": 595,
         "y": 35.6,
-        "normX": 0.358,
+        "normX": 0.4132,
         "normY": 0.0356
       },
       "box": {
-        "x": 414.2,
+        "x": 493.6,
         "y": 13.6,
         "width": 202.8,
         "height": 44,
-        "normX": 0.2876,
+        "normX": 0.3428,
         "normY": 0.0136,
         "normWidth": 0.1408,
         "normHeight": 0.044
@@ -905,28 +905,28 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 45148
+        "glideStartMs": 45532
       },
       "id": 30,
-      "durationMs": 278
+      "durationMs": 294
     },
     {
       "kind": "type",
       "label": "Custom expression",
-      "startMs": 46383,
-      "endMs": 46914,
+      "startMs": 46899,
+      "endMs": 47439,
       "point": {
-        "x": 515.6,
+        "x": 595,
         "y": 35.6,
-        "normX": 0.358,
+        "normX": 0.4132,
         "normY": 0.0356
       },
       "box": {
-        "x": 414.2,
+        "x": 493.6,
         "y": 13.6,
         "width": 202.8,
         "height": 44,
-        "normX": 0.2876,
+        "normX": 0.3428,
         "normY": 0.0136,
         "normWidth": 0.1408,
         "normHeight": 0.044
@@ -940,25 +940,25 @@
         "text": "12 * 5"
       },
       "id": 31,
-      "durationMs": 531
+      "durationMs": 540
     },
     {
       "kind": "click",
       "label": "⌨ Load",
-      "startMs": 47926,
-      "endMs": 48428,
+      "startMs": 48466,
+      "endMs": 48979,
       "point": {
-        "x": 683,
+        "x": 762.4,
         "y": 35.6,
-        "normX": 0.4743,
+        "normX": 0.5295,
         "normY": 0.0356
       },
       "box": {
-        "x": 630.5,
+        "x": 710,
         "y": 13.6,
         "width": 105,
         "height": 44,
-        "normX": 0.4379,
+        "normX": 0.493,
         "normY": 0.0136,
         "normWidth": 0.0729,
         "normHeight": 0.044
@@ -970,16 +970,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 46914
+        "glideStartMs": 47439
       },
       "id": 32,
-      "durationMs": 502
+      "durationMs": 513
     },
     {
       "kind": "click",
       "label": "12",
-      "startMs": 49936,
-      "endMs": 50448,
+      "startMs": 50532,
+      "endMs": 51008,
       "point": {
         "x": 522,
         "y": 524.2,
@@ -1004,16 +1004,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 48664
+        "glideStartMs": 49220
       },
       "id": 33,
-      "durationMs": 512
+      "durationMs": 476
     },
     {
       "kind": "click",
       "label": "⋈ Factorize",
-      "startMs": 51741,
-      "endMs": 52259,
+      "startMs": 52304,
+      "endMs": 52792,
       "point": {
         "x": 552.4,
         "y": 440,
@@ -1037,16 +1037,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 50458
+        "glideStartMs": 51017
       },
       "id": 34,
-      "durationMs": 518
+      "durationMs": 488
     },
     {
       "kind": "screenshot",
       "label": "factorized",
-      "startMs": 58971,
-      "endMs": 59499,
+      "startMs": 59297,
+      "endMs": 59917,
       "data": {
         "slug": "factorized",
         "narrative": "12 × 5 prime-factorized into 2 × 2 × 3 × 5 so 2 and 5 can pair into a round 10.",
@@ -1054,13 +1054,13 @@
         "index": 4
       },
       "id": 35,
-      "durationMs": 528
+      "durationMs": 620
     },
     {
       "kind": "click",
       "label": "2",
-      "startMs": 60755,
-      "endMs": 61271,
+      "startMs": 61276,
+      "endMs": 61746,
       "point": {
         "x": 402,
         "y": 524.2,
@@ -1085,16 +1085,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 59508
+        "glideStartMs": 59924
       },
       "id": 36,
-      "durationMs": 516
+      "durationMs": 470
     },
     {
       "kind": "click",
       "label": "5",
-      "startMs": 62559,
-      "endMs": 63070,
+      "startMs": 63074,
+      "endMs": 63535,
       "point": {
         "x": 762,
         "y": 524.2,
@@ -1119,16 +1119,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 61281
+        "glideStartMs": 61753
       },
       "id": 37,
-      "durationMs": 511
+      "durationMs": 461
     },
     {
       "kind": "click",
       "label": "⊕ Combine",
-      "startMs": 64372,
-      "endMs": 64817,
+      "startMs": 64877,
+      "endMs": 65343,
       "point": {
         "x": 827.3,
         "y": 440,
@@ -1152,16 +1152,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 63079
+        "glideStartMs": 63544
       },
       "id": 38,
-      "durationMs": 445
+      "durationMs": 466
     },
     {
       "kind": "click",
       "label": "2",
-      "startMs": 66398,
-      "endMs": 66907,
+      "startMs": 66952,
+      "endMs": 67409,
       "point": {
         "x": 586.4,
         "y": 524.2,
@@ -1186,16 +1186,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 65147
+        "glideStartMs": 65686
       },
       "id": 39,
-      "durationMs": 509
+      "durationMs": 457
     },
     {
       "kind": "click",
       "label": "3",
-      "startMs": 68203,
-      "endMs": 68653,
+      "startMs": 68739,
+      "endMs": 69200,
       "point": {
         "x": 706.4,
         "y": 524.2,
@@ -1220,16 +1220,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 66915
+        "glideStartMs": 67425
       },
       "id": 40,
-      "durationMs": 450
+      "durationMs": 461
     },
     {
       "kind": "click",
       "label": "⊕ Combine",
-      "startMs": 69928,
-      "endMs": 70444,
+      "startMs": 70520,
+      "endMs": 70985,
       "point": {
         "x": 771.7,
         "y": 440,
@@ -1253,16 +1253,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 68660
+        "glideStartMs": 69214
       },
       "id": 41,
-      "durationMs": 516
+      "durationMs": 465
     },
     {
       "kind": "click",
       "label": "10",
-      "startMs": 71991,
-      "endMs": 72501,
+      "startMs": 72609,
+      "endMs": 73066,
       "point": {
         "x": 522,
         "y": 524.2,
@@ -1287,16 +1287,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 70774
+        "glideStartMs": 71324
       },
       "id": 42,
-      "durationMs": 510
+      "durationMs": 457
     },
     {
       "kind": "click",
       "label": "6",
-      "startMs": 73798,
-      "endMs": 74246,
+      "startMs": 74470,
+      "endMs": 74935,
       "point": {
         "x": 646.4,
         "y": 524.2,
@@ -1321,16 +1321,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 72511
+        "glideStartMs": 73074
       },
       "id": 43,
-      "durationMs": 448
+      "durationMs": 465
     },
     {
       "kind": "click",
       "label": "⊕ Combine",
-      "startMs": 75541,
-      "endMs": 75986,
+      "startMs": 76289,
+      "endMs": 76744,
       "point": {
         "x": 711.8,
         "y": 440,
@@ -1354,16 +1354,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 74256
+        "glideStartMs": 74944
       },
       "id": 44,
-      "durationMs": 445
+      "durationMs": 455
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 76318,
-      "endMs": 83918,
+      "startMs": 77083,
+      "endMs": 84683,
       "durationMs": 7600,
       "data": {
         "cueIndex": 5,
@@ -1376,20 +1376,20 @@
     {
       "kind": "click",
       "label": "🎲 Random",
-      "startMs": 77504,
-      "endMs": 78008,
+      "startMs": 78223,
+      "endMs": 78732,
       "point": {
-        "x": 336.8,
+        "x": 416.2,
         "y": 35.6,
-        "normX": 0.2339,
+        "normX": 0.289,
         "normY": 0.0356
       },
       "box": {
-        "x": 273,
+        "x": 352.4,
         "y": 13.6,
         "width": 127.6,
         "height": 44,
-        "normX": 0.1896,
+        "normX": 0.2447,
         "normY": 0.0136,
         "normWidth": 0.0886,
         "normHeight": 0.044
@@ -1401,16 +1401,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 76318
+        "glideStartMs": 77083
       },
       "id": 46,
-      "durationMs": 504
+      "durationMs": 509
     },
     {
       "kind": "screenshot",
       "label": "random-puzzle",
-      "startMs": 84393,
-      "endMs": 84792,
+      "startMs": 85158,
+      "endMs": 85646,
       "data": {
         "slug": "random-puzzle",
         "narrative": "Fresh procedurally generated puzzle rolled via Random and synced to the expression bar and URL.",
@@ -1418,13 +1418,13 @@
         "index": 5
       },
       "id": 47,
-      "durationMs": 399
+      "durationMs": 488
     },
     {
       "kind": "narration",
       "label": "cue-6",
-      "startMs": 84792,
-      "endMs": 92152,
+      "startMs": 85646,
+      "endMs": 93006,
       "durationMs": 7360,
       "data": {
         "cueIndex": 6,
@@ -1437,8 +1437,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Arithmetic Dynamics",
-      "startMs": 92619,
-      "endMs": 96492,
+      "startMs": 93477,
+      "endMs": 97340,
       "box": {
         "x": 168.4,
         "y": 245.9,
@@ -1466,7 +1466,7 @@
         }
       },
       "id": 49,
-      "durationMs": 3873
+      "durationMs": 3863
     }
   ]
 }
