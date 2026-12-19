@@ -30,31 +30,31 @@
         {
           "kind": "screenshot",
           "text": "Level add-03-plus-19 (4 + 19) ready for multi-step decomposition.",
-          "imageRelPath": "screenshots/01-plus-19-start.png",
+          "imageRelPath": "screenshots/01-plus-19-start.webp",
           "alt": "Level add-03-plus-19 (4 + 19) ready for multi-step decomposition."
         },
         {
           "kind": "screenshot",
           "text": "Split slider chooser set to 16 + 3 before committing the decomposition of 19.",
-          "imageRelPath": "screenshots/02-split-chooser.png",
+          "imageRelPath": "screenshots/02-split-chooser.webp",
           "alt": "Split slider chooser set to 16 + 3 before committing the decomposition of 19."
         },
         {
           "kind": "screenshot",
           "text": "Terms 4 and 16 combined into a glowing round 20, leaving 20 + 3.",
-          "imageRelPath": "screenshots/03-round-twenty.png",
+          "imageRelPath": "screenshots/03-round-twenty.webp",
           "alt": "Terms 4 and 16 combined into a glowing round 20, leaving 20 + 3."
         },
         {
           "kind": "screenshot",
           "text": "Expression collapsed to 23 with all three stars earned and the full reasoning trail in Your Path.",
-          "imageRelPath": "screenshots/04-solved-with-history.png",
+          "imageRelPath": "screenshots/04-solved-with-history.webp",
           "alt": "Expression collapsed to 23 with all three stars earned and the full reasoning trail in Your Path."
         },
         {
           "kind": "screenshot",
           "text": "Rewound back to 4 + 16 + 3 via the clickable Your Path history ribbon and Undo/Redo toolbar.",
-          "imageRelPath": "screenshots/05-history-rewind.png",
+          "imageRelPath": "screenshots/05-history-rewind.webp",
           "alt": "Rewound back to 4 + 16 + 3 via the clickable Your Path history ribbon and Undo/Redo toolbar."
         }
       ],

@@ -10,12 +10,12 @@
   "readme": "COGNOTIK.md",
   "thumbnail": "logo.svg",
   "screenshots": [
-    "demo/series/02-split-and-history/screenshots/03-round-twenty.png",
-    "demo/series/02-split-and-history/screenshots/02-split-chooser.png",
-    "demo/series/03-multiply-and-custom/screenshots/02-distributed.png",
-    "demo/series/03-multiply-and-custom/screenshots/04-factorized.png",
-    "demo/series/02-split-and-history/screenshots/04-solved-with-history.png",
-    "demo/series/03-multiply-and-custom/screenshots/05-random-puzzle.png"
+    "demo/series/02-split-and-history/screenshots/03-round-twenty.webp",
+    "demo/series/02-split-and-history/screenshots/02-split-chooser.webp",
+    "demo/series/03-multiply-and-custom/screenshots/02-distributed.webp",
+    "demo/series/03-multiply-and-custom/screenshots/04-factorized.webp",
+    "demo/series/02-split-and-history/screenshots/04-solved-with-history.webp",
+    "demo/series/03-multiply-and-custom/screenshots/05-random-puzzle.webp"
   ],
   "display": "catalog-display.js",
   "order": 4,

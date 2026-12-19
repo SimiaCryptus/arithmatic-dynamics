@@ -299,7 +299,7 @@
       "data": {
         "slug": "mul-cancel-solved",
         "narrative": "Level mul-02-cancel solved by ungrouping (6 × 5) ÷ 5 and cancelling the ×5 / ÷5 pair to 6.",
-        "imageRelPath": "screenshots/01-mul-cancel-solved.png",
+        "imageRelPath": "screenshots/01-mul-cancel-solved.webp",
         "index": 1
       },
       "id": 9,
@@ -526,7 +526,7 @@
       "data": {
         "slug": "distributed",
         "narrative": "Custom expression 3 × (10 + 4) distributed into 3 × 10 + 3 × 4.",
-        "imageRelPath": "screenshots/02-distributed.png",
+        "imageRelPath": "screenshots/02-distributed.webp",
         "index": 2
       },
       "id": 17,
@@ -857,7 +857,7 @@
       "data": {
         "slug": "distribute-solved",
         "narrative": "Distributed products combined into 30 + 12 and solved to 42.",
-        "imageRelPath": "screenshots/03-distribute-solved.png",
+        "imageRelPath": "screenshots/03-distribute-solved.webp",
         "index": 3
       },
       "id": 28,
@@ -1050,7 +1050,7 @@
       "data": {
         "slug": "factorized",
         "narrative": "12 × 5 prime-factorized into 2 × 2 × 3 × 5 so 2 and 5 can pair into a round 10.",
-        "imageRelPath": "screenshots/04-factorized.png",
+        "imageRelPath": "screenshots/04-factorized.webp",
         "index": 4
       },
       "id": 35,
@@ -1414,7 +1414,7 @@
       "data": {
         "slug": "random-puzzle",
         "narrative": "Fresh procedurally generated puzzle rolled via Random and synced to the expression bar and URL.",
-        "imageRelPath": "screenshots/05-random-puzzle.png",
+        "imageRelPath": "screenshots/05-random-puzzle.webp",
         "index": 5
       },
       "id": 47,

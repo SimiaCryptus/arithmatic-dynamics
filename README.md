@@ -7,7 +7,7 @@
 
 > **Split, swap, group, and combine chunky number tiles until a whole arithmetic expression shrinks down to a single answer — every legal move preserves the exact value.**
 
-![Arithmetic Dynamics screenshot](demo/series/02-split-and-history/screenshots/03-round-twenty.png)
+![Arithmetic Dynamics screenshot](demo/series/02-split-and-history/screenshots/03-round-twenty.webp)
 
 ## Play Online
 

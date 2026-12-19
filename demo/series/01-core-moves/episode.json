@@ -30,25 +30,25 @@
         {
           "kind": "screenshot",
           "text": "Opening warmup level (25 − 2) with round-number glow on 25 and hint bar above the stage.",
-          "imageRelPath": "screenshots/01-opening-warmup.png",
+          "imageRelPath": "screenshots/01-opening-warmup.webp",
           "alt": "Opening warmup level (25 − 2) with round-number glow on 25 and hint bar above the stage."
         },
         {
           "kind": "screenshot",
           "text": "Warmup solved in one combine move, displaying the Solved! = 23 banner and earned star.",
-          "imageRelPath": "screenshots/02-warmup-solved.png",
+          "imageRelPath": "screenshots/02-warmup-solved.webp",
           "alt": "Warmup solved in one combine move, displaying the Solved! = 23 banner and earned star."
         },
         {
           "kind": "screenshot",
           "text": "Level add-02-swap solved by swapping 3 + 20 into 20 + 3 and combining for two golden stars.",
-          "imageRelPath": "screenshots/03-swap-solved.png",
+          "imageRelPath": "screenshots/03-swap-solved.webp",
           "alt": "Level add-02-swap solved by swapping 3 + 20 into 20 + 3 and combining for two golden stars."
         },
         {
           "kind": "screenshot",
           "text": "Ungrouped (7 + 3) − 3 and cancelled the inverse +3 / −3 pair straight to 7.",
-          "imageRelPath": "screenshots/04-cancel-solved.png",
+          "imageRelPath": "screenshots/04-cancel-solved.webp",
           "alt": "Ungrouped (7 + 3) − 3 and cancelled the inverse +3 / −3 pair straight to 7."
         }
       ],
