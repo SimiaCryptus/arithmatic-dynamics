@@ -232,9 +232,7 @@ export function boot(mount) {
           ? DEFAULT_SETTINGS.maxTerm
           : state.settings.maxTerm,
       ops:
-        !isCustom && state.settings.ops === diffCfg.ops
-          ? DEFAULT_SETTINGS.ops
-          : state.settings.ops,
+        !isCustom && state.settings.ops === diffCfg.ops ? DEFAULT_SETTINGS.ops : state.settings.ops,
       customThreshold: state.settings.customThreshold,
       customFactors: state.settings.customFactors,
     });

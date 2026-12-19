@@ -126,7 +126,13 @@ export function generateMixed({
     parts.push(op, nextTerm.text);
   }
   const start = parts.join(' ');
-  console.log(`[generator] generateMixed`, { terms, classic, allowDivision, allowNegatives, start });
+  console.log(`[generator] generateMixed`, {
+    terms,
+    classic,
+    allowDivision,
+    allowNegatives,
+    start,
+  });
   return defineLevel({
     id: `rand-mix-${Date.now()}`,
     start,
@@ -177,10 +183,16 @@ export function generateRandom({
   const effAllowNegatives = allowNegatives !== undefined ? allowNegatives : cfg.allowNegatives;
   const effMinTerm = minTerm !== undefined ? minTerm : cfg.minTerm;
   const effMaxTerm = maxTerm !== undefined ? maxTerm : cfg.maxTerm;
-  const effMinFactor = minFactor !== undefined ? minFactor : Math.max(2, Math.min(cfg.minFactor, effMaxTerm));
-  const effMaxFactor = maxFactor !== undefined ? maxFactor : Math.max(effMinFactor, Math.min(effMaxTerm, cfg.maxFactor));
+  const effMinFactor =
+    minFactor !== undefined ? minFactor : Math.max(2, Math.min(cfg.minFactor, effMaxTerm));
+  const effMaxFactor =
+    maxFactor !== undefined
+      ? maxFactor
+      : Math.max(effMinFactor, Math.min(effMaxTerm, cfg.maxFactor));
   const effMaxMixedTerm =
-    maxMixedTerm !== undefined ? maxMixedTerm : Math.max(effMinTerm, Math.min(effMaxTerm, cfg.maxMixedTerm));
+    maxMixedTerm !== undefined
+      ? maxMixedTerm
+      : Math.max(effMinTerm, Math.min(effMaxTerm, cfg.maxMixedTerm));
   const effMixedWeight = mixedWeight !== undefined ? mixedWeight : cfg.mixedWeight;
   const effMoveParBonus = moveParBonus !== undefined ? moveParBonus : cfg.moveParBonus;
   const effOps = ops !== null && ops !== undefined ? ops : cfg.ops;

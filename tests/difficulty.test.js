@@ -100,7 +100,10 @@ test('generateRandom produces valid, solvable expressions across all 11 levels',
         assert.ok(val >= 0, `${lvl.id} produced negative value (${val}): ${level.start}`);
       }
       if (!cfg.allowDivision) {
-        assert.ok(!level.start.includes('/'), `${lvl.id} should not include division: ${level.start}`);
+        assert.ok(
+          !level.start.includes('/'),
+          `${lvl.id} should not include division: ${level.start}`
+        );
       }
     }
   }
