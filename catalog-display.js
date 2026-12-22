@@ -9,7 +9,7 @@ function makeTokenSprite(THREE, text, bgHex, borderHex, textHex) {
   const c = document.createElement('canvas');
   c.width = 160;
   c.height = 112;
-  const ctx = c.getContext('2d');
+  const ctx = c.getContext('2d', { willReadFrequently: true });
   ctx.fillStyle = bgHex;
   ctx.strokeStyle = borderHex;
   ctx.lineWidth = 6;
