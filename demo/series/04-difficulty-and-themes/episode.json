@@ -3,7 +3,7 @@
   "slug": "04-difficulty-and-themes",
   "title": "Episode 4 — Difficulty Gates, Settings & ThemeCAD Themes",
   "projectName": "Arithmetic Dynamics",
-  "generatedAt": "2026-12-17T13:09:33.922Z",
+  "generatedAt": "2026-12-25T02:29:15.516Z",
   "theme": "mainMenu",
   "stats": {
     "sectionsTotal": 1,
@@ -18,7 +18,7 @@
     "ttsProvider": "elevenlabs",
     "ttsVoice": "eVbXsk380msCd98VvvmQ",
     "ttsModel": "eleven_v4",
-    "durationSec": 70.76,
+    "durationSec": 75.88,
     "cueCount": 6
   },
   "timelineRelPath": "timeline.json",
@@ -64,7 +64,7 @@
           "alt": "Hydro Zone deep ocean theme on the main play stage with Settings closed."
         }
       ],
-      "durationMs": 70338
+      "durationMs": 75482
     }
   ]
 }

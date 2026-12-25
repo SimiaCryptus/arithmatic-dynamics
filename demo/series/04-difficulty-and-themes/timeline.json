@@ -3,8 +3,8 @@
   "slug": "04-difficulty-and-themes",
   "title": "Episode 4 — Difficulty Gates, Settings & ThemeCAD Themes",
   "projectName": "Arithmetic Dynamics",
-  "generatedAt": "2026-12-17T13:09:33.920Z",
-  "clockOriginEpochMs": 1797512897795,
+  "generatedAt": "2026-12-25T02:29:15.514Z",
+  "clockOriginEpochMs": 1798165671923,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 70760,
-    "rawVideoDurationMs": 70240
+    "durationMs": 75880,
+    "rawVideoDurationMs": 75360
   },
   "segments": {
     "introSplash": {
-      "startMs": 4,
-      "endMs": 2505,
-      "durationMs": 2501,
+      "startMs": 3,
+      "endMs": 2488,
+      "durationMs": 2485,
       "label": "Difficulty & Themes"
     },
     "gameplay": {
-      "startMs": 2505,
-      "endMs": 66399,
-      "durationMs": 63894,
+      "startMs": 2488,
+      "endMs": 71532,
+      "durationMs": 69044,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 66399,
-      "endMs": 70269,
-      "durationMs": 3870,
+      "startMs": 71532,
+      "endMs": 75413,
+      "durationMs": 3881,
       "label": "Explore Arithmetic Dynamics"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 4: Hard and custom difficulty modes, URL settings, and ThemeCAD themes",
         "status": "passed",
         "startMs": 0,
-        "endMs": 70271,
-        "durationMs": 70338
+        "endMs": 75414,
+        "durationMs": 75482
       }
     ]
   },
@@ -49,8 +49,8 @@
     {
       "kind": "splash_intro",
       "label": "Difficulty & Themes",
-      "startMs": 4,
-      "endMs": 2505,
+      "startMs": 3,
+      "endMs": 2488,
       "box": {
         "x": 166.1,
         "y": 311,
@@ -74,13 +74,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2501
+      "durationMs": 2485
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 3237,
-      "endMs": 11877,
+      "startMs": 3540,
+      "endMs": 12180,
       "durationMs": 8640,
       "data": {
         "cueIndex": 1,
@@ -93,8 +93,8 @@
     {
       "kind": "click",
       "label": "⚙ Settings",
-      "startMs": 4756,
-      "endMs": 5239,
+      "startMs": 5045,
+      "endMs": 5599,
       "point": {
         "x": 1357.9,
         "y": 35.6,
@@ -118,16 +118,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 3243
+        "glideStartMs": 3546
       },
       "id": 3,
-      "durationMs": 483
+      "durationMs": 554
     },
     {
       "kind": "screenshot",
       "label": "settings-open",
-      "startMs": 12501,
-      "endMs": 13119,
+      "startMs": 12804,
+      "endMs": 13912,
       "data": {
         "slug": "settings-open",
         "narrative": "Settings panel open showing multiply toggle, difficulty selector, generator bounds, and ThemeCAD swatches.",
@@ -135,13 +135,13 @@
         "index": 1
       },
       "id": 4,
-      "durationMs": 618
+      "durationMs": 1108
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 13119,
-      "endMs": 22559,
+      "startMs": 13912,
+      "endMs": 23352,
       "durationMs": 9440,
       "data": {
         "cueIndex": 2,
@@ -154,8 +154,8 @@
     {
       "kind": "select",
       "label": "Difficulty",
-      "startMs": 13119,
-      "endMs": 14808,
+      "startMs": 13912,
+      "endMs": 16169,
       "point": {
         "x": 1216.9,
         "y": 220.5,
@@ -182,13 +182,13 @@
         "value": "hard"
       },
       "id": 6,
-      "durationMs": 1689
+      "durationMs": 2257
     },
     {
       "kind": "click",
       "label": "⚙ Settings",
-      "startMs": 16297,
-      "endMs": 16820,
+      "startMs": 18305,
+      "endMs": 18813,
       "point": {
         "x": 1357.9,
         "y": 35.6,
@@ -212,16 +212,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 14818
+        "glideStartMs": 16178
       },
       "id": 7,
-      "durationMs": 523
+      "durationMs": 508
     },
     {
       "kind": "click",
       "label": "25",
-      "startMs": 18211,
-      "endMs": 18705,
+      "startMs": 20348,
+      "endMs": 20861,
       "point": {
         "x": 522,
         "y": 524.2,
@@ -246,16 +246,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 16834
+        "glideStartMs": 18824
       },
       "id": 8,
-      "durationMs": 494
+      "durationMs": 513
     },
     {
       "kind": "click",
       "label": "2",
-      "startMs": 20057,
-      "endMs": 20541,
+      "startMs": 22276,
+      "endMs": 22749,
       "point": {
         "x": 646.4,
         "y": 524.2,
@@ -280,16 +280,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 18714
+        "glideStartMs": 20868
       },
       "id": 9,
-      "durationMs": 484
+      "durationMs": 473
     },
     {
       "kind": "click",
       "label": "⊕ Combine",
-      "startMs": 21934,
-      "endMs": 22411,
+      "startMs": 24228,
+      "endMs": 24758,
       "point": {
         "x": 648.4,
         "y": 440,
@@ -313,16 +313,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 20550
+        "glideStartMs": 22759
       },
       "id": 10,
-      "durationMs": 477
+      "durationMs": 530
     },
     {
       "kind": "screenshot",
       "label": "hard-mode-prompt",
-      "startMs": 23280,
-      "endMs": 23685,
+      "startMs": 25327,
+      "endMs": 26205,
       "data": {
         "slug": "hard-mode-prompt",
         "narrative": "Hard difficulty prompts the player to type the answer when combining tiles.",
@@ -330,13 +330,13 @@
         "index": 2
       },
       "id": 11,
-      "durationMs": 405
+      "durationMs": 878
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 23685,
-      "endMs": 28245,
+      "startMs": 26205,
+      "endMs": 30765,
       "durationMs": 4560,
       "data": {
         "cueIndex": 3,
@@ -349,8 +349,8 @@
     {
       "kind": "click",
       "label": "click",
-      "startMs": 25475,
-      "endMs": 25788,
+      "startMs": 28436,
+      "endMs": 28840,
       "point": {
         "x": 492.6,
         "y": 525.2,
@@ -373,16 +373,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 23702
+        "glideStartMs": 26220
       },
       "id": 13,
-      "durationMs": 313
+      "durationMs": 404
     },
     {
       "kind": "type",
       "label": "type",
-      "startMs": 25788,
-      "endMs": 26194,
+      "startMs": 28840,
+      "endMs": 29235,
       "point": {
         "x": 492.6,
         "y": 525.2,
@@ -407,13 +407,13 @@
         "text": "23"
       },
       "id": 14,
-      "durationMs": 406
+      "durationMs": 395
     },
     {
       "kind": "click",
       "label": "Check",
-      "startMs": 27944,
-      "endMs": 28481,
+      "startMs": 31459,
+      "endMs": 31991,
       "point": {
         "x": 581,
         "y": 525.2,
@@ -437,16 +437,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 26194
+        "glideStartMs": 29235
       },
       "id": 15,
-      "durationMs": 537
+      "durationMs": 532
     },
     {
       "kind": "screenshot",
       "label": "hard-mode-solved",
-      "startMs": 29389,
-      "endMs": 29960,
+      "startMs": 32991,
+      "endMs": 33942,
       "data": {
         "slug": "hard-mode-solved",
         "narrative": "Manual answer 23 verified and accepted, completing the level in Hard mode.",
@@ -454,13 +454,13 @@
         "index": 3
       },
       "id": 16,
-      "durationMs": 571
+      "durationMs": 951
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 29960,
-      "endMs": 38280,
+      "startMs": 33942,
+      "endMs": 42262,
       "durationMs": 8320,
       "data": {
         "cueIndex": 4,
@@ -473,20 +473,20 @@
     {
       "kind": "select",
       "label": "Select level",
-      "startMs": 29960,
-      "endMs": 31364,
+      "startMs": 33942,
+      "endMs": 35321,
       "point": {
-        "x": 179.9,
+        "x": 100.5,
         "y": 35.6,
-        "normX": 0.1249,
+        "normX": 0.0698,
         "normY": 0.0356
       },
       "box": {
-        "x": 101,
+        "x": 21.6,
         "y": 13.6,
         "width": 157.8,
         "height": 44,
-        "normX": 0.0701,
+        "normX": 0.015,
         "normY": 0.0136,
         "normWidth": 0.1096,
         "normHeight": 0.044
@@ -501,13 +501,13 @@
         "value": "add-03-plus-19"
       },
       "id": 18,
-      "durationMs": 1404
+      "durationMs": 1379
     },
     {
       "kind": "click",
       "label": "⚙ Settings",
-      "startMs": 32453,
-      "endMs": 32976,
+      "startMs": 36303,
+      "endMs": 36835,
       "point": {
         "x": 1357.9,
         "y": 35.6,
@@ -531,16 +531,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 31390
+        "glideStartMs": 35347
       },
       "id": 19,
-      "durationMs": 523
+      "durationMs": 532
     },
     {
       "kind": "select",
       "label": "Difficulty",
-      "startMs": 32985,
-      "endMs": 34575,
+      "startMs": 36843,
+      "endMs": 38822,
       "point": {
         "x": 1216.9,
         "y": 220.5,
@@ -567,13 +567,13 @@
         "value": "custom"
       },
       "id": 20,
-      "durationMs": 1590
+      "durationMs": 1979
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 38737,
-      "endMs": 50097,
+      "startMs": 42719,
+      "endMs": 54079,
       "durationMs": 11360,
       "data": {
         "cueIndex": 5,
@@ -586,8 +586,8 @@
     {
       "kind": "click",
       "label": "Synthwave",
-      "startMs": 39850,
-      "endMs": 40406,
+      "startMs": 43833,
+      "endMs": 44431,
       "point": {
         "x": 1267,
         "y": 505.6,
@@ -611,16 +611,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 38737
+        "glideStartMs": 42719
       },
       "id": 22,
-      "durationMs": 556
+      "durationMs": 598
     },
     {
       "kind": "screenshot",
       "label": "theme-synthwave",
-      "startMs": 50592,
-      "endMs": 51070,
+      "startMs": 54565,
+      "endMs": 55457,
       "data": {
         "slug": "theme-synthwave",
         "narrative": "Synthwave dark theme applied live with neon magenta and cyan OKLab accents.",
@@ -628,13 +628,13 @@
         "index": 4
       },
       "id": 23,
-      "durationMs": 478
+      "durationMs": 892
     },
     {
       "kind": "click",
       "label": "Quest Log",
-      "startMs": 52544,
-      "endMs": 53095,
+      "startMs": 56989,
+      "endMs": 57575,
       "point": {
         "x": 997,
         "y": 582,
@@ -658,16 +658,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 51070
+        "glideStartMs": 55457
       },
       "id": 24,
-      "durationMs": 551
+      "durationMs": 586
     },
     {
       "kind": "screenshot",
       "label": "theme-questlog",
-      "startMs": 53541,
-      "endMs": 53961,
+      "startMs": 58013,
+      "endMs": 58749,
       "data": {
         "slug": "theme-questlog",
         "narrative": "Quest Log warm parchment light theme applied live via the ThemeCAD swatch picker.",
@@ -675,13 +675,13 @@
         "index": 5
       },
       "id": 25,
-      "durationMs": 420
+      "durationMs": 736
     },
     {
       "kind": "click",
       "label": "Hydro Zone",
-      "startMs": 55455,
-      "endMs": 56005,
+      "startMs": 60195,
+      "endMs": 60744,
       "point": {
         "x": 997,
         "y": 543.8,
@@ -705,16 +705,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 53961
+        "glideStartMs": 58749
       },
       "id": 26,
-      "durationMs": 550
+      "durationMs": 549
     },
     {
       "kind": "click",
       "label": "⚙ Settings",
-      "startMs": 57384,
-      "endMs": 57919,
+      "startMs": 62168,
+      "endMs": 62715,
       "point": {
         "x": 1357.9,
         "y": 35.6,
@@ -738,16 +738,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 56025
+        "glideStartMs": 60758
       },
       "id": 27,
-      "durationMs": 535
+      "durationMs": 547
     },
     {
       "kind": "screenshot",
       "label": "theme-hydrozone",
-      "startMs": 58058,
-      "endMs": 58569,
+      "startMs": 62815,
+      "endMs": 63707,
       "data": {
         "slug": "theme-hydrozone",
         "narrative": "Hydro Zone deep ocean theme on the main play stage with Settings closed.",
@@ -755,13 +755,13 @@
         "index": 6
       },
       "id": 28,
-      "durationMs": 511
+      "durationMs": 892
     },
     {
       "kind": "narration",
       "label": "cue-6",
-      "startMs": 58569,
-      "endMs": 65929,
+      "startMs": 63707,
+      "endMs": 71067,
       "durationMs": 7360,
       "data": {
         "cueIndex": 6,
@@ -774,8 +774,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Arithmetic Dynamics",
-      "startMs": 66399,
-      "endMs": 70269,
+      "startMs": 71532,
+      "endMs": 75413,
       "box": {
         "x": 168.4,
         "y": 245.9,
@@ -803,7 +803,7 @@
         }
       },
       "id": 30,
-      "durationMs": 3870
+      "durationMs": 3881
     }
   ]
 }

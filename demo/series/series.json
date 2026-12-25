@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "projectName": "Arithmetic Dynamics",
-  "generatedAt": "2026-12-17T13:09:34.423Z",
+  "generatedAt": "2026-12-25T02:29:16.061Z",
   "episodes": [
     {
       "slug": "01-core-moves",
       "title": "Episode 1 — Core Moves: Combine, Swap & Cancel",
-      "duration": "61.8s",
-      "durationSec": 61.8,
+      "duration": "68.4s",
+      "durationSec": 68.4,
       "provider": "elevenlabs",
       "cueCount": 5,
       "hasVideo": true,
@@ -20,8 +20,8 @@
     {
       "slug": "02-split-and-history",
       "title": "Episode 2 — Splitting, Grouping & Path History",
-      "duration": "68.8s",
-      "durationSec": 68.8,
+      "duration": "73.7s",
+      "durationSec": 73.72,
       "provider": "elevenlabs",
       "cueCount": 5,
       "hasVideo": true,
@@ -34,8 +34,8 @@
     {
       "slug": "03-multiply-and-custom",
       "title": "Episode 3 — Multiplication, Factoring & Custom Expressions",
-      "duration": "97.8s",
-      "durationSec": 97.8,
+      "duration": "108.1s",
+      "durationSec": 108.12,
       "provider": "elevenlabs",
       "cueCount": 6,
       "hasVideo": true,
@@ -48,8 +48,8 @@
     {
       "slug": "04-difficulty-and-themes",
       "title": "Episode 4 — Difficulty Gates, Settings & ThemeCAD Themes",
-      "duration": "70.8s",
-      "durationSec": 70.76,
+      "duration": "75.9s",
+      "durationSec": 75.88,
       "provider": "elevenlabs",
       "cueCount": 6,
       "hasVideo": true,

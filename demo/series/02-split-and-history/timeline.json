@@ -3,8 +3,8 @@
   "slug": "02-split-and-history",
   "title": "Episode 2 — Splitting, Grouping & Path History",
   "projectName": "Arithmetic Dynamics",
-  "generatedAt": "2026-12-17T13:06:32.797Z",
-  "clockOriginEpochMs": 1797512718752,
+  "generatedAt": "2026-12-25T02:25:52.698Z",
+  "clockOriginEpochMs": 1798165470813,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 68800,
-    "rawVideoDurationMs": 68280
+    "durationMs": 73720,
+    "rawVideoDurationMs": 73200
   },
   "segments": {
     "introSplash": {
-      "startMs": 5,
-      "endMs": 2501,
-      "durationMs": 2496,
+      "startMs": 2,
+      "endMs": 2506,
+      "durationMs": 2504,
       "label": "Split & Rewind"
     },
     "gameplay": {
-      "startMs": 2501,
-      "endMs": 64477,
-      "durationMs": 61976,
+      "startMs": 2506,
+      "endMs": 69365,
+      "durationMs": 66859,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 64477,
-      "endMs": 68347,
-      "durationMs": 3870,
+      "startMs": 69365,
+      "endMs": 73240,
+      "durationMs": 3875,
       "label": "Explore Arithmetic Dynamics"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 2: Splitting numbers, grouping, and rewinding history",
         "status": "passed",
         "startMs": 0,
-        "endMs": 68348,
-        "durationMs": 68414
+        "endMs": 73241,
+        "durationMs": 73319
       }
     ]
   },
@@ -49,12 +49,12 @@
     {
       "kind": "splash_intro",
       "label": "Split & Rewind",
-      "startMs": 5,
-      "endMs": 2501,
+      "startMs": 2,
+      "endMs": 2506,
       "box": {
         "x": 166.1,
         "y": 328.5,
-        "width": 1107.7,
+        "width": 1107.8,
         "height": 369.2,
         "normX": 0.1154,
         "normY": 0.3285,
@@ -74,25 +74,25 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2496
+      "durationMs": 2504
     },
     {
       "kind": "select",
       "label": "Select level",
-      "startMs": 3246,
-      "endMs": 5169,
+      "startMs": 3660,
+      "endMs": 5599,
       "point": {
-        "x": 179.9,
+        "x": 100.5,
         "y": 35.6,
-        "normX": 0.1249,
+        "normX": 0.0698,
         "normY": 0.0356
       },
       "box": {
-        "x": 101,
+        "x": 21.6,
         "y": 13.6,
         "width": 157.8,
         "height": 44,
-        "normX": 0.0701,
+        "normX": 0.015,
         "normY": 0.0136,
         "normWidth": 0.1096,
         "normHeight": 0.044
@@ -107,13 +107,13 @@
         "value": "add-03-plus-19"
       },
       "id": 2,
-      "durationMs": 1923
+      "durationMs": 1939
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 5209,
-      "endMs": 13769,
+      "startMs": 5635,
+      "endMs": 14195,
       "durationMs": 8560,
       "data": {
         "cueIndex": 1,
@@ -126,8 +126,8 @@
     {
       "kind": "screenshot",
       "label": "plus-19-start",
-      "startMs": 14264,
-      "endMs": 14747,
+      "startMs": 14667,
+      "endMs": 15542,
       "data": {
         "slug": "plus-19-start",
         "narrative": "Level add-03-plus-19 (4 + 19) ready for multi-step decomposition.",
@@ -135,13 +135,13 @@
         "index": 1
       },
       "id": 4,
-      "durationMs": 483
+      "durationMs": 875
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 14747,
-      "endMs": 24347,
+      "startMs": 15543,
+      "endMs": 25143,
       "durationMs": 9600,
       "data": {
         "cueIndex": 2,
@@ -154,8 +154,8 @@
     {
       "kind": "click",
       "label": "19",
-      "startMs": 15872,
-      "endMs": 16399,
+      "startMs": 16556,
+      "endMs": 17103,
       "point": {
         "x": 642,
         "y": 524.2,
@@ -180,16 +180,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 14756
+        "glideStartMs": 15552
       },
       "id": 6,
-      "durationMs": 527
+      "durationMs": 547
     },
     {
       "kind": "click",
       "label": "✂ Split",
-      "startMs": 17683,
-      "endMs": 18152,
+      "startMs": 18570,
+      "endMs": 19103,
       "point": {
         "x": 644,
         "y": 443.6,
@@ -213,16 +213,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 16408
+        "glideStartMs": 17111
       },
       "id": 7,
-      "durationMs": 469
+      "durationMs": 533
     },
     {
       "kind": "range",
       "label": "range",
-      "startMs": 18489,
-      "endMs": 20611,
+      "startMs": 19436,
+      "endMs": 22021,
       "point": {
         "x": 584,
         "y": 515.3,
@@ -247,13 +247,13 @@
         "value": 16
       },
       "id": 8,
-      "durationMs": 2122
+      "durationMs": 2585
     },
     {
       "kind": "screenshot",
       "label": "split-chooser",
-      "startMs": 24997,
-      "endMs": 25397,
+      "startMs": 26103,
+      "endMs": 27207,
       "data": {
         "slug": "split-chooser",
         "narrative": "Split slider chooser set to 16 + 3 before committing the decomposition of 19.",
@@ -261,13 +261,13 @@
         "index": 2
       },
       "id": 9,
-      "durationMs": 400
+      "durationMs": 1104
     },
     {
       "kind": "click",
       "label": "Use",
-      "startMs": 27196,
-      "endMs": 27730,
+      "startMs": 29192,
+      "endMs": 29703,
       "point": {
         "x": 582,
         "y": 560.2,
@@ -291,16 +291,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 25397
+        "glideStartMs": 27207
       },
       "id": 10,
-      "durationMs": 534
+      "durationMs": 511
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 27737,
-      "endMs": 37017,
+      "startMs": 29707,
+      "endMs": 38987,
       "durationMs": 9280,
       "data": {
         "cueIndex": 3,
@@ -313,8 +313,8 @@
     {
       "kind": "click",
       "label": "4",
-      "startMs": 28929,
-      "endMs": 29461,
+      "startMs": 31018,
+      "endMs": 31569,
       "point": {
         "x": 457.6,
         "y": 524.2,
@@ -322,11 +322,11 @@
         "normY": 0.5242
       },
       "box": {
-        "x": 434.2,
+        "x": 436.1,
         "y": 495.4,
         "width": 51.2,
         "height": 57.6,
-        "normX": 0.3016,
+        "normX": 0.3028,
         "normY": 0.4954,
         "normWidth": 0.0355,
         "normHeight": 0.0576
@@ -339,16 +339,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 27745
+        "glideStartMs": 29714
       },
       "id": 12,
-      "durationMs": 532
+      "durationMs": 551
     },
     {
       "kind": "click",
       "label": "16",
-      "startMs": 30919,
-      "endMs": 31396,
+      "startMs": 33108,
+      "endMs": 33682,
       "point": {
         "x": 582,
         "y": 524.2,
@@ -373,16 +373,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 29470
+        "glideStartMs": 31574
       },
       "id": 13,
-      "durationMs": 477
+      "durationMs": 574
     },
     {
       "kind": "click",
       "label": "⊕ Combine",
-      "startMs": 32756,
-      "endMs": 33236,
+      "startMs": 35317,
+      "endMs": 35834,
       "point": {
         "x": 647.4,
         "y": 440,
@@ -406,16 +406,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 31405
+        "glideStartMs": 33689
       },
       "id": 14,
-      "durationMs": 480
+      "durationMs": 517
     },
     {
       "kind": "screenshot",
       "label": "round-twenty",
-      "startMs": 37594,
-      "endMs": 38092,
+      "startMs": 39604,
+      "endMs": 40944,
       "data": {
         "slug": "round-twenty",
         "narrative": "Terms 4 and 16 combined into a glowing round 20, leaving 20 + 3.",
@@ -423,13 +423,13 @@
         "index": 3
       },
       "id": 15,
-      "durationMs": 498
+      "durationMs": 1340
     },
     {
       "kind": "click",
       "label": "20",
-      "startMs": 39361,
-      "endMs": 39853,
+      "startMs": 42474,
+      "endMs": 42960,
       "point": {
         "x": 522,
         "y": 524.2,
@@ -454,16 +454,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 38103
+        "glideStartMs": 40951
       },
       "id": 16,
-      "durationMs": 492
+      "durationMs": 486
     },
     {
       "kind": "click",
       "label": "3",
-      "startMs": 41231,
-      "endMs": 41736,
+      "startMs": 44528,
+      "endMs": 45098,
       "point": {
         "x": 646.4,
         "y": 524.2,
@@ -488,16 +488,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 39863
+        "glideStartMs": 42969
       },
       "id": 17,
-      "durationMs": 505
+      "durationMs": 570
     },
     {
       "kind": "click",
       "label": "⊕ Combine",
-      "startMs": 43107,
-      "endMs": 43602,
+      "startMs": 46690,
+      "endMs": 47265,
       "point": {
         "x": 711.8,
         "y": 440,
@@ -521,16 +521,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 41745
+        "glideStartMs": 45104
       },
       "id": 18,
-      "durationMs": 495
+      "durationMs": 575
     },
     {
       "kind": "screenshot",
       "label": "solved-with-history",
-      "startMs": 44445,
-      "endMs": 45023,
+      "startMs": 48150,
+      "endMs": 49327,
       "data": {
         "slug": "solved-with-history",
         "narrative": "Expression collapsed to 23 with all three stars earned and the full reasoning trail in Your Path.",
@@ -538,13 +538,13 @@
         "index": 4
       },
       "id": 19,
-      "durationMs": 578
+      "durationMs": 1177
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 45023,
-      "endMs": 55183,
+      "startMs": 49327,
+      "endMs": 59487,
       "durationMs": 10160,
       "data": {
         "cueIndex": 4,
@@ -557,8 +557,8 @@
     {
       "kind": "click",
       "label": "4 + 16 + 3 combine",
-      "startMs": 46024,
-      "endMs": 46532,
+      "startMs": 50321,
+      "endMs": 50841,
       "point": {
         "x": 1294,
         "y": 235.3,
@@ -582,16 +582,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 45032
+        "glideStartMs": 49334
       },
       "id": 21,
-      "durationMs": 508
+      "durationMs": 520
     },
     {
       "kind": "click",
       "label": "↷ Redo",
-      "startMs": 47803,
-      "endMs": 48323,
+      "startMs": 52122,
+      "endMs": 52708,
       "point": {
         "x": 178.9,
         "y": 960.4,
@@ -615,16 +615,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 46898
+        "glideStartMs": 51200
       },
       "id": 22,
-      "durationMs": 520
+      "durationMs": 586
     },
     {
       "kind": "click",
       "label": "↶ Undo",
-      "startMs": 50004,
-      "endMs": 50460,
+      "startMs": 54616,
+      "endMs": 55126,
       "point": {
         "x": 66.4,
         "y": 960.4,
@@ -648,16 +648,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 48637
+        "glideStartMs": 53021
       },
       "id": 23,
-      "durationMs": 456
+      "durationMs": 510
     },
     {
       "kind": "screenshot",
       "label": "history-rewind",
-      "startMs": 55674,
-      "endMs": 56166,
+      "startMs": 59966,
+      "endMs": 61061,
       "data": {
         "slug": "history-rewind",
         "narrative": "Rewound back to 4 + 16 + 3 via the clickable Your Path history ribbon and Undo/Redo toolbar.",
@@ -665,13 +665,13 @@
         "index": 5
       },
       "id": 24,
-      "durationMs": 492
+      "durationMs": 1095
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 56166,
-      "endMs": 64006,
+      "startMs": 61061,
+      "endMs": 68901,
       "durationMs": 7840,
       "data": {
         "cueIndex": 5,
@@ -684,8 +684,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Arithmetic Dynamics",
-      "startMs": 64477,
-      "endMs": 68347,
+      "startMs": 69365,
+      "endMs": 73240,
       "box": {
         "x": 168.4,
         "y": 245.9,
@@ -713,7 +713,7 @@
         }
       },
       "id": 26,
-      "durationMs": 3870
+      "durationMs": 3875
     }
   ]
 }
