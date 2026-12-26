@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "slug": "playtest",
+  "title": "Arithmetic Dynamics — Difficulty Playtest & Calibration Report",
+  "projectName": "Arithmetic Dynamics",
+  "generatedAt": "2026-12-26T19:37:24.396Z",
+  "stats": {
+    "sectionsTotal": 3,
+    "sectionsPassed": 3,
+    "sectionsFailed": 0,
+    "screenshots": 5
+  },
+  "video": null,
+  "playtestSummary": {
+    "schemaVersion": 1,
+    "gameId": "arithmatic-dynamics",
+    "gameTitle": "Arithmetic Dynamics",
+    "archetype": "Puzzle & Math · Algebraic Expression Reduction",
+    "scoringMode": "completion-time",
+    "generatedAt": "2026-12-26T19:37:24.248Z",
+    "totalTrials": 14,
+    "tiers": [
+      {
+        "difficultyId": "grade-3",
+        "difficultyLabel": "Grade 3",
+        "difficultyRank": 3,
+        "levelOrMode": "random-sig",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 2,
+        "losses": 0,
+        "timeouts": 0,
+        "softlocks": 0,
+        "winRate": 1,
+        "winRateCiLow": 0.342,
+        "winRateCiHigh": 1,
+        "medianScore": 116,
+        "p25Score": 116,
+        "p75Score": 116,
+        "meanScore": 116,
+        "medianElapsedMs": 2073,
+        "p90ElapsedMs": 2117,
+        "meanMoves": 1,
+        "meanProgress": 1,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=grade-3&expr=5+*+2",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "minTerm": 1,
+          "maxTerm": 9,
+          "ops": 1,
+          "combineMode": "all",
+          "allowDivision": false,
+          "allowNegatives": false,
+          "showHints": true
+        }
+      },
+      {
+        "difficultyId": "grade-5",
+        "difficultyLabel": "Grade 5",
+        "difficultyRank": 5,
+        "levelOrMode": "random-sig",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 2,
+        "losses": 0,
+        "timeouts": 0,
+        "softlocks": 0,
+        "winRate": 1,
+        "winRateCiLow": 0.342,
+        "winRateCiHigh": 1,
+        "medianScore": 106,
+        "p25Score": 103,
+        "p75Score": 109,
+        "meanScore": 106,
+        "medianElapsedMs": 3899,
+        "p90ElapsedMs": 4684,
+        "meanMoves": 3.5,
+        "meanProgress": 1,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=grade-5&expr=%285+*+3%29+%2F+3",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "minTerm": 1,
+          "maxTerm": 15,
+          "ops": 2,
+          "combineMode": "all",
+          "allowDivision": true,
+          "allowNegatives": false,
+          "showHints": true
+        }
+      },
+      {
+        "difficultyId": "grade-7",
+        "difficultyLabel": "Grade 7",
+        "difficultyRank": 7,
+        "levelOrMode": "random-sig",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 2,
+        "losses": 0,
+        "timeouts": 0,
+        "softlocks": 0,
+        "winRate": 1,
+        "winRateCiLow": 0.342,
+        "winRateCiHigh": 1,
+        "medianScore": 112,
+        "p25Score": 112,
+        "p75Score": 112,
+        "meanScore": 112,
+        "medianElapsedMs": 3658,
+        "p90ElapsedMs": 3754,
+        "meanMoves": 2,
+        "meanProgress": 1,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=grade-7&expr=19+%2B+17+%2B+18",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "minTerm": 1,
+          "maxTerm": 22,
+          "ops": 2,
+          "combineMode": "all",
+          "allowDivision": true,
+          "allowNegatives": true,
+          "showHints": true
+        }
+      },
+      {
+        "difficultyId": "grade-10",
+        "difficultyLabel": "Grade 10 (Normal)",
+        "difficultyRank": 10,
+        "levelOrMode": "random-sig",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 2,
+        "losses": 0,
+        "timeouts": 0,
+        "softlocks": 0,
+        "winRate": 1,
+        "winRateCiLow": 0.342,
+        "winRateCiHigh": 1,
+        "medianScore": 112,
+        "p25Score": 112,
+        "p75Score": 112,
+        "meanScore": 112,
+        "medianElapsedMs": 4098,
+        "p90ElapsedMs": 4715,
+        "meanMoves": 2,
+        "meanProgress": 1,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?expr=24+%2B+9+-+17",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "minTerm": 1,
+          "maxTerm": 30,
+          "ops": 2,
+          "combineMode": "all",
+          "allowDivision": true,
+          "allowNegatives": true,
+          "showHints": true
+        }
+      },
+      {
+        "difficultyId": "hard",
+        "difficultyLabel": "Hard",
+        "difficultyRank": 11,
+        "levelOrMode": "random-sig",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 12,
+        "p25Score": 6,
+        "p75Score": 18,
+        "meanScore": 12,
+        "medianElapsedMs": 8256,
+        "p90ElapsedMs": 9367,
+        "meanMoves": 4,
+        "meanProgress": 0.2,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=hard&expr=%284+*+6%29+%2F+6",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "minTerm": 2,
+          "maxTerm": 45,
+          "ops": 3,
+          "combineMode": "manual",
+          "allowDivision": true,
+          "allowNegatives": true,
+          "showHints": true
+        }
+      },
+      {
+        "difficultyId": "very-hard",
+        "difficultyLabel": "Very Hard",
+        "difficultyRank": 12,
+        "levelOrMode": "random-sig",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 11.5,
+        "p25Score": 8.8,
+        "p75Score": 14.3,
+        "meanScore": 11.5,
+        "medianElapsedMs": 7100,
+        "p90ElapsedMs": 7275,
+        "meanMoves": 1.5,
+        "meanProgress": 0.193,
+        "meanMistakes": 1,
+        "sampleConfigUrl": "../../index.html?difficulty=very-hard&expr=12+%2B+12+*+8+%2B+12+%2B+11+*+5+-+4+*+8",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "minTerm": 3,
+          "maxTerm": 65,
+          "ops": 4,
+          "combineMode": "manual",
+          "allowDivision": true,
+          "allowNegatives": true,
+          "showHints": false
+        }
+      },
+      {
+        "difficultyId": "insane",
+        "difficultyLabel": "Insane",
+        "difficultyRank": 13,
+        "levelOrMode": "random-sig",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 8,
+        "p25Score": 7.5,
+        "p75Score": 8.5,
+        "meanScore": 8,
+        "medianElapsedMs": 7452,
+        "p90ElapsedMs": 7870,
+        "meanMoves": 1,
+        "meanProgress": 0.127,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=insane&expr=17+*+14+%2B+8+*+19+-+10+%2B+14+%2B+24+%2B+22",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "minTerm": 5,
+          "maxTerm": 99,
+          "ops": 5,
+          "combineMode": "manual",
+          "allowDivision": true,
+          "allowNegatives": true,
+          "showHints": false
+        }
+      }
+    ],
+    "anomalies": [
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "hard",
+        "levelOrMode": "random-sig",
+        "metric": "2/2 timeouts",
+        "message": "Hard (random-sig) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "very-hard",
+        "levelOrMode": "random-sig",
+        "metric": "2/2 timeouts",
+        "message": "Very Hard (random-sig) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "insane",
+        "levelOrMode": "random-sig",
+        "metric": "2/2 timeouts",
+        "message": "Insane (random-sig) timed out in 2/2 trials."
+      }
+    ],
+    "verdict": "needs-tuning",
+    "notes": [
+      "Fair tile-clicking player (average profile: 8% manual-entry arithmetic slip rate).",
+      "Tested 2 generated random puzzles across 7 difficulty tiers."
+    ]
+  },
+  "sections": [
+    {
+      "title": "Empirical Benchmark Sweep",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "narration",
+          "text": "Welcome to the Arithmetic Dynamics difficulty calibration report. A fair Playwright player solves generated expressions by clicking visible tiles, choosing radial actions, and typing mental arithmetic answers on hard tiers."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Live fair-bot expression reduction at grade-10 (cal-01).",
+          "imageRelPath": "screenshots/01-mid-grade-10.webp",
+          "alt": "Live fair-bot expression reduction at grade-10 (cal-01).",
+          "config": {
+            "configUrl": "../../index.html?expr=24+%2B+9+-+17",
+            "difficultyId": "grade-10",
+            "levelOrMode": "random-sig",
+            "params": {
+              "minTerm": 1,
+              "maxTerm": 30,
+              "ops": 2,
+              "combineMode": "all",
+              "allowDivision": true,
+              "allowNegatives": true,
+              "showHints": true
+            }
+          }
+        },
+        {
+          "kind": "screenshot",
+          "text": "Live fair-bot expression reduction at insane (cal-01).",
+          "imageRelPath": "screenshots/02-mid-insane.webp",
+          "alt": "Live fair-bot expression reduction at insane (cal-01).",
+          "config": {
+            "configUrl": "../../index.html?difficulty=insane&expr=17+*+14+%2B+8+*+19+-+10+%2B+14+%2B+24+%2B+22",
+            "difficultyId": "insane",
+            "levelOrMode": "random-sig",
+            "params": {
+              "minTerm": 5,
+              "maxTerm": 99,
+              "ops": 5,
+              "combineMode": "manual",
+              "allowDivision": true,
+              "allowNegatives": true,
+              "showHints": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Difficulty Contrast Showcase",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "narration",
+          "text": "At Grade 3, single-digit non-negative operations with auto-combine let young learners focus on tile structure."
+        },
+        {
+          "kind": "screenshot",
+          "text": "End-of-clip state at Grade 3.",
+          "imageRelPath": "screenshots/03-showcase-grade-3.webp",
+          "alt": "End-of-clip state at Grade 3.",
+          "config": {
+            "configUrl": "../../index.html?difficulty=grade-3&expr=2+-+2",
+            "difficultyId": "grade-3",
+            "levelOrMode": "random-sig",
+            "params": {
+              "minTerm": 1,
+              "maxTerm": 9,
+              "ops": 1,
+              "combineMode": "all",
+              "allowDivision": false,
+              "allowNegatives": false,
+              "showHints": true
+            }
+          }
+        },
+        {
+          "kind": "narration",
+          "text": "At Grade 10 Normal, signed multi-term expressions and mixed order-of-operations chains balance fluency and algebraic manipulation."
+        },
+        {
+          "kind": "screenshot",
+          "text": "End-of-clip state at Grade 10 (Normal).",
+          "imageRelPath": "screenshots/04-showcase-grade-10.webp",
+          "alt": "End-of-clip state at Grade 10 (Normal).",
+          "config": {
+            "configUrl": "../../index.html?expr=6+*+7+-+12+-+%287+*+6%29+%2F+6",
+            "difficultyId": "grade-10",
+            "levelOrMode": "random-sig",
+            "params": {
+              "minTerm": 1,
+              "maxTerm": 30,
+              "ops": 2,
+              "combineMode": "all",
+              "allowDivision": true,
+              "allowNegatives": true,
+              "showHints": true
+            }
+          }
+        },
+        {
+          "kind": "narration",
+          "text": "At Insane difficulty, five-operation compound chains with large terms, hidden hints, and manual combine prompts challenge both algebra and mental math."
+        },
+        {
+          "kind": "screenshot",
+          "text": "End-of-clip state at Insane.",
+          "imageRelPath": "screenshots/05-showcase-insane.webp",
+          "alt": "End-of-clip state at Insane.",
+          "config": {
+            "configUrl": "../../index.html?difficulty=insane&expr=49+%2B+19+%2B+58+%2B+82+%2B+27+-+53",
+            "difficultyId": "insane",
+            "levelOrMode": "random-sig",
+            "params": {
+              "minTerm": 5,
+              "maxTerm": 99,
+              "ops": 5,
+              "combineMode": "manual",
+              "allowDivision": true,
+              "allowNegatives": true,
+              "showHints": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Calibration Summary",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "narration",
+          "text": "All trial statistics, difficulty curves, and clickable configuration links are captured in the companion HTML report."
+        }
+      ]
+    }
+  ]
+}

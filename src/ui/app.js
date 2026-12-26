@@ -205,6 +205,9 @@ export function boot(mount) {
     settings: initialSettings,
     activeLevelId: initialUrl.level,
     activeExpr: initialUrl.expr,
+    startedAtMs: Date.now(),
+    initialTermCount: 1,
+    mistakes: 0,
   };
 
   function syncUrl() {
@@ -837,10 +840,55 @@ export function boot(mount) {
     return true;
   }
 
+  function countNumNodes(node) {
+    if (!node) return 0;
+    if (isNum(node)) return 1;
+    if (isGroup(node)) return countNumNodes(node.child);
+    if (isSum(node) || isProduct(node)) {
+      return membersOf(node).reduce((acc, m) => acc + countNumNodes(m), 0);
+    }
+    return 0;
+  }
+
+  function snapshotVisibleExpr(node) {
+    if (!node) return null;
+    if (isNum(node)) {
+      return {
+        kind: 'num',
+        id: node.id,
+        value: node.value,
+        neg: Boolean(node.neg),
+        recip: Boolean(node.recip),
+      };
+    }
+    if (isGroup(node)) {
+      return {
+        kind: 'group',
+        id: node.id,
+        neg: Boolean(node.neg),
+        recip: Boolean(node.recip),
+        child: snapshotVisibleExpr(node.child),
+      };
+    }
+    if (isSum(node) || isProduct(node)) {
+      return {
+        kind: isSum(node) ? 'sum' : 'product',
+        id: node.id,
+        neg: Boolean(node.neg),
+        recip: Boolean(node.recip),
+        members: membersOf(node).map(snapshotVisibleExpr),
+      };
+    }
+    return null;
+  }
+
   function startLevel(level, id) {
     console.log(`[app] startLevel`, { id, start: level.start, allowedVerbs: level.allowedVerbs });
     state.level = level;
     state.session = new GameSession(level);
+    state.startedAtMs = Date.now();
+    state.initialTermCount = Math.max(1, countNumNodes(state.session.expr));
+    state.mistakes = 0;
     selection = [];
     radial.hide();
     chooser.hide();
@@ -1260,9 +1308,91 @@ export function boot(mount) {
   }
 
   function flashError(msg) {
+    state.mistakes += 1;
     console.error(`[app] error:`, msg);
     const note = el('div', { class: 'error-note' }, msg);
     statusEl.appendChild(note);
     setTimeout(() => note.remove(), 1800);
   }
+
+  // Standardized read-only playtest observation adapter (visible state only; no cheating)
+  window.__cognotikPlaytest = Object.freeze({
+    version: 1,
+    gameId: 'arithmatic-dynamics',
+    getConfig() {
+      const diffId =
+        state.settings.difficulty === 'custom'
+          ? difficultySync.get()
+          : state.settings.difficulty || DEFAULT_DIFFICULTY;
+      const cfg = getDifficultyConfig(diffId);
+      const params = new URLSearchParams();
+      if (diffId && diffId !== DEFAULT_DIFFICULTY) params.set('difficulty', diffId);
+      if (state.settings.classicMode) params.set('classic', '1');
+      if (state.activeExpr) params.set('expr', state.activeExpr);
+      const qs = params.toString();
+      return {
+        difficultyId: diffId,
+        levelOrMode: state.activeExpr
+          ? `random-${state.settings.classicMode ? 'classic' : 'sig'}`
+          : state.activeLevelId || 'level-1',
+        params: {
+          minTerm: cfg.minTerm,
+          maxTerm: cfg.maxTerm,
+          ops: cfg.ops,
+          combineMode: cfg.combineMode,
+          allowDivision: cfg.allowDivision,
+          allowNegatives: cfg.allowNegatives,
+          showHints: cfg.showHints,
+        },
+        shareUrl: qs ? `../../index.html?${qs}` : '../../index.html',
+      };
+    },
+    getPhase() {
+      if (isWelcomeOpen()) return 'title';
+      if (state.session?.isSolved()) return 'won';
+      return 'playing';
+    },
+    getMetrics() {
+      const solved = Boolean(state.session?.isSolved());
+      const currentTerms = state.session ? countNumNodes(state.session.expr) : 1;
+      const denom = Math.max(1, state.initialTermCount - 1);
+      const progress = solved
+        ? 1
+        : state.initialTermCount <= 1
+          ? 0
+          : Math.max(0, Math.min(1, (state.initialTermCount - currentTerms) / denom));
+      const moves = state.session?.moveCount ?? 0;
+      const score = solved
+        ? Math.max(20, 120 - moves * 4 - state.mistakes * 10)
+        : Math.round(progress * 60);
+      return {
+        score,
+        elapsedMs: Math.max(0, Date.now() - state.startedAtMs),
+        moves,
+        progress,
+        mistakes: state.mistakes,
+        custom: {
+          initialTerms: state.initialTermCount,
+          currentTerms,
+          solved,
+          expr: state.session ? serialize(state.session.expr) : '',
+        },
+      };
+    },
+    getVisibleState() {
+      const radialVerbs = Array.from(menuEl.querySelectorAll('.radial-btn')).map(
+        (b) => b.dataset.verb || ''
+      );
+      const chooserTitle = chooserEl.querySelector('.chooser-title')?.textContent || '';
+      return {
+        expr: state.session ? snapshotVisibleExpr(state.session.expr) : null,
+        exprText: state.session ? serialize(state.session.expr) : '',
+        selection: selection.slice(),
+        radialOpen: radial.isOpen(),
+        radialVerbs,
+        chooserOpen: chooser.isOpen(),
+        chooserTitle,
+      };
+    },
+  });
 }

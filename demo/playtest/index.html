@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-default-theme="system">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arithmetic Dynamics — Difficulty Playtest &amp; Calibration Report</title>
+  <link rel="stylesheet" href="../themes.css" />
+  <link rel="stylesheet" href="../demo.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="site-header-top">
+        <nav class="breadcrumbs"><a href="series/">Demo Video Series</a></nav>
+        
+      </div>
+      <h1>Arithmetic Dynamics — Difficulty Playtest &amp; Calibration Report</h1>
+      <ul class="meta-list">
+        <li><strong>Generated:</strong> 2026-12-26T19:37:24.396Z</li>
+        <li><strong>Tests:</strong> 3/3 passed</li>
+        <li><strong>Screenshots:</strong> 5</li>
+      </ul>
+    </div>
+  </header>
+  <main>
+    <section class="playtest-summary">
+      <h2>Empirical Difficulty Analysis</h2>
+      <div class="playtest-verdict needs-tuning">
+        <strong>Verdict:</strong> <span class="status-badge passed">NEEDS TUNING</span> · <strong>Archetype:</strong> Puzzle &amp; Math · Algebraic Expression Reduction · <strong>Total Trials:</strong> 14
+      </div>
+      <p class="report-note">Fair tile-clicking player (average profile: 8% manual-entry arithmetic slip rate).</p>
+      <p class="report-note">Tested 2 generated random puzzles across 7 difficulty tiers.</p>
+<div class="playtest-charts">
+<svg class="playtest-svg" viewBox="0 0 520 230" role="img" aria-label="Median score by difficulty">
+  <text x="52" y="18" fill="var(--color-text-strong)" font-size="13" font-weight="600">Median Score — average bot</text>
+  <line x1="52" y1="188.0" x2="500" y2="188.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="192.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">0</text>
+  <line x1="52" y1="148.0" x2="500" y2="148.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="152.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">33</text>
+  <line x1="52" y1="108.0" x2="500" y2="108.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="112.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">67</text>
+  <line x1="52" y1="68.0" x2="500" y2="68.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="72.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">100</text>
+  <line x1="52" y1="28.0" x2="500" y2="28.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="32.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">133</text>
+  
+  
+  <polyline fill="none" stroke="var(--color-brand)" stroke-width="2.5" points="52.0,48.9 126.7,60.9 201.3,53.7 276.0,53.7 350.7,173.6 425.3,174.2 500.0,178.4" />
+  <circle cx="52.0" cy="48.9" r="4.5" fill="var(--color-brand)" /><text x="52.0" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">G3</text>
+  <circle cx="126.7" cy="60.9" r="4.5" fill="var(--color-brand)" /><text x="126.7" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">G5</text>
+  <circle cx="201.3" cy="53.7" r="4.5" fill="var(--color-brand)" /><text x="201.3" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">G7</text>
+  <circle cx="276.0" cy="53.7" r="4.5" fill="var(--color-brand)" /><text x="276.0" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">Normal</text>
+  <circle cx="350.7" cy="173.6" r="4.5" fill="var(--color-brand)" /><text x="350.7" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">Hard</text>
+  <circle cx="425.3" cy="174.2" r="4.5" fill="var(--color-brand)" /><text x="425.3" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">V. Hard</text>
+  <circle cx="500.0" cy="178.4" r="4.5" fill="var(--color-brand)" /><text x="500.0" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">Insane</text>
+</svg>
+<svg class="playtest-svg" viewBox="0 0 520 230" role="img" aria-label="Median round duration by difficulty">
+  <text x="52" y="18" fill="var(--color-text-strong)" font-size="13" font-weight="600">Median Duration (s) — average bot</text>
+  <line x1="52" y1="188.0" x2="500" y2="188.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="192.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">0.0s</text>
+  <line x1="52" y1="148.0" x2="500" y2="148.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="152.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">2.5s</text>
+  <line x1="52" y1="108.0" x2="500" y2="108.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="112.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">5.0s</text>
+  <line x1="52" y1="68.0" x2="500" y2="68.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="72.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">7.4s</text>
+  <line x1="52" y1="28.0" x2="500" y2="28.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="32.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">9.9s</text>
+  <polyline fill="none" stroke="var(--color-accent)" stroke-width="2.5" points="52.0,154.5 126.7,125.0 201.3,128.9 276.0,121.8 350.7,54.7 425.3,73.3 500.0,67.7" />
+  <circle cx="52.0" cy="154.5" r="4.5" fill="var(--color-accent)" /><text x="52.0" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">G3</text>
+  <circle cx="126.7" cy="125.0" r="4.5" fill="var(--color-accent)" /><text x="126.7" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">G5</text>
+  <circle cx="201.3" cy="128.9" r="4.5" fill="var(--color-accent)" /><text x="201.3" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">G7</text>
+  <circle cx="276.0" cy="121.8" r="4.5" fill="var(--color-accent)" /><text x="276.0" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">Normal</text>
+  <circle cx="350.7" cy="54.7" r="4.5" fill="var(--color-accent)" /><text x="350.7" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">Hard</text>
+  <circle cx="425.3" cy="73.3" r="4.5" fill="var(--color-accent)" /><text x="425.3" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">V. Hard</text>
+  <circle cx="500.0" cy="67.7" r="4.5" fill="var(--color-accent)" /><text x="500.0" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">Insane</text>
+</svg>
+</div>
+      <h3>Detected Calibration Anomalies (3)</h3>
+      <ul class="playtest-anomalies">
+        <li class="playtest-anomaly warning"><strong>[TIMEOUT]</strong> Hard (random-sig) timed out in 2/2 trials. <code>2/2 timeouts</code></li>
+        <li class="playtest-anomaly warning"><strong>[TIMEOUT]</strong> Very Hard (random-sig) timed out in 2/2 trials. <code>2/2 timeouts</code></li>
+        <li class="playtest-anomaly warning"><strong>[TIMEOUT]</strong> Insane (random-sig) timed out in 2/2 trials. <code>2/2 timeouts</code></li>
+      </ul>
+      <h3>Difficulty Ladder Telemetry</h3>
+      <table class="episode-table">
+        <thead>
+          <tr>
+            <th>Difficulty</th>
+            <th>Bot Skill</th>
+            <th>Trials</th>
+            <th>Win Rate (95% CI)</th>
+            <th>Median Score</th>
+            <th>Median Time</th>
+            <th>Avg Progress</th>
+            <th>Softlocks</th>
+            <th>Live Config</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Grade 3</strong></td>
+            <td><code>average</code></td>
+            <td>2</td>
+            <td>100% <small>(34–100%)</small></td>
+            <td>116</td>
+            <td>2.1s</td>
+            <td>100%</td>
+            <td>0</td>
+            <td><a class="play-config-btn" href="../../index.html?difficulty=grade-3&amp;expr=5+*+2" target="_blank" rel="noopener">Play Config</a></td>
+          </tr>
+          <tr>
+            <td><strong>Grade 5</strong></td>
+            <td><code>average</code></td>
+            <td>2</td>
+            <td>100% <small>(34–100%)</small></td>
+            <td>106</td>
+            <td>3.9s</td>
+            <td>100%</td>
+            <td>0</td>
+            <td><a class="play-config-btn" href="../../index.html?difficulty=grade-5&amp;expr=%285+*+3%29+%2F+3" target="_blank" rel="noopener">Play Config</a></td>
+          </tr>
+          <tr>
+            <td><strong>Grade 7</strong></td>
+            <td><code>average</code></td>
+            <td>2</td>
+            <td>100% <small>(34–100%)</small></td>
+            <td>112</td>
+            <td>3.7s</td>
+            <td>100%</td>
+            <td>0</td>
+            <td><a class="play-config-btn" href="../../index.html?difficulty=grade-7&amp;expr=19+%2B+17+%2B+18" target="_blank" rel="noopener">Play Config</a></td>
+          </tr>
+          <tr>
+            <td><strong>Grade 10 (Normal)</strong></td>
+            <td><code>average</code></td>
+            <td>2</td>
+            <td>100% <small>(34–100%)</small></td>
+            <td>112</td>
+            <td>4.1s</td>
+            <td>100%</td>
+            <td>0</td>
+            <td><a class="play-config-btn" href="../../index.html?expr=24+%2B+9+-+17" target="_blank" rel="noopener">Play Config</a></td>
+          </tr>
+          <tr>
+            <td><strong>Hard</strong></td>
+            <td><code>average</code></td>
+            <td>2</td>
+            <td>0% <small>(0–66%)</small></td>
+            <td>12</td>
+            <td>8.3s</td>
+            <td>20%</td>
+            <td>0</td>
+            <td><a class="play-config-btn" href="../../index.html?difficulty=hard&amp;expr=%284+*+6%29+%2F+6" target="_blank" rel="noopener">Play Config</a></td>
+          </tr>
+          <tr>
+            <td><strong>Very Hard</strong></td>
+            <td><code>average</code></td>
+            <td>2</td>
+            <td>0% <small>(0–66%)</small></td>
+            <td>11.5</td>
+            <td>7.1s</td>
+            <td>19%</td>
+            <td>0</td>
+            <td><a class="play-config-btn" href="../../index.html?difficulty=very-hard&amp;expr=12+%2B+12+*+8+%2B+12+%2B+11+*+5+-+4+*+8" target="_blank" rel="noopener">Play Config</a></td>
+          </tr>
+          <tr>
+            <td><strong>Insane</strong></td>
+            <td><code>average</code></td>
+            <td>2</td>
+            <td>0% <small>(0–66%)</small></td>
+            <td>8</td>
+            <td>7.5s</td>
+            <td>13%</td>
+            <td>0</td>
+            <td><a class="play-config-btn" href="../../index.html?difficulty=insane&amp;expr=17+*+14+%2B+8+*+19+-+10+%2B+14+%2B+24+%2B+22" target="_blank" rel="noopener">Play Config</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="report-section">
+      <h2>1. Empirical Benchmark Sweep <span class="status-badge passed">PASS</span></h2>
+        <blockquote class="narration-quote">Welcome to the Arithmetic Dynamics difficulty calibration report. A fair Playwright player solves generated expressions by clicking visible tiles, choosing radial actions, and typing mental arithmetic answers on hard tiers.</blockquote>
+        <figure class="screenshot-card">
+          <figcaption>Live fair-bot expression reduction at grade-10 (cal-01).</figcaption>
+          <img src="screenshots/01-mid-grade-10.webp" alt="Live fair-bot expression reduction at grade-10 (cal-01)." loading="lazy" />
+          <div class="config-action-bar"><a class="play-config-btn" href="../../index.html?expr=24+%2B+9+-+17" target="_blank" rel="noopener">Play This Config</a> <button type="button" class="copy-config-btn" data-config="{&quot;difficultyId&quot;:&quot;grade-10&quot;,&quot;levelOrMode&quot;:&quot;random-sig&quot;,&quot;url&quot;:&quot;../../index.html?expr=24+%2B+9+-+17&quot;,&quot;params&quot;:{&quot;minTerm&quot;:1,&quot;maxTerm&quot;:30,&quot;ops&quot;:2,&quot;combineMode&quot;:&quot;all&quot;,&quot;allowDivision&quot;:true,&quot;allowNegatives&quot;:true,&quot;showHints&quot;:true}}">Copy Config</button> <span class="param-pill">difficulty=grade-10</span> <span class="param-pill">level=random-sig</span> <span class="param-pill">minTerm=1</span> <span class="param-pill">maxTerm=30</span> <span class="param-pill">ops=2</span> <span class="param-pill">combineMode=all</span> <span class="param-pill">allowDivision=true</span> <span class="param-pill">allowNegatives=true</span></div>
+        </figure>
+        <figure class="screenshot-card">
+          <figcaption>Live fair-bot expression reduction at insane (cal-01).</figcaption>
+          <img src="screenshots/02-mid-insane.webp" alt="Live fair-bot expression reduction at insane (cal-01)." loading="lazy" />
+          <div class="config-action-bar"><a class="play-config-btn" href="../../index.html?difficulty=insane&amp;expr=17+*+14+%2B+8+*+19+-+10+%2B+14+%2B+24+%2B+22" target="_blank" rel="noopener">Play This Config</a> <button type="button" class="copy-config-btn" data-config="{&quot;difficultyId&quot;:&quot;insane&quot;,&quot;levelOrMode&quot;:&quot;random-sig&quot;,&quot;url&quot;:&quot;../../index.html?difficulty=insane&amp;expr=17+*+14+%2B+8+*+19+-+10+%2B+14+%2B+24+%2B+22&quot;,&quot;params&quot;:{&quot;minTerm&quot;:5,&quot;maxTerm&quot;:99,&quot;ops&quot;:5,&quot;combineMode&quot;:&quot;manual&quot;,&quot;allowDivision&quot;:true,&quot;allowNegatives&quot;:true,&quot;showHints&quot;:false}}">Copy Config</button> <span class="param-pill">difficulty=insane</span> <span class="param-pill">level=random-sig</span> <span class="param-pill">minTerm=5</span> <span class="param-pill">maxTerm=99</span> <span class="param-pill">ops=5</span> <span class="param-pill">combineMode=manual</span> <span class="param-pill">allowDivision=true</span> <span class="param-pill">allowNegatives=true</span></div>
+        </figure>
+    </section>
+    <section class="report-section">
+      <h2>2. Difficulty Contrast Showcase <span class="status-badge passed">PASS</span></h2>
+        <blockquote class="narration-quote">At Grade 3, single-digit non-negative operations with auto-combine let young learners focus on tile structure.</blockquote>
+        <figure class="screenshot-card">
+          <figcaption>End-of-clip state at Grade 3.</figcaption>
+          <img src="screenshots/03-showcase-grade-3.webp" alt="End-of-clip state at Grade 3." loading="lazy" />
+          <div class="config-action-bar"><a class="play-config-btn" href="../../index.html?difficulty=grade-3&amp;expr=2+-+2" target="_blank" rel="noopener">Play This Config</a> <button type="button" class="copy-config-btn" data-config="{&quot;difficultyId&quot;:&quot;grade-3&quot;,&quot;levelOrMode&quot;:&quot;random-sig&quot;,&quot;url&quot;:&quot;../../index.html?difficulty=grade-3&amp;expr=2+-+2&quot;,&quot;params&quot;:{&quot;minTerm&quot;:1,&quot;maxTerm&quot;:9,&quot;ops&quot;:1,&quot;combineMode&quot;:&quot;all&quot;,&quot;allowDivision&quot;:false,&quot;allowNegatives&quot;:false,&quot;showHints&quot;:true}}">Copy Config</button> <span class="param-pill">difficulty=grade-3</span> <span class="param-pill">level=random-sig</span> <span class="param-pill">minTerm=1</span> <span class="param-pill">maxTerm=9</span> <span class="param-pill">ops=1</span> <span class="param-pill">combineMode=all</span> <span class="param-pill">allowDivision=false</span> <span class="param-pill">allowNegatives=false</span></div>
+        </figure>
+        <blockquote class="narration-quote">At Grade 10 Normal, signed multi-term expressions and mixed order-of-operations chains balance fluency and algebraic manipulation.</blockquote>
+        <figure class="screenshot-card">
+          <figcaption>End-of-clip state at Grade 10 (Normal).</figcaption>
+          <img src="screenshots/04-showcase-grade-10.webp" alt="End-of-clip state at Grade 10 (Normal)." loading="lazy" />
+          <div class="config-action-bar"><a class="play-config-btn" href="../../index.html?expr=6+*+7+-+12+-+%287+*+6%29+%2F+6" target="_blank" rel="noopener">Play This Config</a> <button type="button" class="copy-config-btn" data-config="{&quot;difficultyId&quot;:&quot;grade-10&quot;,&quot;levelOrMode&quot;:&quot;random-sig&quot;,&quot;url&quot;:&quot;../../index.html?expr=6+*+7+-+12+-+%287+*+6%29+%2F+6&quot;,&quot;params&quot;:{&quot;minTerm&quot;:1,&quot;maxTerm&quot;:30,&quot;ops&quot;:2,&quot;combineMode&quot;:&quot;all&quot;,&quot;allowDivision&quot;:true,&quot;allowNegatives&quot;:true,&quot;showHints&quot;:true}}">Copy Config</button> <span class="param-pill">difficulty=grade-10</span> <span class="param-pill">level=random-sig</span> <span class="param-pill">minTerm=1</span> <span class="param-pill">maxTerm=30</span> <span class="param-pill">ops=2</span> <span class="param-pill">combineMode=all</span> <span class="param-pill">allowDivision=true</span> <span class="param-pill">allowNegatives=true</span></div>
+        </figure>
+        <blockquote class="narration-quote">At Insane difficulty, five-operation compound chains with large terms, hidden hints, and manual combine prompts challenge both algebra and mental math.</blockquote>
+        <figure class="screenshot-card">
+          <figcaption>End-of-clip state at Insane.</figcaption>
+          <img src="screenshots/05-showcase-insane.webp" alt="End-of-clip state at Insane." loading="lazy" />
+          <div class="config-action-bar"><a class="play-config-btn" href="../../index.html?difficulty=insane&amp;expr=49+%2B+19+%2B+58+%2B+82+%2B+27+-+53" target="_blank" rel="noopener">Play This Config</a> <button type="button" class="copy-config-btn" data-config="{&quot;difficultyId&quot;:&quot;insane&quot;,&quot;levelOrMode&quot;:&quot;random-sig&quot;,&quot;url&quot;:&quot;../../index.html?difficulty=insane&amp;expr=49+%2B+19+%2B+58+%2B+82+%2B+27+-+53&quot;,&quot;params&quot;:{&quot;minTerm&quot;:5,&quot;maxTerm&quot;:99,&quot;ops&quot;:5,&quot;combineMode&quot;:&quot;manual&quot;,&quot;allowDivision&quot;:true,&quot;allowNegatives&quot;:true,&quot;showHints&quot;:false}}">Copy Config</button> <span class="param-pill">difficulty=insane</span> <span class="param-pill">level=random-sig</span> <span class="param-pill">minTerm=5</span> <span class="param-pill">maxTerm=99</span> <span class="param-pill">ops=5</span> <span class="param-pill">combineMode=manual</span> <span class="param-pill">allowDivision=true</span> <span class="param-pill">allowNegatives=true</span></div>
+        </figure>
+    </section>
+    <section class="report-section">
+      <h2>3. Calibration Summary <span class="status-badge passed">PASS</span></h2>
+        <blockquote class="narration-quote">All trial statistics, difficulty curves, and clickable configuration links are captured in the companion HTML report.</blockquote>
+    </section>
+  </main>
+  <footer class="site-footer">Generated by <code>Arithmetic Dynamics</code> Playwright demo suite.</footer>
+  <script>document.addEventListener("click",function(e){var b=e.target&&e.target.closest&&e.target.closest(".copy-config-btn");if(!b)return;var d=b.getAttribute("data-config")||"";if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(d).then(function(){var o=b.textContent;b.textContent="Copied!";setTimeout(function(){b.textContent=o;},1400);});}});</script>
+</body>
+</html>
